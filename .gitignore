@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.egg-info/
+runtime/
+.superpowers/
+*.db*
+*.secret
+config/agent.toml
+config/server.toml
