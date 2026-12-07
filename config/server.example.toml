@@ -1,0 +1,16 @@
+# Paths are relative to this configuration file.
+directory = "../runtime/server"
+host = "127.0.0.1"
+port = 8765
+retention_days = 7
+allow_isolated_http = false
+# For remote access, set tls_cert and tls_key to certificate paths.
+# An isolated host-only VM demo may explicitly use allow_isolated_http=true.
+
+[rules]
+unique_files = 30
+renamed = 20
+extension_changes = 10
+deleted = 20
+entropy_delta = 1.0
+comparable_samples = 5

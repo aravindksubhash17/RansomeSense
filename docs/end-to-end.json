@@ -1,0 +1,23 @@
+{
+  "environment": "Real Windows host watcher + loopback HTTP; two logical agents, not separate VMs",
+  "recorded_at": "2026-10-22T07:25:20.906200+00:00",
+  "benign_alerts": 0,
+  "burst_alerts": 1,
+  "burst_max_score": 75,
+  "measured_alert_latency_seconds": 10.782,
+  "events_observed": 130,
+  "benign_scenario": {
+    "scenario": "benign",
+    "started_at": "2026-10-22T07:24:55.402095+00:00",
+    "finished_at": "2026-10-22T07:24:56.405972+00:00",
+    "operations": 5,
+    "description": "Harmless generated file workload; not ransomware ground truth"
+  },
+  "burst_scenario": {
+    "scenario": "burst",
+    "started_at": "2026-10-22T07:25:10.134023+00:00",
+    "finished_at": "2026-10-22T07:25:10.178663+00:00",
+    "operations": 60,
+    "description": "Harmless generated file workload; not ransomware ground truth"
+  }
+}

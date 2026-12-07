@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sentinel · Endpoint activity</title><link rel="stylesheet" href="/static/styles.css"><script src="/static/app.js" defer></script></head>
+<body>
+<section id="login-screen" class="login-screen">
+  <div class="login-card"><div class="brand"><span class="brand-mark">S</span><span>SENTINEL<small>FILE BEHAVIOR MONITOR</small></span></div>
+  <span class="eyebrow">OPERATOR ACCESS</span><h1>See the signals.<br>Understand the activity.</h1><p>Sign in to your central monitoring console.</p>
+  <form id="login-form"><label for="password">Operator password</label><input id="password" type="password" autocomplete="current-password" required maxlength="1024"><button type="submit" class="primary">Open console <span>→</span></button><p id="login-error" role="alert"></p></form>
+  <div class="login-foot">Experimental detection · Milestone 01<br>Metadata only. Your file contents stay on the endpoint.</div></div>
+</section>
+<div id="console" hidden>
+  <aside class="sidebar"><div class="brand"><span class="brand-mark">S</span><span>SENTINEL<small>ENDPOINT OBSERVABILITY</small></span></div>
+    <p class="nav-label">WORKSPACE</p><nav><a href="#overview" class="active">◈ <span>Overview</span></a><a href="#activity">≋ <span>File activity</span></a><a href="#alerts">◇ <span>Detection alerts</span></a><a href="#windows">▥ <span>Behavior windows</span></a></nav>
+    <div class="sidebar-bottom"><span class="experimental">RESEARCH BUILD</span><p>Rules — experimental thresholds</p><small>Scores indicate rule matches, not ransomware probabilities.</small><button id="logout" class="quiet">Sign out ↗</button></div>
+  </aside>
+  <main id="overview"><header><div><span class="eyebrow">SECURITY OPERATIONS / OVERVIEW</span><h1>Endpoint activity</h1><p class="subtitle">A clear view of file behavior across your monitored endpoints.</p></div><div class="live-pill" id="connection">● Connecting</div></header>
+    <div class="toolbar"><label for="endpoint">Monitoring scope</label><select id="endpoint"><option value="">All endpoints</option></select><span id="updated">Waiting for telemetry</span><button id="refresh" class="secondary">↻ Refresh</button></div>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <section class="metrics" aria-label="Monitoring summary">
+      <article class="metric"><span>CONNECTED ENDPOINTS</span><strong id="online-count">—</strong><small id="endpoint-count">No endpoint data</small></article>
+      <article class="metric"><span>FILE EVENTS</span><strong id="event-count">—</strong><small>Within retained history</small></article>
+      <article class="metric"><span>DETECTION ALERTS</span><strong id="alert-count">—</strong><small>Elevated and high rule scores</small></article>
+      <article class="metric"><span>DELAYED / EXCLUDED</span><strong id="excluded-count">—</strong><small>Not used for live scoring</small></article>
+    </section>
+    <div class="split"><section class="panel"><div class="panel-title"><div><span class="eyebrow">FLEET HEALTH</span><h2>Monitored endpoints</h2></div><span class="muted">Heartbeat every 10s</span></div><div id="endpoint-cards" class="endpoint-cards"></div></section>
+    <section class="panel guidance"><span class="eyebrow">DETECTION ENGINE</span><h2>Behavior, with context.</h2><p>The engine combines file activity, renames, extension changes, deletion bursts, and sampled entropy.</p><div class="score-scale"><span>Low<br><b>0–39</b></span><span>Elevated<br><b>40–69</b></span><span>High<br><b>70–100</b></span></div><small>10-second windows · Explainable rules<br>High entropy alone does not trigger an alert.</small></section></div>
+    <section id="alerts" class="panel"><div class="panel-title"><div><span class="eyebrow">INVESTIGATE</span><h2>Detection alerts</h2></div><span class="muted">Select an alert for its evidence</span></div><div id="alert-list"></div><button id="more-alerts" class="secondary" hidden>Load older alerts</button></section>
+    <section id="activity" class="panel"><div class="panel-title"><div><span class="eyebrow">TELEMETRY STREAM</span><h2>Recent file activity</h2></div><span id="activity-state" class="muted">Live · 2s refresh</span></div><div class="table-wrap"><table><thead><tr><th>Observed</th><th>Endpoint</th><th>Operation</th><th>Relative path</th><th>Entropy</th><th>Eligibility</th></tr></thead><tbody id="event-rows"></tbody></table></div><button id="more-events" class="secondary" hidden>Load older events</button></section>
+    <section id="windows" class="panel"><div class="panel-title"><div><span class="eyebrow">FEATURE EXTRACTION</span><h2>Closed behavior windows</h2></div><span class="muted">Server receipt time · 10 seconds</span></div><div class="table-wrap"><table><thead><tr><th>Window start</th><th>Endpoint</th><th>Files</th><th>Modified</th><th>Renamed</th><th>Extensions</th><th>Deleted</th><th>Excluded</th><th>Score</th></tr></thead><tbody id="window-rows"></tbody></table></div><button id="more-windows" class="secondary" hidden>Load older windows</button></section>
+    <footer>Sentinel / Academic research prototype <span>Alerting only · No automated containment</span></footer>
+  </main>
+</div>
+</body></html>

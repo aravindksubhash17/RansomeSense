@@ -1,0 +1,5 @@
+# Paths are relative to this configuration file. Use forward slashes on Windows.
+root = "../runtime/watched"
+state = "../runtime/agent"
+credential_file = "../runtime/vm-01.agent.secret"
+allow_isolated_http = false
