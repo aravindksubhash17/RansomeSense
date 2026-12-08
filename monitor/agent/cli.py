@@ -54,7 +54,8 @@ def main():
     values=load_agent(args.config)
     with instance_lock(values['state']):
         spool=Spool(values['state']/'spool.db')
-        collector=Collector(values['root'],spool.enqueue,spool.increment)
+        collector=Collector(values['root'],spool.enqueue,spool.increment,
+                            sample_report=spool.record_sample,recovery_paths=spool.sampling_issues(),baseline_store=spool)
         sender=Sender(spool,values['server_url'],values['endpoint_id'],values['secret'])
         requested,stop=Event(),Event()
         signal.signal(signal.SIGINT,lambda *_:requested.set())

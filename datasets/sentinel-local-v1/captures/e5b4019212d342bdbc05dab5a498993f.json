@@ -1,0 +1,37 @@
+{
+  "capture_id": "e5b4019212d342bdbc05dab5a498993f",
+  "scenario": "archive_creation",
+  "source_kind": "controlled_benign",
+  "seed": 20261508,
+  "started_at": "2026-12-07T18:06:05.371009+00:00",
+  "finished_at": "2026-12-07T18:06:17.387193+00:00",
+  "fixture_count": 48,
+  "workload": {
+    "scenario": "archive_creation",
+    "operations": 6,
+    "real_malware": false,
+    "source_kind": "controlled_benign"
+  },
+  "warmup_events_discarded": 0,
+  "quality": {
+    "training_eligible": true,
+    "reasons": [],
+    "health": {
+      "dropped_events": 0,
+      "collection_errors": 0,
+      "recovered_samples": 0,
+      "active_sampling_errors": 0,
+      "queue_depth": 0,
+      "baseline_status": "ready",
+      "baseline_scanned": 48,
+      "baseline_reused": 0,
+      "baseline_scan_errors": 0,
+      "baseline_files": 54,
+      "collector_queue_at_stop": 0,
+      "pending_samples_at_stop": 0,
+      "collector_dropped_events": 0,
+      "workload_overran": false,
+      "observer_alive": false
+    }
+  }
+}

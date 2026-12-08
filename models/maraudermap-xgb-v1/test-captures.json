@@ -1,0 +1,14 @@
+{
+  "benign/firefox": {
+    "label": 0,
+    "max_probability": 0.7567241191864014,
+    "windows": 125,
+    "positive_windows": 16
+  },
+  "ransomware/3ff1b90dbad5d78397fdc731c3a3c080d91fc488ac9152793b538b74a1e2d8f3.txt": {
+    "label": 1,
+    "max_probability": 0.8098650574684143,
+    "windows": 7,
+    "positive_windows": 6
+  }
+}

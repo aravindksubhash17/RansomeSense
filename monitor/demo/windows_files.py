@@ -24,8 +24,9 @@ def kernel_api():
 @contextmanager
 def pin_directory(path,expected):
     api=kernel_api()
-    # No FILE_SHARE_DELETE: the directory cannot be renamed while this handle lives.
-    handle=api.CreateFileW(str(path),0,3,None,3,0x02000000|0x00200000,None)
+    # FILE_LIST_DIRECTORY participates in share checks; a zero-access metadata
+    # handle does not block renames on Windows, even without FILE_SHARE_DELETE.
+    handle=api.CreateFileW(str(path),1,3,None,3,0x02000000|0x00200000,None)
     if handle==wintypes.HANDLE(-1).value:raise ctypes.WinError(ctypes.get_last_error())
     try:
         if identity(path)!=expected:raise ValueError('Demo directory identity changed')

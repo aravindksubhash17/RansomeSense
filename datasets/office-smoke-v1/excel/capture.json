@@ -1,0 +1,63 @@
+{
+  "application": "excel",
+  "recording_protocol": "native_office_ui_smoke_v1",
+  "feature_profile": "sentinel_collector_v1",
+  "source": "installed Office application, desktop UI, generated local files",
+  "training_admitted": false,
+  "started_at": "2026-12-08T06:25:14.022176+00:00",
+  "finished_at": "2026-12-08T06:29:21.600176+00:00",
+  "program": {
+    "application": "excel",
+    "family": "spreadsheet",
+    "available": true,
+    "path": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+    "version": "16.0.20625.20174",
+    "sha256": "e19a5ad31aaf6adaf351eb6bacd346373d80e372a26daa3f1fe880f285428555"
+  },
+  "health": {
+    "dropped_events": 0,
+    "collection_errors": 18,
+    "recovered_samples": 0,
+    "active_sampling_errors": 0,
+    "queue_depth": 0,
+    "baseline_status": "ready",
+    "baseline_scanned": 16,
+    "baseline_reused": 0,
+    "baseline_scan_errors": 0,
+    "baseline_files": 17,
+    "collector_queue": 0,
+    "pending_samples": 0,
+    "observer_queue": 0,
+    "observer_alive": true,
+    "worker_alive": true
+  },
+  "timeout": false,
+  "shutdown_complete": true,
+  "ui_operations_verified": true,
+  "files": [
+    {
+      "path": "outputs/excel-check.xlsx",
+      "bytes": 9441,
+      "sha256": "b72fc5c504a5d3fad4486a095b3e379c2be1387d0159c565bf2c90d9bd10c768"
+    }
+  ],
+  "events": 28,
+  "operations": {
+    "create": true,
+    "save": true,
+    "reopened_content_verified": true,
+    "edit": true,
+    "resave": true,
+    "closed": true,
+    "initial": {
+      "phase": "initial_save",
+      "bytes": 9434,
+      "sha256": "5ce38401c11d5e2db133171c43cb485b758e678c37ce9accd991dc6cc70fa95d",
+      "formula_value": 60,
+      "verified": true
+    },
+    "final_formula_value": 70,
+    "final_sha256": "b72fc5c504a5d3fad4486a095b3e379c2be1387d0159c565bf2c90d9bd10c768"
+  },
+  "raw_sha256": "ec7bbf7f9148036e603c3ec0972f2925a7a9ed64b6ca0f7cbcad09e0b1818a76"
+}

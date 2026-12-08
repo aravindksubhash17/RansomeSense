@@ -1,0 +1,2192 @@
+{
+  "policy_version": "distinct_mutations_git_maintenance_v1",
+  "rule_version": "17efb84261fd",
+  "previous_application_alerts": {
+    "git_checkout": 13,
+    "robocopy": 0,
+    "seven_zip": 0
+  },
+  "native_scenarios": {
+    "archive_creation": {
+      "captures": 3,
+      "sessions_with_alerts": 0,
+      "alerts": 0,
+      "events": 45
+    },
+    "backup_overwrite": {
+      "captures": 3,
+      "sessions_with_alerts": 2,
+      "alerts": 2,
+      "events": 140
+    },
+    "bulk_copy": {
+      "captures": 3,
+      "sessions_with_alerts": 0,
+      "alerts": 0,
+      "events": 320
+    },
+    "bulk_rename": {
+      "captures": 3,
+      "sessions_with_alerts": 3,
+      "alerts": 3,
+      "events": 241
+    },
+    "cache_churn": {
+      "captures": 3,
+      "sessions_with_alerts": 3,
+      "alerts": 3,
+      "events": 451
+    },
+    "delete_recreate": {
+      "captures": 3,
+      "sessions_with_alerts": 3,
+      "alerts": 3,
+      "events": 450
+    },
+    "document_edits": {
+      "captures": 3,
+      "sessions_with_alerts": 0,
+      "alerts": 0,
+      "events": 18
+    },
+    "git_checkout": {
+      "captures": 3,
+      "sessions_with_alerts": 0,
+      "alerts": 0,
+      "events": 1862
+    },
+    "overwrite_rename": {
+      "captures": 3,
+      "sessions_with_alerts": 3,
+      "alerts": 3,
+      "events": 384
+    },
+    "partial_overwrite": {
+      "captures": 3,
+      "sessions_with_alerts": 0,
+      "alerts": 0,
+      "events": 35
+    },
+    "random_overwrite": {
+      "captures": 3,
+      "sessions_with_alerts": 3,
+      "alerts": 3,
+      "events": 140
+    },
+    "robocopy": {
+      "captures": 3,
+      "sessions_with_alerts": 0,
+      "alerts": 0,
+      "events": 1152
+    },
+    "seven_zip": {
+      "captures": 3,
+      "sessions_with_alerts": 0,
+      "alerts": 0,
+      "events": 883
+    }
+  },
+  "fresh_git": [
+    {
+      "capture_id": "25fa483f98244cd185b6478a64728206",
+      "scenario": "git_checkout",
+      "fresh": true,
+      "events": 619,
+      "raw_sha256": "e1b17b5bd1fed2cd482140f9fdc67a00532c0b05cf503674efd0933f08eda999",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 174,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 93,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 62,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 5,
+      "maximum_score": 25,
+      "alerts": []
+    }
+  ],
+  "captures": [
+    {
+      "capture_id": "945e3b2244ae4c7391ab942e70fd4582",
+      "scenario": "document_edits",
+      "fresh": false,
+      "events": 6,
+      "raw_sha256": "2d4bd972864b267b8ec03d78f213974462315369730308465a48ce9dad835104",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 32,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 32,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 1,
+      "maximum_score": 0,
+      "alerts": []
+    },
+    {
+      "capture_id": "d2e872fd9cc3456ca5d3874f56ec049f",
+      "scenario": "document_edits",
+      "fresh": false,
+      "events": 6,
+      "raw_sha256": "cb63ae9f7fc0a3509a1867109bcbcc31399e8b9b4ba78af69abd3c5038bc3cc2",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 48,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 48,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 1,
+      "maximum_score": 0,
+      "alerts": []
+    },
+    {
+      "capture_id": "6dd6b07b98b341e3a4fa9f6bc66e70a2",
+      "scenario": "document_edits",
+      "fresh": false,
+      "events": 6,
+      "raw_sha256": "09c3695530f0729d048745c9b65fc5b15e9b19907cd809dee31c34c8885ff02c",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 60,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 60,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 1,
+      "maximum_score": 0,
+      "alerts": []
+    },
+    {
+      "capture_id": "015a0aabcdff4a4fa8f4f7b9c582119c",
+      "scenario": "bulk_copy",
+      "fresh": false,
+      "events": 71,
+      "raw_sha256": "0f80741f441086b3eab765ed4431a787755f5897879ffdb07f29678c8bd98114",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 32,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 64,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 1,
+      "maximum_score": 25,
+      "alerts": []
+    },
+    {
+      "capture_id": "28fc5c8c6cf44a479c65d3d8e6e6f398",
+      "scenario": "bulk_copy",
+      "fresh": false,
+      "events": 110,
+      "raw_sha256": "6428822c11897ded26182c74b2d6558d4dd1ea3ff5ed4303d4e2cb42d6bec638",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 48,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 96,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 1,
+      "maximum_score": 25,
+      "alerts": []
+    },
+    {
+      "capture_id": "fe571376b0b043e8aa61d2fb39afb278",
+      "scenario": "bulk_copy",
+      "fresh": false,
+      "events": 139,
+      "raw_sha256": "ae671b53827059c31282838efc1535990b5ada3b26fd57f158bfb21d897205d0",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 60,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 120,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 1,
+      "maximum_score": 25,
+      "alerts": []
+    },
+    {
+      "capture_id": "e382e9a957df44f988a154e2369be15d",
+      "scenario": "bulk_rename",
+      "fresh": false,
+      "events": 56,
+      "raw_sha256": "b36e21ece185f7b0b2f1b88d6e7759fb8dc28ded0d66e91dfb8443da059aa35b",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 32,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 32,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 1,
+      "maximum_score": 40,
+      "alerts": [
+        {
+          "score": 40,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 56,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 24,
+              "threshold": 20,
+              "points": 15
+            }
+          ],
+          "rule_counts": {
+            "deleted": 24,
+            "renamed": 8,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "cf71d47a50484da38d2da97bddb3f574",
+      "scenario": "bulk_rename",
+      "fresh": false,
+      "events": 79,
+      "raw_sha256": "da20507559e31a730b3fa7d2cc5cf1700c3cbd72957781e07575f2f92e097275",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 48,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 48,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 1,
+      "maximum_score": 40,
+      "alerts": [
+        {
+          "score": 40,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 79,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 31,
+              "threshold": 20,
+              "points": 15
+            }
+          ],
+          "rule_counts": {
+            "deleted": 31,
+            "renamed": 17,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "89fb7ee0cf3d48bfa86baae536a6ce79",
+      "scenario": "bulk_rename",
+      "fresh": false,
+      "events": 106,
+      "raw_sha256": "48861ccb19450f1b88a1e42d3628999a0012a92ef74f6c6f04d44c2504ba9797",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 60,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 60,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 2,
+      "maximum_score": 40,
+      "alerts": [
+        {
+          "score": 40,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 106,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 46,
+              "threshold": 20,
+              "points": 15
+            }
+          ],
+          "rule_counts": {
+            "deleted": 46,
+            "renamed": 14,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "cf1d6873d4d447abae2a2d71502e549b",
+      "scenario": "archive_creation",
+      "fresh": false,
+      "events": 14,
+      "raw_sha256": "2c73d4f0d17d23231c84637db8b48f939fed06c5fb4a01a39c32cb0a7e7cccbf",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 32,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 38,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 1,
+      "maximum_score": 0,
+      "alerts": []
+    },
+    {
+      "capture_id": "9dd6c3ad756b44d1aa36851562959b2d",
+      "scenario": "archive_creation",
+      "fresh": false,
+      "events": 15,
+      "raw_sha256": "6b2845f760c162a840935933453fe942b55c71280c6e0a17415863f08c7fa0b6",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 48,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 54,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 2,
+      "maximum_score": 0,
+      "alerts": []
+    },
+    {
+      "capture_id": "1a39b7a72cbc418593334574d7224a6f",
+      "scenario": "archive_creation",
+      "fresh": false,
+      "events": 16,
+      "raw_sha256": "c0b405ca552096806a9d3044bc97a8b8eec0f0fd5c8abf162649f9fc4739be5c",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 60,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 66,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 1,
+      "maximum_score": 0,
+      "alerts": []
+    },
+    {
+      "capture_id": "2fe2325f2ce9422fab362a2e6ea88f71",
+      "scenario": "backup_overwrite",
+      "fresh": false,
+      "events": 32,
+      "raw_sha256": "350f9dd5d123091757af5c67ff7c0cfbb86c726cdd39b47116358c667afdd35d",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 32,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 32,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 1,
+      "maximum_score": 25,
+      "alerts": []
+    },
+    {
+      "capture_id": "2fb120719234405c8109bf5ef0f5b331",
+      "scenario": "backup_overwrite",
+      "fresh": false,
+      "events": 48,
+      "raw_sha256": "7922fccfa2e737067d37dfe3a2136fca039b9b9b7ccaafea7356c01bde41a58c",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 48,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 48,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 1,
+      "maximum_score": 50,
+      "alerts": [
+        {
+          "score": 50,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 48,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "modified_files",
+              "observed": 48,
+              "threshold": 20,
+              "points": 25,
+              "entropy_increase_files": 5,
+              "minimum_samples": 5,
+              "entropy_threshold": 1.0
+            }
+          ],
+          "rule_counts": {
+            "deleted": 0,
+            "renamed": 0,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "7d0f1c766ad6425ca7b3711b5e5ef2e8",
+      "scenario": "backup_overwrite",
+      "fresh": false,
+      "events": 60,
+      "raw_sha256": "5aa4f56d52babab4ed7fdf7bb8f7caa9e1dcb2bfc2e6ee1edae4331a16427459",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 60,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 60,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 2,
+      "maximum_score": 60,
+      "alerts": [
+        {
+          "score": 60,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 34,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "positive_entropy_delta",
+              "observed": 1.0382993113050019,
+              "threshold": 1.0,
+              "comparable_samples": 34,
+              "minimum_samples": 5,
+              "points": 10
+            },
+            {
+              "signal": "modified_files",
+              "observed": 34,
+              "threshold": 20,
+              "points": 25,
+              "entropy_increase_files": 7,
+              "minimum_samples": 5,
+              "entropy_threshold": 1.0
+            }
+          ],
+          "rule_counts": {
+            "deleted": 0,
+            "renamed": 0,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "ae6ffbca770349edae68a17b60d25465",
+      "scenario": "cache_churn",
+      "fresh": false,
+      "events": 101,
+      "raw_sha256": "b994eb13e412be556f8e6bac606cc4bf7cafaea9399aa62efed6b00ef2397d57",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 6,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 32,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 32,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 1,
+      "maximum_score": 40,
+      "alerts": [
+        {
+          "score": 40,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 32,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 32,
+              "threshold": 20,
+              "points": 15
+            }
+          ],
+          "rule_counts": {
+            "deleted": 32,
+            "renamed": 0,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "4bee88c1aa5149968c7b8ff6f1d50471",
+      "scenario": "cache_churn",
+      "fresh": false,
+      "events": 156,
+      "raw_sha256": "e8a26aaa332884242f2deb1c5feacd600eedcad2fc57319520e61aa2a66df531",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 13,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 48,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 48,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 2,
+      "maximum_score": 40,
+      "alerts": [
+        {
+          "score": 40,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 48,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 48,
+              "threshold": 20,
+              "points": 15
+            }
+          ],
+          "rule_counts": {
+            "deleted": 48,
+            "renamed": 0,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "3b8bced6a3a8422d804f35ac200aac22",
+      "scenario": "cache_churn",
+      "fresh": false,
+      "events": 194,
+      "raw_sha256": "a3b0807d48894514f5b59d5b46eec3c4e9a767489f83adeb4ea17f9069613c12",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 8,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 60,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 60,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 2,
+      "maximum_score": 40,
+      "alerts": [
+        {
+          "score": 40,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 52,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 51,
+              "threshold": 20,
+              "points": 15
+            }
+          ],
+          "rule_counts": {
+            "deleted": 51,
+            "renamed": 0,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "e6b383d703c64ffb83da87eefe64ae6b",
+      "scenario": "random_overwrite",
+      "fresh": false,
+      "events": 32,
+      "raw_sha256": "4cb33b95fb309b673c232fac59dfd57fe0bfd6fb6db563661cda0b50aab372fb",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 32,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 32,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 2,
+      "maximum_score": 60,
+      "alerts": [
+        {
+          "score": 60,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 32,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "positive_entropy_delta",
+              "observed": 3.544186735085701,
+              "threshold": 1.0,
+              "comparable_samples": 32,
+              "minimum_samples": 5,
+              "points": 10
+            },
+            {
+              "signal": "modified_files",
+              "observed": 32,
+              "threshold": 20,
+              "points": 25,
+              "entropy_increase_files": 26,
+              "minimum_samples": 5,
+              "entropy_threshold": 1.0
+            }
+          ],
+          "rule_counts": {
+            "deleted": 0,
+            "renamed": 0,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "edabff78852648579651692729d6a668",
+      "scenario": "random_overwrite",
+      "fresh": false,
+      "events": 48,
+      "raw_sha256": "3a6cf70d91f44bdd2f56df68ec00d5ddd61d33765bc33bbb9d4a32f468313c69",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 48,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 48,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 1,
+      "maximum_score": 60,
+      "alerts": [
+        {
+          "score": 60,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 48,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "positive_entropy_delta",
+              "observed": 3.491047869654755,
+              "threshold": 1.0,
+              "comparable_samples": 48,
+              "minimum_samples": 5,
+              "points": 10
+            },
+            {
+              "signal": "modified_files",
+              "observed": 48,
+              "threshold": 20,
+              "points": 25,
+              "entropy_increase_files": 39,
+              "minimum_samples": 5,
+              "entropy_threshold": 1.0
+            }
+          ],
+          "rule_counts": {
+            "deleted": 0,
+            "renamed": 0,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "d399a29535834bfcb9305d0e3d7c0046",
+      "scenario": "random_overwrite",
+      "fresh": false,
+      "events": 60,
+      "raw_sha256": "ef0d9aa87be57576d2ae8afbdbe8f7fa011409d6721787558f8bbce83d7b864c",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 60,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 60,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 1,
+      "maximum_score": 60,
+      "alerts": [
+        {
+          "score": 60,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 60,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "positive_entropy_delta",
+              "observed": 3.3579479118589997,
+              "threshold": 1.0,
+              "comparable_samples": 60,
+              "minimum_samples": 5,
+              "points": 10
+            },
+            {
+              "signal": "modified_files",
+              "observed": 60,
+              "threshold": 20,
+              "points": 25,
+              "entropy_increase_files": 48,
+              "minimum_samples": 5,
+              "entropy_threshold": 1.0
+            }
+          ],
+          "rule_counts": {
+            "deleted": 0,
+            "renamed": 0,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "1b95c03409b2450d8b764230a8d4ae13",
+      "scenario": "overwrite_rename",
+      "fresh": false,
+      "events": 86,
+      "raw_sha256": "4c13473ee6932cc6882afa178ffe418237f515a53e2f7b33c56e6f4595866fd3",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 32,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 32,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 1,
+      "maximum_score": 100,
+      "alerts": [
+        {
+          "score": 100,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 54,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "extension_changes",
+              "observed": 10,
+              "threshold": 10,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 22,
+              "threshold": 20,
+              "points": 15
+            },
+            {
+              "signal": "positive_entropy_delta",
+              "observed": 3.4173287008312703,
+              "threshold": 1.0,
+              "comparable_samples": 32,
+              "minimum_samples": 5,
+              "points": 10
+            },
+            {
+              "signal": "modified_files",
+              "observed": 32,
+              "threshold": 20,
+              "points": 25,
+              "entropy_increase_files": 26,
+              "minimum_samples": 5,
+              "entropy_threshold": 1.0
+            }
+          ],
+          "rule_counts": {
+            "deleted": 22,
+            "renamed": 10,
+            "extension_changes": 10
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "88fe0f19c18b47e68ad7a6598f53450a",
+      "scenario": "overwrite_rename",
+      "fresh": false,
+      "events": 134,
+      "raw_sha256": "6e99b9a9365ee202d4c4ad17c2f45d7740962d2949cfc14d5b032b6def35d287",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 48,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 48,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 2,
+      "maximum_score": 100,
+      "alerts": [
+        {
+          "score": 100,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 86,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "extension_changes",
+              "observed": 10,
+              "threshold": 10,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 38,
+              "threshold": 20,
+              "points": 15
+            },
+            {
+              "signal": "positive_entropy_delta",
+              "observed": 3.4310015085867143,
+              "threshold": 1.0,
+              "comparable_samples": 48,
+              "minimum_samples": 5,
+              "points": 10
+            },
+            {
+              "signal": "modified_files",
+              "observed": 48,
+              "threshold": 20,
+              "points": 25,
+              "entropy_increase_files": 39,
+              "minimum_samples": 5,
+              "entropy_threshold": 1.0
+            }
+          ],
+          "rule_counts": {
+            "deleted": 38,
+            "renamed": 10,
+            "extension_changes": 10
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "5c09157ea0b04425ac6478c824c307ff",
+      "scenario": "overwrite_rename",
+      "fresh": false,
+      "events": 164,
+      "raw_sha256": "9665df2d1029f60b43a82f6fa45819282fa2f056731afbfc366181d664b2deb5",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 60,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 60,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 2,
+      "maximum_score": 100,
+      "alerts": [
+        {
+          "score": 100,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 92,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "extension_changes",
+              "observed": 14,
+              "threshold": 10,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 39,
+              "threshold": 20,
+              "points": 15
+            },
+            {
+              "signal": "positive_entropy_delta",
+              "observed": 3.488421374215333,
+              "threshold": 1.0,
+              "comparable_samples": 53,
+              "minimum_samples": 5,
+              "points": 10
+            },
+            {
+              "signal": "modified_files",
+              "observed": 53,
+              "threshold": 20,
+              "points": 25,
+              "entropy_increase_files": 41,
+              "minimum_samples": 5,
+              "entropy_threshold": 1.0
+            }
+          ],
+          "rule_counts": {
+            "deleted": 39,
+            "renamed": 14,
+            "extension_changes": 14
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "71418027764944669683c325012bebff",
+      "scenario": "delete_recreate",
+      "fresh": false,
+      "events": 99,
+      "raw_sha256": "731a9404c9ed956c6f6bba7c0c1f16160ef67cae7c8778bf4bb5178d3587dd47",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 32,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 32,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 2,
+      "maximum_score": 40,
+      "alerts": [
+        {
+          "score": 40,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 32,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 32,
+              "threshold": 20,
+              "points": 15
+            }
+          ],
+          "rule_counts": {
+            "deleted": 32,
+            "renamed": 0,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "0570fc99b4b646d8a20b62061403571c",
+      "scenario": "delete_recreate",
+      "fresh": false,
+      "events": 155,
+      "raw_sha256": "695ac64b4715f447c9f8dad318dce94f68ae936d478ba2e49dad93cce88ed516",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 48,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 48,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 1,
+      "maximum_score": 40,
+      "alerts": [
+        {
+          "score": 40,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 48,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 48,
+              "threshold": 20,
+              "points": 15
+            }
+          ],
+          "rule_counts": {
+            "deleted": 48,
+            "renamed": 0,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "22586970b9224cee9dd1a7d3b83b72de",
+      "scenario": "delete_recreate",
+      "fresh": false,
+      "events": 196,
+      "raw_sha256": "57d588cad6c58e37d74cd4a3eb6bea4e70b97cd7b6626ea6d3c97c74c85359a1",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 60,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 60,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 1,
+      "closed_buckets": 1,
+      "maximum_score": 40,
+      "alerts": [
+        {
+          "score": 40,
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 60,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 60,
+              "threshold": 20,
+              "points": 15
+            }
+          ],
+          "rule_counts": {
+            "deleted": 60,
+            "renamed": 0,
+            "extension_changes": 0
+          },
+          "git_maintenance": {
+            "repositories": [],
+            "pack_pairs": 0,
+            "accounted_deleted_paths": 0,
+            "accounted_move_pairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "capture_id": "a61460648e834225ba93500a0b762f8e",
+      "scenario": "partial_overwrite",
+      "fresh": false,
+      "events": 8,
+      "raw_sha256": "759e8e2f6d545f9ecef0943d51a9c511321d0a8964e2bcddc10473aa17217a82",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 32,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 32,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 1,
+      "maximum_score": 0,
+      "alerts": []
+    },
+    {
+      "capture_id": "98cefa6755a442d88079ecad8d6a9edf",
+      "scenario": "partial_overwrite",
+      "fresh": false,
+      "events": 12,
+      "raw_sha256": "5cc94ac2977d2f01cb443599076cd70ee72a3cc9221a4bb5f46c369476f92254",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 48,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 48,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 2,
+      "maximum_score": 0,
+      "alerts": []
+    },
+    {
+      "capture_id": "4a3c8877bf614684905ecbeb816ad183",
+      "scenario": "partial_overwrite",
+      "fresh": false,
+      "events": 15,
+      "raw_sha256": "6c10d3dcffbc5588b0d20c115cd59977e049c40c0790b712e40a6c74727663b9",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 60,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 60,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 1,
+      "maximum_score": 0,
+      "alerts": []
+    },
+    {
+      "capture_id": "c01925abd7974ab8965d08e82d5f20ee",
+      "scenario": "seven_zip",
+      "fresh": false,
+      "events": 291,
+      "raw_sha256": "8bd4ca4eb5876e61efcb2bcc7c73d19476a835e326cb94d220376a95fd701e99",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 118,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 5,
+      "maximum_score": 35,
+      "alerts": []
+    },
+    {
+      "capture_id": "eeb9f61724c24c088ea20c815ac4042c",
+      "scenario": "seven_zip",
+      "fresh": false,
+      "events": 293,
+      "raw_sha256": "58b7764e4acb985ffbdcb97b7a5990c0ee10a84279cfb235ce6d74b55af80046",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 118,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 4,
+      "maximum_score": 35,
+      "alerts": []
+    },
+    {
+      "capture_id": "4050ae087c38445cafe2151e7237e1fb",
+      "scenario": "robocopy",
+      "fresh": false,
+      "events": 384,
+      "raw_sha256": "4178b531296af044b39b826b42353323d544c57c41df5423297c658876638320",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 112,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 4,
+      "maximum_score": 25,
+      "alerts": []
+    },
+    {
+      "capture_id": "9cd238bbe95a4e66bbe1f303bcd4a522",
+      "scenario": "seven_zip",
+      "fresh": false,
+      "events": 299,
+      "raw_sha256": "f0973d92fd4cf3af4523863d9a2063192e5c65f87e3b7e1eb4a96e6eeada5acf",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 118,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 4,
+      "maximum_score": 35,
+      "alerts": []
+    },
+    {
+      "capture_id": "3f26426815e84348b95bd47037ef1998",
+      "scenario": "robocopy",
+      "fresh": false,
+      "events": 384,
+      "raw_sha256": "57b6f84dd6721f4d4a808474594876e132d8cd3e11aaf568630fa4f47202a548",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 112,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 5,
+      "maximum_score": 25,
+      "alerts": []
+    },
+    {
+      "capture_id": "4e7b567f67d04b76b1fdd917a0a7a6ef",
+      "scenario": "git_checkout",
+      "fresh": false,
+      "events": 619,
+      "raw_sha256": "8187fcc879bbb3c3c4d8419932b361ade518ce23d9a951e42d5e10c3b2a9a73c",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 170,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 93,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 62,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 4,
+      "maximum_score": 25,
+      "alerts": []
+    },
+    {
+      "capture_id": "70fd52473cd14e7985c9d1a43e0bfbdd",
+      "scenario": "robocopy",
+      "fresh": false,
+      "events": 384,
+      "raw_sha256": "c71cb45f2b0ecc2e14eeb16b916dca1f23d89428dbf2c8966f14b78e0a2c92e5",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 112,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 4,
+      "maximum_score": 25,
+      "alerts": []
+    },
+    {
+      "capture_id": "d7a07d06e0f3424c836d253b19778366",
+      "scenario": "git_checkout",
+      "fresh": false,
+      "events": 621,
+      "raw_sha256": "fa5bbfdf73176b4a4d5c862e458b781567d761380bc467a573a5fc46734b07bf",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 172,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 93,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 62,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 5,
+      "maximum_score": 25,
+      "alerts": []
+    },
+    {
+      "capture_id": "da66a7208712424b8d254840878983bb",
+      "scenario": "git_checkout",
+      "fresh": false,
+      "events": 622,
+      "raw_sha256": "9f0b90aab9e08de3a4bd7fce117c566bac345d70e2d446aea6099318cf2f69f9",
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 174,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 93,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 62,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "native_offline_alerts": 0,
+      "closed_buckets": 5,
+      "maximum_score": 25,
+      "alerts": []
+    }
+  ],
+  "limitations": [
+    "Replay preserves local receipts and groups equal timestamps; it does not reproduce live network delivery.",
+    "All recordings use generated files on one host; positives are simulations, not genuine ransomware.",
+    "Interval-local Git pattern is not process attribution; exact imitation remains ambiguous.",
+    "Existing first-64-KiB sampling blind spot remains unchanged."
+  ],
+  "verification": {
+    "test_passed": 260,
+    "test_skipped": 2,
+    "new_detection_tests": 58,
+    "suite_seconds": 142.16,
+    "dependency_check": "passed",
+    "compilation": "passed",
+    "native_v2_integrity": "passed",
+    "native_v3_integrity": "passed",
+    "independent_review": "three Important findings fixed and regression-tested; one Minor fixture-count guard deferred"
+  },
+  "activation": {
+    "server_status": 200,
+    "endpoint": "vm-01",
+    "heartbeat_age_seconds": 3.309137,
+    "health": {
+      "queue_depth": 0,
+      "dropped_events": 0,
+      "active_sampling_errors": 0,
+      "baseline_status": "ready",
+      "delivery_status": "connected"
+    },
+    "benign_probe": "git-policy-check-85125f3664a9.txt",
+    "decision": {
+      "score": 0,
+      "severity": "low",
+      "policy_version": "distinct_mutations_git_maintenance_v1",
+      "rules": [],
+      "config_version": "17efb84261fd",
+      "window_start": 1796710072.30944,
+      "window_end": 1796710082.30944
+    },
+    "historical_alerts": 3
+  }
+}

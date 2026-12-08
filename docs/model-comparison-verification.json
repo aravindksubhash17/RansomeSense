@@ -1,0 +1,151 @@
+{
+  "verified_at": "2026-12-08T08:45:31.955253+00:00",
+  "experiments": {
+    "sentinel-model-comparison-v1": {
+      "manifest_sha256": "acbc23203dc7d2fc90a56ff5beac9871355be5e48b608334151a9a422a68e45a",
+      "dataset_rows": 1059,
+      "group_overlap": 0,
+      "models": {
+        "random_forest": {
+          "confusion_matrix": [
+            [
+              237,
+              81
+            ],
+            [
+              0,
+              15
+            ]
+          ],
+          "exact_saved_prediction_match": true,
+          "office_flags": {
+            "word": 41,
+            "excel": 40
+          }
+        },
+        "xgboost": {
+          "confusion_matrix": [
+            [
+              318,
+              0
+            ],
+            [
+              1,
+              14
+            ]
+          ],
+          "exact_saved_prediction_match": true,
+          "office_flags": {
+            "word": 0,
+            "excel": 0
+          }
+        }
+      },
+      "assessment": {
+        "feature_profile": "sentinel_collector_v1",
+        "selected_algorithm": "random_forest",
+        "selected_candidate_passes_observed_checks": false,
+        "finalists": {
+          "random_forest": {
+            "passed": false,
+            "failures": [
+              "test false-positive rate exceeds the 0 budget or is undefined",
+              "word benign windows were flagged or the result is invalid",
+              "excel benign windows were flagged or the result is invalid"
+            ]
+          },
+          "xgboost": {
+            "passed": true,
+            "failures": []
+          }
+        },
+        "promotion_ready": false,
+        "live_enabled": false,
+        "meaning": "Passing these observed checks is necessary but not sufficient for live deployment.",
+        "selection_unchanged": true,
+        "threshold_unchanged": true,
+        "limitation": "This audit does not turn reused or limited holdouts into independent deployment evidence."
+      },
+      "training_snapshot_hashes_match": true,
+      "current_module_matches_training": {
+        "benchmark.py": false,
+        "benchmark_data.py": false,
+        "model_artifact.py": true,
+        "native.py": true,
+        "train.py": true
+      },
+      "subsequent_changes": "Input/output preflight guards and dataset root provenance; fitting unchanged"
+    },
+    "static-pe-model-comparison-v1": {
+      "manifest_sha256": "edac816161b164db822c8454e91b458b778fd815168655886e81247638c58d42",
+      "dataset_rows": 62485,
+      "group_overlap": 0,
+      "models": {
+        "random_forest": {
+          "confusion_matrix": [
+            [
+              5364,
+              60
+            ],
+            [
+              59,
+              7014
+            ]
+          ],
+          "exact_saved_prediction_match": true,
+          "office_flags": {}
+        },
+        "xgboost": {
+          "confusion_matrix": [
+            [
+              5378,
+              46
+            ],
+            [
+              79,
+              6994
+            ]
+          ],
+          "exact_saved_prediction_match": true,
+          "office_flags": {}
+        }
+      },
+      "assessment": {
+        "feature_profile": "static_pe_v1",
+        "selected_algorithm": "random_forest",
+        "selected_candidate_passes_observed_checks": false,
+        "finalists": {
+          "random_forest": {
+            "passed": false,
+            "failures": [
+              "test false-positive rate exceeds the 0.01 budget or is undefined"
+            ]
+          },
+          "xgboost": {
+            "passed": true,
+            "failures": []
+          }
+        },
+        "promotion_ready": false,
+        "live_enabled": false,
+        "meaning": "Passing these observed checks is necessary but not sufficient for live deployment.",
+        "selection_unchanged": true,
+        "threshold_unchanged": true,
+        "limitation": "This audit does not turn reused or limited holdouts into independent deployment evidence."
+      },
+      "training_snapshot_hashes_match": true,
+      "current_module_matches_training": {
+        "benchmark.py": false,
+        "benchmark_data.py": false,
+        "model_artifact.py": true,
+        "native.py": true,
+        "train.py": true
+      },
+      "subsequent_changes": "Input/output preflight guards and dataset root provenance; fitting unchanged"
+    }
+  },
+  "preserved_original_hashes": {
+    "models/sentinel-native-xgb-v2/model.json": "65a1d82f97bc99d60a1bbe49560f2e4cea252d203559844bcb2bb4965f0e3fb2",
+    "datasets/sentinel-apps-v3/manifest.json": "9c1513023aaeb32d8d2b9b2e453508e6a1a1d94e1b54cc32dec693e672fe4d50"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "recordings": 30,
+  "events": 2224,
+  "windows": 150,
+  "features": 15,
+  "labels": {
+    "controlled_benign": 90,
+    "attack_simulation": 58,
+    "controlled_idle": 2
+  },
+  "partitions": {
+    "train": {
+      "rows": 90,
+      "groups": [
+        "archive_creation",
+        "backup_overwrite",
+        "cache_churn",
+        "document_edits",
+        "overwrite_rename",
+        "partial_overwrite"
+      ],
+      "targets": {
+        "0": 62,
+        "1": 28
+      }
+    },
+    "validation": {
+      "rows": 30,
+      "groups": [
+        "bulk_rename",
+        "delete_recreate"
+      ],
+      "targets": {
+        "0": 15,
+        "1": 15
+      }
+    },
+    "test": {
+      "rows": 30,
+      "groups": [
+        "bulk_copy",
+        "random_overwrite"
+      ],
+      "targets": {
+        "0": 15,
+        "1": 15
+      }
+    }
+  },
+  "sample_statuses": {
+    "ok": 1712,
+    "not_sampled": 485,
+    "superseded": 27
+  },
+  "comparable_events": 994,
+  "health": {
+    "eligible_recordings": 30,
+    "recovered_samples": 0,
+    "historical_collection_errors": 27
+  },
+  "scenarios": {
+    "document_edits": {
+      "recordings": 3,
+      "events": 18,
+      "rows": 15,
+      "positive_windows": 0,
+      "missing_entropy_windows": 0
+    },
+    "bulk_copy": {
+      "recordings": 3,
+      "events": 320,
+      "rows": 15,
+      "positive_windows": 0,
+      "missing_entropy_windows": 0
+    },
+    "bulk_rename": {
+      "recordings": 3,
+      "events": 241,
+      "rows": 15,
+      "positive_windows": 0,
+      "missing_entropy_windows": 0
+    },
+    "archive_creation": {
+      "recordings": 3,
+      "events": 45,
+      "rows": 15,
+      "positive_windows": 0,
+      "missing_entropy_windows": 0
+    },
+    "backup_overwrite": {
+      "recordings": 3,
+      "events": 140,
+      "rows": 15,
+      "positive_windows": 0,
+      "missing_entropy_windows": 0
+    },
+    "cache_churn": {
+      "recordings": 3,
+      "events": 451,
+      "rows": 15,
+      "positive_windows": 0,
+      "missing_entropy_windows": 0
+    },
+    "random_overwrite": {
+      "recordings": 3,
+      "events": 140,
+      "rows": 15,
+      "positive_windows": 15,
+      "missing_entropy_windows": 0
+    },
+    "overwrite_rename": {
+      "recordings": 3,
+      "events": 384,
+      "rows": 15,
+      "positive_windows": 15,
+      "missing_entropy_windows": 0
+    },
+    "delete_recreate": {
+      "recordings": 3,
+      "events": 450,
+      "rows": 15,
+      "positive_windows": 15,
+      "missing_entropy_windows": 0
+    },
+    "partial_overwrite": {
+      "recordings": 3,
+      "events": 35,
+      "rows": 15,
+      "positive_windows": 13,
+      "missing_entropy_windows": 2
+    }
+  },
+  "real_ransomware_captures": 0
+}

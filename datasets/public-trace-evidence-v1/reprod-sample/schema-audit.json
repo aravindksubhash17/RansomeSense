@@ -1,0 +1,272 @@
+{
+  "file": "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\reprod-sample\\sample.dot.txt",
+  "sha256_verified": "03144bb2928142101baafc948bdde426c88d638c7f22cf98b77e62941bf52b9d",
+  "bytes": 1331914,
+  "lines": 4305,
+  "unparsed_statement_lines": [],
+  "nodes": 607,
+  "node_types": {
+    "Process": 138,
+    "Artifact": 468,
+    "Agent": 1
+  },
+  "artifact_classes": {
+    "Registry": 340,
+    "File System": 72,
+    "file": 56
+  },
+  "edges": 3693,
+  "edge_types": {
+    "WasGeneratedBy": 2028,
+    "Used": 1651,
+    "WasTriggeredBy": 12,
+    "WasControlledBy": 2
+  },
+  "node_field_names": [
+    "User",
+    "arch",
+    "class",
+    "commandline",
+    "company",
+    "description",
+    "imagepath",
+    "name",
+    "path",
+    "pid",
+    "ppid",
+    "subtype",
+    "type",
+    "version"
+  ],
+  "edge_field_names": [
+    "category",
+    "datetime",
+    "detail",
+    "duration",
+    "operation",
+    "time",
+    "type"
+  ],
+  "operations_all_edges": {
+    "RegSetInfoKey": 1656,
+    "RegQueryKey": 626,
+    "RegOpenKey": 304,
+    "SetBasicInformationFile": 269,
+    "RegQueryValue": 222,
+    "ReadFile": 137,
+    "QueryBasicInformationFile": 85,
+    "QueryStandardInformationFile": 76,
+    "QuerySecurityFile": 60,
+    "WriteFile": 59,
+    "Load Image": 57,
+    "QueryNameInformationFile": 50,
+    "RegSetValue": 38,
+    "<missing>": 14,
+    "RegEnumKey": 13,
+    "RegEnumValue": 8,
+    "RegCreateKey": 7,
+    "SetEndOfFileInformationFile": 4,
+    "QueryDirectory": 3,
+    "QueryEaInformationFile": 1,
+    "SetSecurityFile": 1,
+    "QueryAttributeTagFile": 1,
+    "QueryStreamInformationFile": 1,
+    "CreateFile": 1
+  },
+  "file_artifact_nodes": 128,
+  "file_edges": 805,
+  "operations_file_edges": {
+    "SetBasicInformationFile": 269,
+    "ReadFile": 137,
+    "QueryBasicInformationFile": 85,
+    "QueryStandardInformationFile": 76,
+    "QuerySecurityFile": 60,
+    "WriteFile": 59,
+    "Load Image": 57,
+    "QueryNameInformationFile": 50,
+    "SetEndOfFileInformationFile": 4,
+    "QueryDirectory": 3,
+    "QueryEaInformationFile": 1,
+    "SetSecurityFile": 1,
+    "QueryAttributeTagFile": 1,
+    "QueryStreamInformationFile": 1,
+    "CreateFile": 1
+  },
+  "file_edges_with_resolved_path": 805,
+  "process_nodes": 138,
+  "process_names": {
+    "MicrosoftEdgeUpdateComRegisterShell64.exe": 3,
+    "MusNotification.exe": 4,
+    "VBoxService.exe": 3,
+    "PhoneExperienceHost.exe": 1,
+    "svchost.exe": 21,
+    "RuntimeBroker.exe": 6,
+    "usoclient.exe": 1,
+    "CompatTelRunner.exe": 1,
+    "000ec059ab4eaefd2591449c6581b34748d3f90ef1688b9ec6daf5ab58d5da73.exe": 1,
+    "Conhost.exe": 12,
+    "backgroundTaskHost.exe": 4,
+    "AUDIODG.EXE": 2,
+    "BackgroundTaskHost.exe": 3,
+    "SecurityHealthHost.exe": 1,
+    "SecurityHealthService.exe": 1,
+    "MicrosoftEdgeUpdate.exe": 10,
+    "consent.exe": 1,
+    "sppsvc.exe": 6,
+    "Procmon.exe": 2,
+    "conlhost.exe": 1,
+    "msfeedssync.exe": 1,
+    "cmd.exe": 3,
+    "OneDriveSetup.exe": 2,
+    "taskhostw.exe": 2,
+    "System": 1,
+    "DllHost.exe": 1,
+    "MusNotificationUx.exe": 3,
+    "SearchFilterHost.exe": 5,
+    "HxTsr.exe": 1,
+    "dmclient.exe": 1,
+    "wmiprvse.exe": 4,
+    "compattelrunner.exe": 2,
+    "MusNotifyIcon.exe": 3,
+    "GameBar.exe": 1,
+    "Microsoft.SharePoint.exe": 1,
+    "REG.exe": 1,
+    "VBoxTray.exe": 1,
+    "wermgr.exe": 1,
+    "smartscreen.exe": 1,
+    "BackgroundTransferHost.exe": 1,
+    "IELowutil.exe": 1,
+    "UserOOBEBroker.exe": 1,
+    "MsMpEng.exe": 1,
+    "lsass.exe": 1,
+    "wsqmcons.exe": 1,
+    "Registry": 1,
+    "OneDriveStandaloneUpdater.exe": 1,
+    "ShellExperienceHost.exe": 1,
+    "FileCoAuth.exe": 2,
+    "MicrosoftEdgeUpdateSetup_X86_1.3.171.39.exe": 1,
+    "OneDrive.exe": 1,
+    "rundll32.exe": 1,
+    "FileSyncConfig.exe": 1,
+    "SearchProtocolHost.exe": 1,
+    "SearchApp.exe": 1,
+    "Explorer.EXE": 1,
+    "vssvc.exe": 1
+  },
+  "sample_process_nodes": {
+    "689c7831143911e20965eb07c7566ff2": {
+      "line": 51,
+      "arch": "32-bit",
+      "commandline": "C:\\Users\\ransomware\\Downloads\\000ec059ab4eaefd2591449c6581b34748d3f90ef1688b9ec6daf5ab58d5da73.exe",
+      "company": "",
+      "description": "",
+      "imagepath": "C:\\Users\\ransomware\\Downloads\\000ec059ab4eaefd2591449c6581b34748d3f90ef1688b9ec6daf5ab58d5da73.exe",
+      "name": "000ec059ab4eaefd2591449c6581b34748d3f90ef1688b9ec6daf5ab58d5da73.exe",
+      "pid": "6480",
+      "ppid": "6532",
+      "type": "Process",
+      "version": ""
+    }
+  },
+  "sample_process_incident_edges": 1719,
+  "sample_process_incident_file_edges": 457,
+  "operations_sample_process_file_edges": {
+    "ReadFile": 134,
+    "QueryBasicInformationFile": 73,
+    "QueryStandardInformationFile": 63,
+    "QuerySecurityFile": 55,
+    "Load Image": 47,
+    "WriteFile": 41,
+    "QueryNameInformationFile": 35,
+    "SetEndOfFileInformationFile": 2,
+    "SetBasicInformationFile": 2,
+    "QueryEaInformationFile": 1,
+    "SetSecurityFile": 1,
+    "QueryAttributeTagFile": 1,
+    "QueryStreamInformationFile": 1,
+    "CreateFile": 1
+  },
+  "sample_process_write_paths": {
+    "C:\\Users\\Public\\conlhost.exe": 41
+  },
+  "candidate_child_process_nodes_by_ppid": {
+    "c8fdddd082a1a07d2ac121464e54113c": {
+      "line": 130,
+      "arch": "32-bit",
+      "commandline": "C:\\users\\Public\\conlhost.exe",
+      "company": "",
+      "description": "",
+      "imagepath": "C:\\users\\Public\\conlhost.exe",
+      "name": "conlhost.exe",
+      "pid": "7312",
+      "ppid": "6480",
+      "type": "Process",
+      "version": ""
+    }
+  },
+  "candidate_child_file_edges": 0,
+  "candidate_child_file_operations": {},
+  "all_write_paths": {
+    "C:\\Users\\Public\\conlhost.exe": 42,
+    "C:\\Windows": 9,
+    "C:\\Users\\ransomware\\Downloads\\000ec059ab4eaefd2591449c6581b34748d3f90ef1688b9ec6daf5ab58d5da73.exe": 1,
+    "C:\\$Secure:$SDS:$DATA": 2,
+    "C:\\Users\\ransomware\\AppData\\Local": 2,
+    "C:\\Users\\ransomware": 1,
+    "C:\\Users\\Public": 1,
+    "C:\\Users\\ransomware\\AppData\\Local\\Microsoft\\Windows": 1
+  },
+  "other_process_incident_file_edges": 348,
+  "all_edges_with_datetime_and_time": 3693,
+  "file_edges_with_datetime_and_time": 805,
+  "minimum_time": {
+    "datetime": "1/13/2023 6:57:54 PM",
+    "time": "6:57:54.9255799 PM"
+  },
+  "maximum_time": {
+    "datetime": "1/13/2023 7:08:29 PM",
+    "time": "7:08:29.6959479 PM"
+  },
+  "edges_in_file_order_are_chronological": false,
+  "operation_examples": [
+    {
+      "line": 4299,
+      "operation": "CreateFile",
+      "datetime": "1/13/2023 6:58:03 PM",
+      "time": "6:58:03.4253258 PM",
+      "detail": "Desired Access: Generic Read/Write, Delete, Write DAC, Disposition: OverwriteIf, Options: Sequential Access, Non-Directory File, Attributes: A, ShareMode: None, AllocationSize: 372,194, OpenResult: Created",
+      "process_names": [
+        "000ec059ab4eaefd2591449c6581b34748d3f90ef1688b9ec6daf5ab58d5da73.exe"
+      ],
+      "file_paths": [
+        "C:\\Users\\Public\\conlhost.exe"
+      ]
+    },
+    {
+      "line": 645,
+      "operation": "WriteFile",
+      "datetime": "1/13/2023 6:58:03 PM",
+      "time": "6:58:03.4383403 PM",
+      "detail": "Offset: 372,184, Length: 1",
+      "process_names": [
+        "000ec059ab4eaefd2591449c6581b34748d3f90ef1688b9ec6daf5ab58d5da73.exe"
+      ],
+      "file_paths": [
+        "C:\\Users\\Public\\conlhost.exe"
+      ]
+    },
+    {
+      "line": 614,
+      "operation": "ReadFile",
+      "datetime": "1/13/2023 6:58:03 PM",
+      "time": "6:58:03.5701070 PM",
+      "detail": "Offset: 439,296, Length: 32,768, I/O Flags: Non-cached, Paging I/O, Synchronous Paging I/O, Priority: Normal",
+      "process_names": [
+        "000ec059ab4eaefd2591449c6581b34748d3f90ef1688b9ec6daf5ab58d5da73.exe"
+      ],
+      "file_paths": [
+        "C:\\Windows\\SysWOW64\\winhttp.dll"
+      ]
+    }
+  ]
+}

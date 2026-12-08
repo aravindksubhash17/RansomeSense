@@ -9,7 +9,14 @@ def extract_features(events):
     entropies = [e.entropy for e in events if e.entropy is not None]
     deltas = [e.entropy_delta for e in events if e.entropy_delta is not None]
     positive = [v for v in deltas if v > 0]
+    modified_deltas = {}
+    for event in events:
+        if event.kind == 'modified' and event.entropy_delta is not None:
+            key = event.path.casefold()
+            modified_deltas[key] = max(modified_deltas.get(key, -8), event.entropy_delta)
     return dict(total=len(events), created=counts['created'],modified=counts['modified'],
+                modified_files=len({e.path.casefold() for e in events if e.kind=='modified'}),
+                modified_entropy_increases=list(modified_deltas.values()),
                 deleted=counts['deleted'],renamed=counts['moved'],unique_files=len(paths),
                 directories=len(directories),modification_rate=counts['modified']/10,
                 rename_rate=counts['moved']/10,

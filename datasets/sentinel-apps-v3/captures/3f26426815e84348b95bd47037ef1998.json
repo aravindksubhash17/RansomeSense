@@ -1,0 +1,1100 @@
+{
+  "capture_id": "3f26426815e84348b95bd47037ef1998",
+  "capture_kind": "real_application",
+  "source_kind": "real_application",
+  "recording_protocol": "native_application_v3",
+  "scenario": "robocopy",
+  "application_family": "file_backup",
+  "seed": 20261408,
+  "started_at": "2026-12-07T19:39:38.548161+00:00",
+  "finished_at": "2026-12-07T19:40:38.548161+00:00",
+  "workload": {
+    "application": "robocopy",
+    "family": "file_backup",
+    "program": {
+      "application": "robocopy",
+      "family": "file_backup",
+      "available": true,
+      "path": "C:\\Windows\\System32\\Robocopy.exe",
+      "version": "10.0.26100.1",
+      "sha256": "e9062b9f540aaf5a557c9d4877410d4d0dcf8cbec126f42b58d0c71d178fcad9"
+    },
+    "success": true,
+    "actions": 6,
+    "commands": [
+      {
+        "argv": [
+          "C:\\Windows\\System32\\Robocopy.exe",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-0",
+          "/E",
+          "/XJ",
+          "/R:0",
+          "/W:0",
+          "/COPY:DAT",
+          "/DCOPY:T",
+          "/NFL",
+          "/NDL"
+        ],
+        "returncode": 1,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "\r\n-------------------------------------------------------------------------------\r\n   ROBOCOPY     ::     Robust File Copy for Windows                              \r\n-------------------------------------------------------------------------------\r\n\r\n  Started : 08 December 2026 01:09:39\r\n   Source : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs\\\r\n     Dest : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-0\\\r\n\r\n    Files : *.*\r\n\t    \r\n  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /XJ /R:0 /W:0 \r\n\r\n------------------------------------------------------------------------------\r\n\r\n\r\n------------------------------------------------------------------------------\r\n\r\n               Total    Copied   Skipped  Mismatch    FAILED    Extras\r\n    Dirs :         1         0         1         0         0         0\r\n   Files :        16        16         0         0         0         0\r\n   Bytes :   852.9 k   852.9 k         0         0         0         0\r\n   Times :   0:00:00   0:00:00                       0:00:00   0:00:00\r\n\r\n\r\n   Speed :           1,81,96,000 Bytes/sec.\r\n   Speed :             1,041.183 MegaBytes/min.\r\n   Ended : 08 December 2026 01:09:39\r\n\r\n",
+        "stderr": "",
+        "duration_seconds": 0.172
+      },
+      {
+        "argv": [
+          "C:\\Windows\\System32\\Robocopy.exe",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-1",
+          "/E",
+          "/XJ",
+          "/R:0",
+          "/W:0",
+          "/COPY:DAT",
+          "/DCOPY:T",
+          "/NFL",
+          "/NDL"
+        ],
+        "returncode": 1,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "\r\n-------------------------------------------------------------------------------\r\n   ROBOCOPY     ::     Robust File Copy for Windows                              \r\n-------------------------------------------------------------------------------\r\n\r\n  Started : 08 December 2026 01:09:46\r\n   Source : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs\\\r\n     Dest : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-1\\\r\n\r\n    Files : *.*\r\n\t    \r\n  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /XJ /R:0 /W:0 \r\n\r\n------------------------------------------------------------------------------\r\n\r\n\r\n------------------------------------------------------------------------------\r\n\r\n               Total    Copied   Skipped  Mismatch    FAILED    Extras\r\n    Dirs :         1         0         1         0         0         0\r\n   Files :        16        16         0         0         0         0\r\n   Bytes :   852.9 k   852.9 k         0         0         0         0\r\n   Times :   0:00:00   0:00:00                       0:00:00   0:00:00\r\n\r\n\r\n   Speed :           1,89,87,130 Bytes/sec.\r\n   Speed :             1,086.452 MegaBytes/min.\r\n   Ended : 08 December 2026 01:09:46\r\n\r\n",
+        "stderr": "",
+        "duration_seconds": 0.156
+      },
+      {
+        "argv": [
+          "C:\\Windows\\System32\\Robocopy.exe",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-2",
+          "/E",
+          "/XJ",
+          "/R:0",
+          "/W:0",
+          "/COPY:DAT",
+          "/DCOPY:T",
+          "/NFL",
+          "/NDL"
+        ],
+        "returncode": 1,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "\r\n-------------------------------------------------------------------------------\r\n   ROBOCOPY     ::     Robust File Copy for Windows                              \r\n-------------------------------------------------------------------------------\r\n\r\n  Started : 08 December 2026 01:09:53\r\n   Source : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs\\\r\n     Dest : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-2\\\r\n\r\n    Files : *.*\r\n\t    \r\n  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /XJ /R:0 /W:0 \r\n\r\n------------------------------------------------------------------------------\r\n\r\n\r\n------------------------------------------------------------------------------\r\n\r\n               Total    Copied   Skipped  Mismatch    FAILED    Extras\r\n    Dirs :         1         0         1         0         0         0\r\n   Files :        16        16         0         0         0         0\r\n   Bytes :   852.9 k   852.9 k         0         0         0         0\r\n   Times :   0:00:00   0:00:00                       0:00:00   0:00:00\r\n\r\n\r\n   Speed :           1,67,96,307 Bytes/sec.\r\n   Speed :               961.092 MegaBytes/min.\r\n   Ended : 08 December 2026 01:09:53\r\n\r\n",
+        "stderr": "",
+        "duration_seconds": 0.172
+      },
+      {
+        "argv": [
+          "C:\\Windows\\System32\\Robocopy.exe",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-3",
+          "/E",
+          "/XJ",
+          "/R:0",
+          "/W:0",
+          "/COPY:DAT",
+          "/DCOPY:T",
+          "/NFL",
+          "/NDL"
+        ],
+        "returncode": 1,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "\r\n-------------------------------------------------------------------------------\r\n   ROBOCOPY     ::     Robust File Copy for Windows                              \r\n-------------------------------------------------------------------------------\r\n\r\n  Started : 08 December 2026 01:09:59\r\n   Source : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs\\\r\n     Dest : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-3\\\r\n\r\n    Files : *.*\r\n\t    \r\n  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /XJ /R:0 /W:0 \r\n\r\n------------------------------------------------------------------------------\r\n\r\n\r\n------------------------------------------------------------------------------\r\n\r\n               Total    Copied   Skipped  Mismatch    FAILED    Extras\r\n    Dirs :         1         0         1         0         0         0\r\n   Files :        16        16         0         0         0         0\r\n   Bytes :   852.9 k   852.9 k         0         0         0         0\r\n   Times :   0:00:00   0:00:00                       0:00:00   0:00:00\r\n\r\n\r\n   Speed :           1,98,50,181 Bytes/sec.\r\n   Speed :             1,135.837 MegaBytes/min.\r\n   Ended : 08 December 2026 01:09:59\r\n\r\n",
+        "stderr": "",
+        "duration_seconds": 0.156
+      },
+      {
+        "argv": [
+          "C:\\Windows\\System32\\Robocopy.exe",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-4",
+          "/E",
+          "/XJ",
+          "/R:0",
+          "/W:0",
+          "/COPY:DAT",
+          "/DCOPY:T",
+          "/NFL",
+          "/NDL"
+        ],
+        "returncode": 1,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "\r\n-------------------------------------------------------------------------------\r\n   ROBOCOPY     ::     Robust File Copy for Windows                              \r\n-------------------------------------------------------------------------------\r\n\r\n  Started : 08 December 2026 01:10:06\r\n   Source : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs\\\r\n     Dest : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-4\\\r\n\r\n    Files : *.*\r\n\t    \r\n  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /XJ /R:0 /W:0 \r\n\r\n------------------------------------------------------------------------------\r\n\r\n\r\n------------------------------------------------------------------------------\r\n\r\n               Total    Copied   Skipped  Mismatch    FAILED    Extras\r\n    Dirs :         1         0         1         0         0         0\r\n   Files :        16        16         0         0         0         0\r\n   Bytes :   852.9 k   852.9 k         0         0         0         0\r\n   Times :   0:00:00   0:00:00                       0:00:00   0:00:00\r\n\r\n\r\n   Speed :           2,81,74,451 Bytes/sec.\r\n   Speed :             1,612.155 MegaBytes/min.\r\n   Ended : 08 December 2026 01:10:06\r\n\r\n",
+        "stderr": "",
+        "duration_seconds": 0.125
+      },
+      {
+        "argv": [
+          "C:\\Windows\\System32\\Robocopy.exe",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs",
+          "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-5",
+          "/E",
+          "/XJ",
+          "/R:0",
+          "/W:0",
+          "/COPY:DAT",
+          "/DCOPY:T",
+          "/NFL",
+          "/NDL"
+        ],
+        "returncode": 1,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "\r\n-------------------------------------------------------------------------------\r\n   ROBOCOPY     ::     Robust File Copy for Windows                              \r\n-------------------------------------------------------------------------------\r\n\r\n  Started : 08 December 2026 01:10:13\r\n   Source : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\inputs\\\r\n     Dest : C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-aindqcjb\\watched\\outputs\\backup-5\\\r\n\r\n    Files : *.*\r\n\t    \r\n  Options : *.* /NDL /NFL /S /E /DCOPY:T /COPY:DAT /XJ /R:0 /W:0 \r\n\r\n------------------------------------------------------------------------------\r\n\r\n\r\n------------------------------------------------------------------------------\r\n\r\n               Total    Copied   Skipped  Mismatch    FAILED    Extras\r\n    Dirs :         1         0         1         0         0         0\r\n   Files :        16        16         0         0         0         0\r\n   Bytes :   852.9 k   852.9 k         0         0         0         0\r\n   Times :   0:00:00   0:00:00                       0:00:00   0:00:00\r\n\r\n\r\n   Speed :           2,64,66,909 Bytes/sec.\r\n   Speed :             1,514.449 MegaBytes/min.\r\n   Ended : 08 December 2026 01:10:13\r\n\r\n",
+        "stderr": "",
+        "duration_seconds": 0.172
+      }
+    ],
+    "generated_files_only": true,
+    "rounds_requested": 6,
+    "rounds_completed": 6,
+    "round_evidence": [
+      {
+        "index": 0,
+        "verified": true,
+        "files": [
+          {
+            "path": "outputs/backup-0/document-00.txt",
+            "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+          },
+          {
+            "path": "outputs/backup-0/document-01.txt",
+            "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+          },
+          {
+            "path": "outputs/backup-0/document-02.txt",
+            "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+          },
+          {
+            "path": "outputs/backup-0/document-03.txt",
+            "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+          },
+          {
+            "path": "outputs/backup-0/document-04.bin",
+            "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+          },
+          {
+            "path": "outputs/backup-0/document-05.txt",
+            "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+          },
+          {
+            "path": "outputs/backup-0/document-06.txt",
+            "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+          },
+          {
+            "path": "outputs/backup-0/document-07.txt",
+            "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+          },
+          {
+            "path": "outputs/backup-0/document-08.txt",
+            "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+          },
+          {
+            "path": "outputs/backup-0/document-09.bin",
+            "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+          },
+          {
+            "path": "outputs/backup-0/document-10.txt",
+            "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+          },
+          {
+            "path": "outputs/backup-0/document-11.txt",
+            "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+          },
+          {
+            "path": "outputs/backup-0/document-12.txt",
+            "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+          },
+          {
+            "path": "outputs/backup-0/document-13.txt",
+            "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+          },
+          {
+            "path": "outputs/backup-0/document-14.bin",
+            "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+          },
+          {
+            "path": "outputs/backup-0/document-15.txt",
+            "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "verified": true,
+        "files": [
+          {
+            "path": "outputs/backup-1/document-00.txt",
+            "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+          },
+          {
+            "path": "outputs/backup-1/document-01.txt",
+            "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+          },
+          {
+            "path": "outputs/backup-1/document-02.txt",
+            "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+          },
+          {
+            "path": "outputs/backup-1/document-03.txt",
+            "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+          },
+          {
+            "path": "outputs/backup-1/document-04.bin",
+            "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+          },
+          {
+            "path": "outputs/backup-1/document-05.txt",
+            "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+          },
+          {
+            "path": "outputs/backup-1/document-06.txt",
+            "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+          },
+          {
+            "path": "outputs/backup-1/document-07.txt",
+            "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+          },
+          {
+            "path": "outputs/backup-1/document-08.txt",
+            "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+          },
+          {
+            "path": "outputs/backup-1/document-09.bin",
+            "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+          },
+          {
+            "path": "outputs/backup-1/document-10.txt",
+            "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+          },
+          {
+            "path": "outputs/backup-1/document-11.txt",
+            "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+          },
+          {
+            "path": "outputs/backup-1/document-12.txt",
+            "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+          },
+          {
+            "path": "outputs/backup-1/document-13.txt",
+            "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+          },
+          {
+            "path": "outputs/backup-1/document-14.bin",
+            "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+          },
+          {
+            "path": "outputs/backup-1/document-15.txt",
+            "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "verified": true,
+        "files": [
+          {
+            "path": "outputs/backup-2/document-00.txt",
+            "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+          },
+          {
+            "path": "outputs/backup-2/document-01.txt",
+            "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+          },
+          {
+            "path": "outputs/backup-2/document-02.txt",
+            "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+          },
+          {
+            "path": "outputs/backup-2/document-03.txt",
+            "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+          },
+          {
+            "path": "outputs/backup-2/document-04.bin",
+            "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+          },
+          {
+            "path": "outputs/backup-2/document-05.txt",
+            "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+          },
+          {
+            "path": "outputs/backup-2/document-06.txt",
+            "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+          },
+          {
+            "path": "outputs/backup-2/document-07.txt",
+            "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+          },
+          {
+            "path": "outputs/backup-2/document-08.txt",
+            "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+          },
+          {
+            "path": "outputs/backup-2/document-09.bin",
+            "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+          },
+          {
+            "path": "outputs/backup-2/document-10.txt",
+            "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+          },
+          {
+            "path": "outputs/backup-2/document-11.txt",
+            "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+          },
+          {
+            "path": "outputs/backup-2/document-12.txt",
+            "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+          },
+          {
+            "path": "outputs/backup-2/document-13.txt",
+            "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+          },
+          {
+            "path": "outputs/backup-2/document-14.bin",
+            "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+          },
+          {
+            "path": "outputs/backup-2/document-15.txt",
+            "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "verified": true,
+        "files": [
+          {
+            "path": "outputs/backup-3/document-00.txt",
+            "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+          },
+          {
+            "path": "outputs/backup-3/document-01.txt",
+            "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+          },
+          {
+            "path": "outputs/backup-3/document-02.txt",
+            "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+          },
+          {
+            "path": "outputs/backup-3/document-03.txt",
+            "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+          },
+          {
+            "path": "outputs/backup-3/document-04.bin",
+            "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+          },
+          {
+            "path": "outputs/backup-3/document-05.txt",
+            "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+          },
+          {
+            "path": "outputs/backup-3/document-06.txt",
+            "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+          },
+          {
+            "path": "outputs/backup-3/document-07.txt",
+            "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+          },
+          {
+            "path": "outputs/backup-3/document-08.txt",
+            "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+          },
+          {
+            "path": "outputs/backup-3/document-09.bin",
+            "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+          },
+          {
+            "path": "outputs/backup-3/document-10.txt",
+            "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+          },
+          {
+            "path": "outputs/backup-3/document-11.txt",
+            "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+          },
+          {
+            "path": "outputs/backup-3/document-12.txt",
+            "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+          },
+          {
+            "path": "outputs/backup-3/document-13.txt",
+            "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+          },
+          {
+            "path": "outputs/backup-3/document-14.bin",
+            "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+          },
+          {
+            "path": "outputs/backup-3/document-15.txt",
+            "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "verified": true,
+        "files": [
+          {
+            "path": "outputs/backup-4/document-00.txt",
+            "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+          },
+          {
+            "path": "outputs/backup-4/document-01.txt",
+            "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+          },
+          {
+            "path": "outputs/backup-4/document-02.txt",
+            "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+          },
+          {
+            "path": "outputs/backup-4/document-03.txt",
+            "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+          },
+          {
+            "path": "outputs/backup-4/document-04.bin",
+            "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+          },
+          {
+            "path": "outputs/backup-4/document-05.txt",
+            "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+          },
+          {
+            "path": "outputs/backup-4/document-06.txt",
+            "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+          },
+          {
+            "path": "outputs/backup-4/document-07.txt",
+            "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+          },
+          {
+            "path": "outputs/backup-4/document-08.txt",
+            "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+          },
+          {
+            "path": "outputs/backup-4/document-09.bin",
+            "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+          },
+          {
+            "path": "outputs/backup-4/document-10.txt",
+            "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+          },
+          {
+            "path": "outputs/backup-4/document-11.txt",
+            "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+          },
+          {
+            "path": "outputs/backup-4/document-12.txt",
+            "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+          },
+          {
+            "path": "outputs/backup-4/document-13.txt",
+            "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+          },
+          {
+            "path": "outputs/backup-4/document-14.bin",
+            "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+          },
+          {
+            "path": "outputs/backup-4/document-15.txt",
+            "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "verified": true,
+        "files": [
+          {
+            "path": "outputs/backup-5/document-00.txt",
+            "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+          },
+          {
+            "path": "outputs/backup-5/document-01.txt",
+            "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+          },
+          {
+            "path": "outputs/backup-5/document-02.txt",
+            "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+          },
+          {
+            "path": "outputs/backup-5/document-03.txt",
+            "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+          },
+          {
+            "path": "outputs/backup-5/document-04.bin",
+            "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+          },
+          {
+            "path": "outputs/backup-5/document-05.txt",
+            "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+          },
+          {
+            "path": "outputs/backup-5/document-06.txt",
+            "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+          },
+          {
+            "path": "outputs/backup-5/document-07.txt",
+            "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+          },
+          {
+            "path": "outputs/backup-5/document-08.txt",
+            "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+          },
+          {
+            "path": "outputs/backup-5/document-09.bin",
+            "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+          },
+          {
+            "path": "outputs/backup-5/document-10.txt",
+            "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+          },
+          {
+            "path": "outputs/backup-5/document-11.txt",
+            "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+          },
+          {
+            "path": "outputs/backup-5/document-12.txt",
+            "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+          },
+          {
+            "path": "outputs/backup-5/document-13.txt",
+            "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+          },
+          {
+            "path": "outputs/backup-5/document-14.bin",
+            "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+          },
+          {
+            "path": "outputs/backup-5/document-15.txt",
+            "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+          }
+        ]
+      }
+    ]
+  },
+  "warmup_events_discarded": 0,
+  "post_interval_events": [],
+  "quality": {
+    "training_eligible": true,
+    "reasons": [],
+    "health": {
+      "dropped_events": 0,
+      "collection_errors": 0,
+      "recovered_samples": 0,
+      "active_sampling_errors": 0,
+      "queue_depth": 0,
+      "baseline_status": "ready",
+      "baseline_scanned": 16,
+      "baseline_reused": 0,
+      "baseline_scan_errors": 0,
+      "baseline_files": 112,
+      "collector_queue_at_stop": 0,
+      "pending_samples_at_stop": 0,
+      "observer_queue_at_stop": 0,
+      "collector_dropped_events": 0,
+      "workload_overran": false,
+      "events_after_interval": 0,
+      "observer_alive_at_end": true,
+      "emitters_alive_at_end": true,
+      "worker_alive_at_end": true,
+      "shutdown_incomplete": false
+    }
+  },
+  "artifact_evidence": [
+    {
+      "path": "outputs/backup-0/document-00.txt",
+      "bytes": 51600,
+      "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+    },
+    {
+      "path": "outputs/backup-0/document-01.txt",
+      "bytes": 51600,
+      "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+    },
+    {
+      "path": "outputs/backup-0/document-02.txt",
+      "bytes": 51600,
+      "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+    },
+    {
+      "path": "outputs/backup-0/document-03.txt",
+      "bytes": 51600,
+      "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+    },
+    {
+      "path": "outputs/backup-0/document-04.bin",
+      "bytes": 65536,
+      "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+    },
+    {
+      "path": "outputs/backup-0/document-05.txt",
+      "bytes": 51600,
+      "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+    },
+    {
+      "path": "outputs/backup-0/document-06.txt",
+      "bytes": 51600,
+      "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+    },
+    {
+      "path": "outputs/backup-0/document-07.txt",
+      "bytes": 51600,
+      "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+    },
+    {
+      "path": "outputs/backup-0/document-08.txt",
+      "bytes": 51600,
+      "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+    },
+    {
+      "path": "outputs/backup-0/document-09.bin",
+      "bytes": 65536,
+      "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+    },
+    {
+      "path": "outputs/backup-0/document-10.txt",
+      "bytes": 52800,
+      "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+    },
+    {
+      "path": "outputs/backup-0/document-11.txt",
+      "bytes": 52800,
+      "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+    },
+    {
+      "path": "outputs/backup-0/document-12.txt",
+      "bytes": 52800,
+      "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+    },
+    {
+      "path": "outputs/backup-0/document-13.txt",
+      "bytes": 52800,
+      "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+    },
+    {
+      "path": "outputs/backup-0/document-14.bin",
+      "bytes": 65536,
+      "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+    },
+    {
+      "path": "outputs/backup-0/document-15.txt",
+      "bytes": 52800,
+      "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+    },
+    {
+      "path": "outputs/backup-1/document-00.txt",
+      "bytes": 51600,
+      "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+    },
+    {
+      "path": "outputs/backup-1/document-01.txt",
+      "bytes": 51600,
+      "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+    },
+    {
+      "path": "outputs/backup-1/document-02.txt",
+      "bytes": 51600,
+      "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+    },
+    {
+      "path": "outputs/backup-1/document-03.txt",
+      "bytes": 51600,
+      "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+    },
+    {
+      "path": "outputs/backup-1/document-04.bin",
+      "bytes": 65536,
+      "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+    },
+    {
+      "path": "outputs/backup-1/document-05.txt",
+      "bytes": 51600,
+      "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+    },
+    {
+      "path": "outputs/backup-1/document-06.txt",
+      "bytes": 51600,
+      "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+    },
+    {
+      "path": "outputs/backup-1/document-07.txt",
+      "bytes": 51600,
+      "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+    },
+    {
+      "path": "outputs/backup-1/document-08.txt",
+      "bytes": 51600,
+      "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+    },
+    {
+      "path": "outputs/backup-1/document-09.bin",
+      "bytes": 65536,
+      "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+    },
+    {
+      "path": "outputs/backup-1/document-10.txt",
+      "bytes": 52800,
+      "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+    },
+    {
+      "path": "outputs/backup-1/document-11.txt",
+      "bytes": 52800,
+      "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+    },
+    {
+      "path": "outputs/backup-1/document-12.txt",
+      "bytes": 52800,
+      "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+    },
+    {
+      "path": "outputs/backup-1/document-13.txt",
+      "bytes": 52800,
+      "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+    },
+    {
+      "path": "outputs/backup-1/document-14.bin",
+      "bytes": 65536,
+      "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+    },
+    {
+      "path": "outputs/backup-1/document-15.txt",
+      "bytes": 52800,
+      "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+    },
+    {
+      "path": "outputs/backup-2/document-00.txt",
+      "bytes": 51600,
+      "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+    },
+    {
+      "path": "outputs/backup-2/document-01.txt",
+      "bytes": 51600,
+      "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+    },
+    {
+      "path": "outputs/backup-2/document-02.txt",
+      "bytes": 51600,
+      "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+    },
+    {
+      "path": "outputs/backup-2/document-03.txt",
+      "bytes": 51600,
+      "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+    },
+    {
+      "path": "outputs/backup-2/document-04.bin",
+      "bytes": 65536,
+      "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+    },
+    {
+      "path": "outputs/backup-2/document-05.txt",
+      "bytes": 51600,
+      "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+    },
+    {
+      "path": "outputs/backup-2/document-06.txt",
+      "bytes": 51600,
+      "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+    },
+    {
+      "path": "outputs/backup-2/document-07.txt",
+      "bytes": 51600,
+      "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+    },
+    {
+      "path": "outputs/backup-2/document-08.txt",
+      "bytes": 51600,
+      "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+    },
+    {
+      "path": "outputs/backup-2/document-09.bin",
+      "bytes": 65536,
+      "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+    },
+    {
+      "path": "outputs/backup-2/document-10.txt",
+      "bytes": 52800,
+      "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+    },
+    {
+      "path": "outputs/backup-2/document-11.txt",
+      "bytes": 52800,
+      "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+    },
+    {
+      "path": "outputs/backup-2/document-12.txt",
+      "bytes": 52800,
+      "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+    },
+    {
+      "path": "outputs/backup-2/document-13.txt",
+      "bytes": 52800,
+      "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+    },
+    {
+      "path": "outputs/backup-2/document-14.bin",
+      "bytes": 65536,
+      "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+    },
+    {
+      "path": "outputs/backup-2/document-15.txt",
+      "bytes": 52800,
+      "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+    },
+    {
+      "path": "outputs/backup-3/document-00.txt",
+      "bytes": 51600,
+      "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+    },
+    {
+      "path": "outputs/backup-3/document-01.txt",
+      "bytes": 51600,
+      "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+    },
+    {
+      "path": "outputs/backup-3/document-02.txt",
+      "bytes": 51600,
+      "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+    },
+    {
+      "path": "outputs/backup-3/document-03.txt",
+      "bytes": 51600,
+      "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+    },
+    {
+      "path": "outputs/backup-3/document-04.bin",
+      "bytes": 65536,
+      "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+    },
+    {
+      "path": "outputs/backup-3/document-05.txt",
+      "bytes": 51600,
+      "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+    },
+    {
+      "path": "outputs/backup-3/document-06.txt",
+      "bytes": 51600,
+      "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+    },
+    {
+      "path": "outputs/backup-3/document-07.txt",
+      "bytes": 51600,
+      "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+    },
+    {
+      "path": "outputs/backup-3/document-08.txt",
+      "bytes": 51600,
+      "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+    },
+    {
+      "path": "outputs/backup-3/document-09.bin",
+      "bytes": 65536,
+      "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+    },
+    {
+      "path": "outputs/backup-3/document-10.txt",
+      "bytes": 52800,
+      "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+    },
+    {
+      "path": "outputs/backup-3/document-11.txt",
+      "bytes": 52800,
+      "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+    },
+    {
+      "path": "outputs/backup-3/document-12.txt",
+      "bytes": 52800,
+      "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+    },
+    {
+      "path": "outputs/backup-3/document-13.txt",
+      "bytes": 52800,
+      "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+    },
+    {
+      "path": "outputs/backup-3/document-14.bin",
+      "bytes": 65536,
+      "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+    },
+    {
+      "path": "outputs/backup-3/document-15.txt",
+      "bytes": 52800,
+      "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+    },
+    {
+      "path": "outputs/backup-4/document-00.txt",
+      "bytes": 51600,
+      "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+    },
+    {
+      "path": "outputs/backup-4/document-01.txt",
+      "bytes": 51600,
+      "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+    },
+    {
+      "path": "outputs/backup-4/document-02.txt",
+      "bytes": 51600,
+      "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+    },
+    {
+      "path": "outputs/backup-4/document-03.txt",
+      "bytes": 51600,
+      "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+    },
+    {
+      "path": "outputs/backup-4/document-04.bin",
+      "bytes": 65536,
+      "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+    },
+    {
+      "path": "outputs/backup-4/document-05.txt",
+      "bytes": 51600,
+      "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+    },
+    {
+      "path": "outputs/backup-4/document-06.txt",
+      "bytes": 51600,
+      "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+    },
+    {
+      "path": "outputs/backup-4/document-07.txt",
+      "bytes": 51600,
+      "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+    },
+    {
+      "path": "outputs/backup-4/document-08.txt",
+      "bytes": 51600,
+      "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+    },
+    {
+      "path": "outputs/backup-4/document-09.bin",
+      "bytes": 65536,
+      "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+    },
+    {
+      "path": "outputs/backup-4/document-10.txt",
+      "bytes": 52800,
+      "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+    },
+    {
+      "path": "outputs/backup-4/document-11.txt",
+      "bytes": 52800,
+      "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+    },
+    {
+      "path": "outputs/backup-4/document-12.txt",
+      "bytes": 52800,
+      "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+    },
+    {
+      "path": "outputs/backup-4/document-13.txt",
+      "bytes": 52800,
+      "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+    },
+    {
+      "path": "outputs/backup-4/document-14.bin",
+      "bytes": 65536,
+      "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+    },
+    {
+      "path": "outputs/backup-4/document-15.txt",
+      "bytes": 52800,
+      "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+    },
+    {
+      "path": "outputs/backup-5/document-00.txt",
+      "bytes": 51600,
+      "sha256": "5803ec1386af3f361c2aca7d23bbda2616e5eeb6de462a070efa363d5e89fd8b"
+    },
+    {
+      "path": "outputs/backup-5/document-01.txt",
+      "bytes": 51600,
+      "sha256": "52a3f41b64de9e405ea3ec2a38d6a0ee0fca27b81ddd76cad9cd6d237b1f3786"
+    },
+    {
+      "path": "outputs/backup-5/document-02.txt",
+      "bytes": 51600,
+      "sha256": "e5123ed0ab9b0136a0953de968369691121c4cf5f648d9f42193ae8a06a7cb23"
+    },
+    {
+      "path": "outputs/backup-5/document-03.txt",
+      "bytes": 51600,
+      "sha256": "eb505f1274ce40e07f871905776a8702fe57291f75412ff57904a73cd903132f"
+    },
+    {
+      "path": "outputs/backup-5/document-04.bin",
+      "bytes": 65536,
+      "sha256": "0a6769c480e7c088b744458fc06f5dfcd19604539ce1baf29ad9403d4808327e"
+    },
+    {
+      "path": "outputs/backup-5/document-05.txt",
+      "bytes": 51600,
+      "sha256": "a99073caa9e9cdce29630e67a379808a1f0f5ad138785752cd24a4b070b1d96c"
+    },
+    {
+      "path": "outputs/backup-5/document-06.txt",
+      "bytes": 51600,
+      "sha256": "2f64c0d7f9f277cfa69b2c00facf67ceede7e1bd6f946b2ccf89d51f25c89dcd"
+    },
+    {
+      "path": "outputs/backup-5/document-07.txt",
+      "bytes": 51600,
+      "sha256": "2b5fd3ae4d7a6f1dfbf6279bf9934b3141bea9e37e446d7bd00288e13b2d8e8a"
+    },
+    {
+      "path": "outputs/backup-5/document-08.txt",
+      "bytes": 51600,
+      "sha256": "cc17089868d0a44a84ad581f22abeb7dcb5fabd6a2147293ab915d3aaf7e3ecf"
+    },
+    {
+      "path": "outputs/backup-5/document-09.bin",
+      "bytes": 65536,
+      "sha256": "fc6134413a182b01c718a001774ba550adaa12cfa0334cc856880a464c79de74"
+    },
+    {
+      "path": "outputs/backup-5/document-10.txt",
+      "bytes": 52800,
+      "sha256": "38b36a91687ec869a0cc78cfc3d9f9e1d269a5a53e5d411ec1414b31aad987cf"
+    },
+    {
+      "path": "outputs/backup-5/document-11.txt",
+      "bytes": 52800,
+      "sha256": "dfec7847eec796025e78cbc5b9310caf922efbdb2306539e2269da108c9b4bde"
+    },
+    {
+      "path": "outputs/backup-5/document-12.txt",
+      "bytes": 52800,
+      "sha256": "8450fe9190cf8e73d4921cb9a6b99ee724ee4f1450c86c3027ee10c2ab6e4c09"
+    },
+    {
+      "path": "outputs/backup-5/document-13.txt",
+      "bytes": 52800,
+      "sha256": "eb55c017ba5f1f642036e887683d7044b03db6595588b58900fd8991540a7c0a"
+    },
+    {
+      "path": "outputs/backup-5/document-14.bin",
+      "bytes": 65536,
+      "sha256": "346bed067f9b6ea0c519b3ddd04c0368c300bd50c978ff492e871086c08cddcf"
+    },
+    {
+      "path": "outputs/backup-5/document-15.txt",
+      "bytes": 52800,
+      "sha256": "ca41e48b7d407bfca5b8933c0794758998ce78cd9ac48a62f45643849394403a"
+    }
+  ],
+  "environment": {
+    "host_group": "511b79d95a81c853",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10"
+  },
+  "provenance": "Controlled launch of an installed application on generated files; no process attribution in sensor events"
+}

@@ -1,0 +1,796 @@
+{
+  "capture_id": "4e7b567f67d04b76b1fdd917a0a7a6ef",
+  "capture_kind": "real_application",
+  "source_kind": "real_application",
+  "recording_protocol": "native_application_v3",
+  "scenario": "git_checkout",
+  "application_family": "version_control",
+  "seed": 20261309,
+  "started_at": "2026-12-07T19:37:28.334661+00:00",
+  "finished_at": "2026-12-07T19:38:28.334661+00:00",
+  "workload": {
+    "application": "git_checkout",
+    "family": "version_control",
+    "program": {
+      "application": "git_checkout",
+      "family": "version_control",
+      "available": true,
+      "path": "C:\\Program Files\\Git\\cmd\\git.exe",
+      "version": "2.54.0.windows.1",
+      "sha256": "81ef35ae005ca9318018d18e3327578ce939fb99feaad6b2d7c8ab15f3de8db5"
+    },
+    "success": true,
+    "actions": 12,
+    "commands": [
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "checkout",
+          "--detach",
+          "fixture-0"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "HEAD is now at b584d55 Generated fixture revision 0\n",
+        "duration_seconds": 0.234
+      },
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "repack",
+          "-a",
+          "-d"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "",
+        "duration_seconds": 4.0
+      },
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "checkout",
+          "--detach",
+          "fixture-1"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "Previous HEAD position was b584d55 Generated fixture revision 0\nHEAD is now at 408e4d7 Generated fixture revision 1\n",
+        "duration_seconds": 0.265
+      },
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "repack",
+          "-a",
+          "-d"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "",
+        "duration_seconds": 4.078
+      },
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "checkout",
+          "--detach",
+          "fixture-0"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "Previous HEAD position was 408e4d7 Generated fixture revision 1\nHEAD is now at b584d55 Generated fixture revision 0\n",
+        "duration_seconds": 0.265
+      },
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "repack",
+          "-a",
+          "-d"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "",
+        "duration_seconds": 3.984
+      },
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "checkout",
+          "--detach",
+          "fixture-1"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "Previous HEAD position was b584d55 Generated fixture revision 0\nHEAD is now at 408e4d7 Generated fixture revision 1\n",
+        "duration_seconds": 0.265
+      },
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "repack",
+          "-a",
+          "-d"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "",
+        "duration_seconds": 4.016
+      },
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "checkout",
+          "--detach",
+          "fixture-0"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "Previous HEAD position was 408e4d7 Generated fixture revision 1\nHEAD is now at b584d55 Generated fixture revision 0\n",
+        "duration_seconds": 0.235
+      },
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "repack",
+          "-a",
+          "-d"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "",
+        "duration_seconds": 4.0
+      },
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "checkout",
+          "--detach",
+          "fixture-1"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "Previous HEAD position was b584d55 Generated fixture revision 0\nHEAD is now at 408e4d7 Generated fixture revision 1\n",
+        "duration_seconds": 0.25
+      },
+      {
+        "argv": [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "-c",
+          "core.hooksPath=C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\work\\real-dataset\\captures-verified\\app-session-b3a954xn\\evidence\\empty-hooks",
+          "-c",
+          "core.fsmonitor=false",
+          "repack",
+          "-a",
+          "-d"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "pipe_drain_incomplete": false,
+        "stdout": "",
+        "stderr": "",
+        "duration_seconds": 3.953
+      }
+    ],
+    "generated_files_only": true,
+    "rounds_requested": 6,
+    "rounds_completed": 6,
+    "round_evidence": [
+      {
+        "index": 0,
+        "verified": true,
+        "files": [
+          {
+            "path": "working/source-00.txt",
+            "sha256": "1838523bf0e021c8080d4e0ea1d2871bb7ccb056fbaf9ab60d7a5666bf74b208"
+          },
+          {
+            "path": "working/source-01.txt",
+            "sha256": "d623f2827143424c5d4b4988ef1fa511d0171c1575f32a7ff1f8cd6fa87809f9"
+          },
+          {
+            "path": "working/source-02.txt",
+            "sha256": "d749fe02c49256c00301f493ab4844791a573bd1c734293943dca73605b8b42f"
+          },
+          {
+            "path": "working/source-03.txt",
+            "sha256": "55f4cfe1aba33aba21374fbf358920a78df8ba849db8b3f2a7a462cb92b782db"
+          },
+          {
+            "path": "working/source-04.txt",
+            "sha256": "b1a2068ab73981d3a62b0fe76c03a0179c375f90a57229a14c0d1b2acdf40622"
+          },
+          {
+            "path": "working/source-05.txt",
+            "sha256": "4074d9f90c4091862f8139dfc97c8000827faa82cc65ff01d046cdfb902668fb"
+          },
+          {
+            "path": "working/source-06.txt",
+            "sha256": "51ae15fa70c3ac596c9afd58d0e50e47f93cdba39627b06b06bdbbd76ce77a68"
+          },
+          {
+            "path": "working/source-07.txt",
+            "sha256": "38c55d7b4f7a7034b39cbbbe87a0e8e0f4ccad0e882161bea360d9e470cedca0"
+          },
+          {
+            "path": "working/source-08.txt",
+            "sha256": "b074c8201c56224f3642a0845e8eb6a7a70b04ec6c5e56821b29bceca00e8fa8"
+          },
+          {
+            "path": "working/source-09.txt",
+            "sha256": "4af0e23eec00546697e7cf8f1e67e474e97a9c3243a7ce22dbc438e1d25785eb"
+          },
+          {
+            "path": "working/source-10.txt",
+            "sha256": "3d9affdeccfcca2b379d92d91b2039298eba1426635053c2904623f946ca7a2b"
+          },
+          {
+            "path": "working/source-11.txt",
+            "sha256": "8b816a611dfbf8cdfbc43bce2248b2e9eb74487e1ab7ce81d07d2aa52a2fae88"
+          },
+          {
+            "path": "working/source-12.txt",
+            "sha256": "99f5fb7a1830d2e73890472fe9b60bc8e62b8460216711f0aaff2b4ac2494c26"
+          },
+          {
+            "path": "working/source-13.txt",
+            "sha256": "2940ddc8d01bd32ad206b7e8025f9f7d601814d3222c25e2cd7ee1b0cf96a287"
+          },
+          {
+            "path": "working/source-14.txt",
+            "sha256": "01ee11a7ff98de3119a217e2b8fd771e062b8304fe97ca3c08c0e186a648619d"
+          },
+          {
+            "path": "working/source-15.txt",
+            "sha256": "942edd8fb9cdd20ed04ecd01d7d883c1fbf39d9a6225aea73101fa40605c406d"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "verified": true,
+        "files": [
+          {
+            "path": "working/source-00.txt",
+            "sha256": "5be263e97cb272b3d3be0b50018a5b1bc71d5c1fc5db2e2260fdbf91b8223bd2"
+          },
+          {
+            "path": "working/source-01.txt",
+            "sha256": "95829ee12ab526a3b7dd975183418133f9b6455d8c7859d18a5fed1d83cb2bed"
+          },
+          {
+            "path": "working/source-02.txt",
+            "sha256": "2f0e856659edaf99779dddfe229322353874fbdd55fef6ba72622b6030293773"
+          },
+          {
+            "path": "working/source-03.txt",
+            "sha256": "99af3e4dc03a99d7becc26fe5e8c4c51ed7a3c9bb6256288d881db3265967ccd"
+          },
+          {
+            "path": "working/source-04.txt",
+            "sha256": "698ce0a572cd710ccc6f3fa812f2549afae27d676527f2d87b1c55425e67bd5c"
+          },
+          {
+            "path": "working/source-05.txt",
+            "sha256": "a01f204e3d1240e4b35661cc4c70dc2596df24be63493e0a7bb0e11e4fa5fe01"
+          },
+          {
+            "path": "working/source-06.txt",
+            "sha256": "fc1ad737fd6749dfa3585f1582cb417324ab2a340524c07553da0e349e6f11aa"
+          },
+          {
+            "path": "working/source-07.txt",
+            "sha256": "f137f4a898cc62b68519c2f80135eacba6774d4cc6a15acb105145ac723bac87"
+          },
+          {
+            "path": "working/source-08.txt",
+            "sha256": "500179ce53f82cdca1780e086856b2271e3a0e79b27f8070d51cd23a300ab1e1"
+          },
+          {
+            "path": "working/source-09.txt",
+            "sha256": "3b2d7355aac368df49d340ecb892d202d26e6fbf0179366c0f8155d4880d52e9"
+          },
+          {
+            "path": "working/source-10.txt",
+            "sha256": "6be030d8e444852fb7c4c3c50760eb58c7e1c9b1c5a038c5c263a8541fdc72ba"
+          },
+          {
+            "path": "working/source-11.txt",
+            "sha256": "d21916435d759795251f26d5857b1bd4c67bb4a11409ca23db0c5af80b6c3edc"
+          },
+          {
+            "path": "working/source-12.txt",
+            "sha256": "99073c9c6fa699134f76ea45641ef5a5833dfa730cc35d51fd768219efdcf127"
+          },
+          {
+            "path": "working/source-13.txt",
+            "sha256": "1a1870a59d10f3d04cf3a4ece4628f4651dfb579007541015f99c3176686a4d7"
+          },
+          {
+            "path": "working/source-14.txt",
+            "sha256": "81aac26c912c88d2f4f711bfb1993e3043b88b1c15779a3ab9829b63939de362"
+          },
+          {
+            "path": "working/source-15.txt",
+            "sha256": "7e654184b5c6e5f7f1d66d92b42b68821fd715efa3bac1175fb5bfa611e5bd26"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "verified": true,
+        "files": [
+          {
+            "path": "working/source-00.txt",
+            "sha256": "1838523bf0e021c8080d4e0ea1d2871bb7ccb056fbaf9ab60d7a5666bf74b208"
+          },
+          {
+            "path": "working/source-01.txt",
+            "sha256": "d623f2827143424c5d4b4988ef1fa511d0171c1575f32a7ff1f8cd6fa87809f9"
+          },
+          {
+            "path": "working/source-02.txt",
+            "sha256": "d749fe02c49256c00301f493ab4844791a573bd1c734293943dca73605b8b42f"
+          },
+          {
+            "path": "working/source-03.txt",
+            "sha256": "55f4cfe1aba33aba21374fbf358920a78df8ba849db8b3f2a7a462cb92b782db"
+          },
+          {
+            "path": "working/source-04.txt",
+            "sha256": "b1a2068ab73981d3a62b0fe76c03a0179c375f90a57229a14c0d1b2acdf40622"
+          },
+          {
+            "path": "working/source-05.txt",
+            "sha256": "4074d9f90c4091862f8139dfc97c8000827faa82cc65ff01d046cdfb902668fb"
+          },
+          {
+            "path": "working/source-06.txt",
+            "sha256": "51ae15fa70c3ac596c9afd58d0e50e47f93cdba39627b06b06bdbbd76ce77a68"
+          },
+          {
+            "path": "working/source-07.txt",
+            "sha256": "38c55d7b4f7a7034b39cbbbe87a0e8e0f4ccad0e882161bea360d9e470cedca0"
+          },
+          {
+            "path": "working/source-08.txt",
+            "sha256": "b074c8201c56224f3642a0845e8eb6a7a70b04ec6c5e56821b29bceca00e8fa8"
+          },
+          {
+            "path": "working/source-09.txt",
+            "sha256": "4af0e23eec00546697e7cf8f1e67e474e97a9c3243a7ce22dbc438e1d25785eb"
+          },
+          {
+            "path": "working/source-10.txt",
+            "sha256": "3d9affdeccfcca2b379d92d91b2039298eba1426635053c2904623f946ca7a2b"
+          },
+          {
+            "path": "working/source-11.txt",
+            "sha256": "8b816a611dfbf8cdfbc43bce2248b2e9eb74487e1ab7ce81d07d2aa52a2fae88"
+          },
+          {
+            "path": "working/source-12.txt",
+            "sha256": "99f5fb7a1830d2e73890472fe9b60bc8e62b8460216711f0aaff2b4ac2494c26"
+          },
+          {
+            "path": "working/source-13.txt",
+            "sha256": "2940ddc8d01bd32ad206b7e8025f9f7d601814d3222c25e2cd7ee1b0cf96a287"
+          },
+          {
+            "path": "working/source-14.txt",
+            "sha256": "01ee11a7ff98de3119a217e2b8fd771e062b8304fe97ca3c08c0e186a648619d"
+          },
+          {
+            "path": "working/source-15.txt",
+            "sha256": "942edd8fb9cdd20ed04ecd01d7d883c1fbf39d9a6225aea73101fa40605c406d"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "verified": true,
+        "files": [
+          {
+            "path": "working/source-00.txt",
+            "sha256": "5be263e97cb272b3d3be0b50018a5b1bc71d5c1fc5db2e2260fdbf91b8223bd2"
+          },
+          {
+            "path": "working/source-01.txt",
+            "sha256": "95829ee12ab526a3b7dd975183418133f9b6455d8c7859d18a5fed1d83cb2bed"
+          },
+          {
+            "path": "working/source-02.txt",
+            "sha256": "2f0e856659edaf99779dddfe229322353874fbdd55fef6ba72622b6030293773"
+          },
+          {
+            "path": "working/source-03.txt",
+            "sha256": "99af3e4dc03a99d7becc26fe5e8c4c51ed7a3c9bb6256288d881db3265967ccd"
+          },
+          {
+            "path": "working/source-04.txt",
+            "sha256": "698ce0a572cd710ccc6f3fa812f2549afae27d676527f2d87b1c55425e67bd5c"
+          },
+          {
+            "path": "working/source-05.txt",
+            "sha256": "a01f204e3d1240e4b35661cc4c70dc2596df24be63493e0a7bb0e11e4fa5fe01"
+          },
+          {
+            "path": "working/source-06.txt",
+            "sha256": "fc1ad737fd6749dfa3585f1582cb417324ab2a340524c07553da0e349e6f11aa"
+          },
+          {
+            "path": "working/source-07.txt",
+            "sha256": "f137f4a898cc62b68519c2f80135eacba6774d4cc6a15acb105145ac723bac87"
+          },
+          {
+            "path": "working/source-08.txt",
+            "sha256": "500179ce53f82cdca1780e086856b2271e3a0e79b27f8070d51cd23a300ab1e1"
+          },
+          {
+            "path": "working/source-09.txt",
+            "sha256": "3b2d7355aac368df49d340ecb892d202d26e6fbf0179366c0f8155d4880d52e9"
+          },
+          {
+            "path": "working/source-10.txt",
+            "sha256": "6be030d8e444852fb7c4c3c50760eb58c7e1c9b1c5a038c5c263a8541fdc72ba"
+          },
+          {
+            "path": "working/source-11.txt",
+            "sha256": "d21916435d759795251f26d5857b1bd4c67bb4a11409ca23db0c5af80b6c3edc"
+          },
+          {
+            "path": "working/source-12.txt",
+            "sha256": "99073c9c6fa699134f76ea45641ef5a5833dfa730cc35d51fd768219efdcf127"
+          },
+          {
+            "path": "working/source-13.txt",
+            "sha256": "1a1870a59d10f3d04cf3a4ece4628f4651dfb579007541015f99c3176686a4d7"
+          },
+          {
+            "path": "working/source-14.txt",
+            "sha256": "81aac26c912c88d2f4f711bfb1993e3043b88b1c15779a3ab9829b63939de362"
+          },
+          {
+            "path": "working/source-15.txt",
+            "sha256": "7e654184b5c6e5f7f1d66d92b42b68821fd715efa3bac1175fb5bfa611e5bd26"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "verified": true,
+        "files": [
+          {
+            "path": "working/source-00.txt",
+            "sha256": "1838523bf0e021c8080d4e0ea1d2871bb7ccb056fbaf9ab60d7a5666bf74b208"
+          },
+          {
+            "path": "working/source-01.txt",
+            "sha256": "d623f2827143424c5d4b4988ef1fa511d0171c1575f32a7ff1f8cd6fa87809f9"
+          },
+          {
+            "path": "working/source-02.txt",
+            "sha256": "d749fe02c49256c00301f493ab4844791a573bd1c734293943dca73605b8b42f"
+          },
+          {
+            "path": "working/source-03.txt",
+            "sha256": "55f4cfe1aba33aba21374fbf358920a78df8ba849db8b3f2a7a462cb92b782db"
+          },
+          {
+            "path": "working/source-04.txt",
+            "sha256": "b1a2068ab73981d3a62b0fe76c03a0179c375f90a57229a14c0d1b2acdf40622"
+          },
+          {
+            "path": "working/source-05.txt",
+            "sha256": "4074d9f90c4091862f8139dfc97c8000827faa82cc65ff01d046cdfb902668fb"
+          },
+          {
+            "path": "working/source-06.txt",
+            "sha256": "51ae15fa70c3ac596c9afd58d0e50e47f93cdba39627b06b06bdbbd76ce77a68"
+          },
+          {
+            "path": "working/source-07.txt",
+            "sha256": "38c55d7b4f7a7034b39cbbbe87a0e8e0f4ccad0e882161bea360d9e470cedca0"
+          },
+          {
+            "path": "working/source-08.txt",
+            "sha256": "b074c8201c56224f3642a0845e8eb6a7a70b04ec6c5e56821b29bceca00e8fa8"
+          },
+          {
+            "path": "working/source-09.txt",
+            "sha256": "4af0e23eec00546697e7cf8f1e67e474e97a9c3243a7ce22dbc438e1d25785eb"
+          },
+          {
+            "path": "working/source-10.txt",
+            "sha256": "3d9affdeccfcca2b379d92d91b2039298eba1426635053c2904623f946ca7a2b"
+          },
+          {
+            "path": "working/source-11.txt",
+            "sha256": "8b816a611dfbf8cdfbc43bce2248b2e9eb74487e1ab7ce81d07d2aa52a2fae88"
+          },
+          {
+            "path": "working/source-12.txt",
+            "sha256": "99f5fb7a1830d2e73890472fe9b60bc8e62b8460216711f0aaff2b4ac2494c26"
+          },
+          {
+            "path": "working/source-13.txt",
+            "sha256": "2940ddc8d01bd32ad206b7e8025f9f7d601814d3222c25e2cd7ee1b0cf96a287"
+          },
+          {
+            "path": "working/source-14.txt",
+            "sha256": "01ee11a7ff98de3119a217e2b8fd771e062b8304fe97ca3c08c0e186a648619d"
+          },
+          {
+            "path": "working/source-15.txt",
+            "sha256": "942edd8fb9cdd20ed04ecd01d7d883c1fbf39d9a6225aea73101fa40605c406d"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "verified": true,
+        "files": [
+          {
+            "path": "working/source-00.txt",
+            "sha256": "5be263e97cb272b3d3be0b50018a5b1bc71d5c1fc5db2e2260fdbf91b8223bd2"
+          },
+          {
+            "path": "working/source-01.txt",
+            "sha256": "95829ee12ab526a3b7dd975183418133f9b6455d8c7859d18a5fed1d83cb2bed"
+          },
+          {
+            "path": "working/source-02.txt",
+            "sha256": "2f0e856659edaf99779dddfe229322353874fbdd55fef6ba72622b6030293773"
+          },
+          {
+            "path": "working/source-03.txt",
+            "sha256": "99af3e4dc03a99d7becc26fe5e8c4c51ed7a3c9bb6256288d881db3265967ccd"
+          },
+          {
+            "path": "working/source-04.txt",
+            "sha256": "698ce0a572cd710ccc6f3fa812f2549afae27d676527f2d87b1c55425e67bd5c"
+          },
+          {
+            "path": "working/source-05.txt",
+            "sha256": "a01f204e3d1240e4b35661cc4c70dc2596df24be63493e0a7bb0e11e4fa5fe01"
+          },
+          {
+            "path": "working/source-06.txt",
+            "sha256": "fc1ad737fd6749dfa3585f1582cb417324ab2a340524c07553da0e349e6f11aa"
+          },
+          {
+            "path": "working/source-07.txt",
+            "sha256": "f137f4a898cc62b68519c2f80135eacba6774d4cc6a15acb105145ac723bac87"
+          },
+          {
+            "path": "working/source-08.txt",
+            "sha256": "500179ce53f82cdca1780e086856b2271e3a0e79b27f8070d51cd23a300ab1e1"
+          },
+          {
+            "path": "working/source-09.txt",
+            "sha256": "3b2d7355aac368df49d340ecb892d202d26e6fbf0179366c0f8155d4880d52e9"
+          },
+          {
+            "path": "working/source-10.txt",
+            "sha256": "6be030d8e444852fb7c4c3c50760eb58c7e1c9b1c5a038c5c263a8541fdc72ba"
+          },
+          {
+            "path": "working/source-11.txt",
+            "sha256": "d21916435d759795251f26d5857b1bd4c67bb4a11409ca23db0c5af80b6c3edc"
+          },
+          {
+            "path": "working/source-12.txt",
+            "sha256": "99073c9c6fa699134f76ea45641ef5a5833dfa730cc35d51fd768219efdcf127"
+          },
+          {
+            "path": "working/source-13.txt",
+            "sha256": "1a1870a59d10f3d04cf3a4ece4628f4651dfb579007541015f99c3176686a4d7"
+          },
+          {
+            "path": "working/source-14.txt",
+            "sha256": "81aac26c912c88d2f4f711bfb1993e3043b88b1c15779a3ab9829b63939de362"
+          },
+          {
+            "path": "working/source-15.txt",
+            "sha256": "7e654184b5c6e5f7f1d66d92b42b68821fd715efa3bac1175fb5bfa611e5bd26"
+          }
+        ]
+      }
+    ]
+  },
+  "warmup_events_discarded": 0,
+  "post_interval_events": [],
+  "quality": {
+    "training_eligible": true,
+    "reasons": [],
+    "health": {
+      "dropped_events": 0,
+      "collection_errors": 170,
+      "recovered_samples": 0,
+      "active_sampling_errors": 0,
+      "queue_depth": 0,
+      "baseline_status": "ready",
+      "baseline_scanned": 93,
+      "baseline_reused": 0,
+      "baseline_scan_errors": 0,
+      "baseline_files": 62,
+      "collector_queue_at_stop": 0,
+      "pending_samples_at_stop": 0,
+      "observer_queue_at_stop": 0,
+      "collector_dropped_events": 0,
+      "workload_overran": false,
+      "events_after_interval": 0,
+      "observer_alive_at_end": true,
+      "emitters_alive_at_end": true,
+      "worker_alive_at_end": true,
+      "shutdown_incomplete": false
+    }
+  },
+  "artifact_evidence": [
+    {
+      "path": "working/source-00.txt",
+      "bytes": 8000,
+      "sha256": "5be263e97cb272b3d3be0b50018a5b1bc71d5c1fc5db2e2260fdbf91b8223bd2"
+    },
+    {
+      "path": "working/source-01.txt",
+      "bytes": 8000,
+      "sha256": "95829ee12ab526a3b7dd975183418133f9b6455d8c7859d18a5fed1d83cb2bed"
+    },
+    {
+      "path": "working/source-02.txt",
+      "bytes": 8000,
+      "sha256": "2f0e856659edaf99779dddfe229322353874fbdd55fef6ba72622b6030293773"
+    },
+    {
+      "path": "working/source-03.txt",
+      "bytes": 8000,
+      "sha256": "99af3e4dc03a99d7becc26fe5e8c4c51ed7a3c9bb6256288d881db3265967ccd"
+    },
+    {
+      "path": "working/source-04.txt",
+      "bytes": 8000,
+      "sha256": "698ce0a572cd710ccc6f3fa812f2549afae27d676527f2d87b1c55425e67bd5c"
+    },
+    {
+      "path": "working/source-05.txt",
+      "bytes": 8000,
+      "sha256": "a01f204e3d1240e4b35661cc4c70dc2596df24be63493e0a7bb0e11e4fa5fe01"
+    },
+    {
+      "path": "working/source-06.txt",
+      "bytes": 8000,
+      "sha256": "fc1ad737fd6749dfa3585f1582cb417324ab2a340524c07553da0e349e6f11aa"
+    },
+    {
+      "path": "working/source-07.txt",
+      "bytes": 8000,
+      "sha256": "f137f4a898cc62b68519c2f80135eacba6774d4cc6a15acb105145ac723bac87"
+    },
+    {
+      "path": "working/source-08.txt",
+      "bytes": 8000,
+      "sha256": "500179ce53f82cdca1780e086856b2271e3a0e79b27f8070d51cd23a300ab1e1"
+    },
+    {
+      "path": "working/source-09.txt",
+      "bytes": 8000,
+      "sha256": "3b2d7355aac368df49d340ecb892d202d26e6fbf0179366c0f8155d4880d52e9"
+    },
+    {
+      "path": "working/source-10.txt",
+      "bytes": 8200,
+      "sha256": "6be030d8e444852fb7c4c3c50760eb58c7e1c9b1c5a038c5c263a8541fdc72ba"
+    },
+    {
+      "path": "working/source-11.txt",
+      "bytes": 8200,
+      "sha256": "d21916435d759795251f26d5857b1bd4c67bb4a11409ca23db0c5af80b6c3edc"
+    },
+    {
+      "path": "working/source-12.txt",
+      "bytes": 8200,
+      "sha256": "99073c9c6fa699134f76ea45641ef5a5833dfa730cc35d51fd768219efdcf127"
+    },
+    {
+      "path": "working/source-13.txt",
+      "bytes": 8200,
+      "sha256": "1a1870a59d10f3d04cf3a4ece4628f4651dfb579007541015f99c3176686a4d7"
+    },
+    {
+      "path": "working/source-14.txt",
+      "bytes": 8200,
+      "sha256": "81aac26c912c88d2f4f711bfb1993e3043b88b1c15779a3ab9829b63939de362"
+    },
+    {
+      "path": "working/source-15.txt",
+      "bytes": 8200,
+      "sha256": "7e654184b5c6e5f7f1d66d92b42b68821fd715efa3bac1175fb5bfa611e5bd26"
+    }
+  ],
+  "environment": {
+    "host_group": "511b79d95a81c853",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10"
+  },
+  "provenance": "Controlled launch of an installed application on generated files; no process attribution in sensor events"
+}

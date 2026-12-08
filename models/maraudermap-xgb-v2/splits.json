@@ -1,0 +1,18 @@
+{
+  "train": [
+    "benign/7zip",
+    "benign/edge",
+    "benign/winrar",
+    "benign/wmplayer",
+    "ransomware/2b5c0eed6f0e364b39dba4263611b01e7c2399232fbf23a66ad17760d616314c.txt",
+    "ransomware/2e434bd96b08293786cd010883adfeacce5a30f5743d89c5187f38966b2e5d21.txt"
+  ],
+  "validation": [
+    "benign/notepad",
+    "ransomware/2a849026775792e7c66f5e6350db3ecedfa91c0e611a2b0b632fba554ea01097.txt"
+  ],
+  "test": [
+    "benign/firefox",
+    "ransomware/3ff1b90dbad5d78397fdc731c3a3c080d91fc488ac9152793b538b74a1e2d8f3.txt"
+  ]
+}

@@ -41,7 +41,8 @@ class Sender:
     def heartbeat(self):
         stats=self.spool.stats()
         health=dict(endpoint_id=self.endpoint_id,hostname=socket.gethostname(),agent_version=__version__,**stats,
-                    degraded=bool(stats['dropped_events'] or stats['collection_errors'] or self.delivery_status!='connected'),
+                    degraded=bool(stats['dropped_events'] or stats['active_sampling_errors'] or self.delivery_status!='connected'
+                                  or stats['baseline_status'] in {'warming_up','partial','interrupted'}),
                     delivery_status=self.delivery_status)
         try:
             return self.client.post(self.url+'/api/heartbeat',headers=self.headers,json=health).status_code==200

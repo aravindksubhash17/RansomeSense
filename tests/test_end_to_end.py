@@ -39,7 +39,8 @@ def test_real_http_watcher_benign_burst_and_two_agents(tmp_path):
             root=create_demo(tmp_path/endpoint)
             secret=app.state.store.provision_endpoint(endpoint)
             spool=Spool(tmp_path/(endpoint+'.db'))
-            collector=Collector(root,spool.enqueue,spool.increment)
+            collector=Collector(root,spool.enqueue,spool.increment,sample_report=spool.record_sample,
+                                recovery_paths=spool.sampling_issues(),baseline_store=spool)
             sender=Sender(spool,url,endpoint,secret)
             stop=StopEvent();worker=Thread(target=sender.run,args=(stop,),daemon=True)
             collector.start();worker.start()

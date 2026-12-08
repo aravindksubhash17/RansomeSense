@@ -1,0 +1,634 @@
+{
+  "artifact_version": 1,
+  "status": "offline_native_candidate",
+  "model_type": "XGBoost CPU",
+  "created_at": "2026-12-08T06:35:30.096487+00:00",
+  "feature_profile": "sentinel_collector_v1",
+  "feature_names": [
+    "total",
+    "created",
+    "modified",
+    "modified_files",
+    "deleted",
+    "renamed",
+    "unique_files",
+    "directories",
+    "modification_rate",
+    "rename_rate",
+    "extension_changes",
+    "entropy_mean",
+    "positive_entropy_delta",
+    "comparable_samples",
+    "modified_entropy_increase_files"
+  ],
+  "window_seconds": 10,
+  "native_feature_compatible": true,
+  "live_enabled": false,
+  "promotion_ready": false,
+  "label_definition": "Controlled benign/idle=0; observed attack-simulation window=1. No genuine attack samples.",
+  "selection": "Maximize validation positive-capture recall, then window recall, then minimize logloss; zero benign validation windows flagged.",
+  "seed": 20261208,
+  "selected_candidate": 4,
+  "candidates": [
+    {
+      "index": 0,
+      "parameters": {
+        "max_depth": 2,
+        "min_child_weight": 1,
+        "reg_lambda": 1
+      },
+      "threshold": 0.9598110914230348,
+      "validation": {
+        "rows": 333,
+        "benign": 318,
+        "confusion_matrix": [
+          [
+            318,
+            0
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "false_positive_rate": 0.0,
+        "accuracy": 0.984984984984985,
+        "roc_auc": 0.790356394129979,
+        "average_precision": 0.6887468312575774,
+        "simulated_attack": 15
+      },
+      "validation_capture": {
+        "rows": 9,
+        "benign": 6,
+        "confusion_matrix": [
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "average_precision": 1.0,
+        "simulated_attack": 3
+      },
+      "validation_logloss": 0.09309764595457581,
+      "best_iteration": 199
+    },
+    {
+      "index": 1,
+      "parameters": {
+        "max_depth": 2,
+        "min_child_weight": 5,
+        "reg_lambda": 1
+      },
+      "threshold": 0.887744426727295,
+      "validation": {
+        "rows": 333,
+        "benign": 318,
+        "confusion_matrix": [
+          [
+            318,
+            0
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "false_positive_rate": 0.0,
+        "accuracy": 0.984984984984985,
+        "roc_auc": 0.9224318658280923,
+        "average_precision": 0.7183043083969934,
+        "simulated_attack": 15
+      },
+      "validation_capture": {
+        "rows": 9,
+        "benign": 6,
+        "confusion_matrix": [
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "average_precision": 1.0,
+        "simulated_attack": 3
+      },
+      "validation_logloss": 0.08256701541158261,
+      "best_iteration": 199
+    },
+    {
+      "index": 2,
+      "parameters": {
+        "max_depth": 2,
+        "min_child_weight": 1,
+        "reg_lambda": 5
+      },
+      "threshold": 0.9417699575424195,
+      "validation": {
+        "rows": 333,
+        "benign": 318,
+        "confusion_matrix": [
+          [
+            318,
+            0
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "false_positive_rate": 0.0,
+        "accuracy": 0.984984984984985,
+        "roc_auc": 0.6813417190775681,
+        "average_precision": 0.6823406478578892,
+        "simulated_attack": 15
+      },
+      "validation_capture": {
+        "rows": 9,
+        "benign": 6,
+        "confusion_matrix": [
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "average_precision": 1.0,
+        "simulated_attack": 3
+      },
+      "validation_logloss": 0.109906642899336,
+      "best_iteration": 199
+    },
+    {
+      "index": 3,
+      "parameters": {
+        "max_depth": 3,
+        "min_child_weight": 1,
+        "reg_lambda": 1
+      },
+      "threshold": 0.9740859270095826,
+      "validation": {
+        "rows": 333,
+        "benign": 318,
+        "confusion_matrix": [
+          [
+            318,
+            0
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "false_positive_rate": 0.0,
+        "accuracy": 0.984984984984985,
+        "roc_auc": 0.7982180293501047,
+        "average_precision": 0.6816816816816816,
+        "simulated_attack": 15
+      },
+      "validation_capture": {
+        "rows": 9,
+        "benign": 6,
+        "confusion_matrix": [
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "average_precision": 1.0,
+        "simulated_attack": 3
+      },
+      "validation_logloss": 0.09450787559772464,
+      "best_iteration": 36
+    },
+    {
+      "index": 4,
+      "parameters": {
+        "max_depth": 3,
+        "min_child_weight": 5,
+        "reg_lambda": 1
+      },
+      "threshold": 0.9409689903259278,
+      "validation": {
+        "rows": 333,
+        "benign": 318,
+        "confusion_matrix": [
+          [
+            318,
+            0
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "false_positive_rate": 0.0,
+        "accuracy": 0.984984984984985,
+        "roc_auc": 0.9297693920335429,
+        "average_precision": 0.7227803242005155,
+        "simulated_attack": 15
+      },
+      "validation_capture": {
+        "rows": 9,
+        "benign": 6,
+        "confusion_matrix": [
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "average_precision": 1.0,
+        "simulated_attack": 3
+      },
+      "validation_logloss": 0.07507983196410536,
+      "best_iteration": 198
+    },
+    {
+      "index": 5,
+      "parameters": {
+        "max_depth": 3,
+        "min_child_weight": 1,
+        "reg_lambda": 5
+      },
+      "threshold": 0.9736588001251222,
+      "validation": {
+        "rows": 333,
+        "benign": 318,
+        "confusion_matrix": [
+          [
+            318,
+            0
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "false_positive_rate": 0.0,
+        "accuracy": 0.984984984984985,
+        "roc_auc": 0.6740041928721173,
+        "average_precision": 0.6807792501982104,
+        "simulated_attack": 15
+      },
+      "validation_capture": {
+        "rows": 9,
+        "benign": 6,
+        "confusion_matrix": [
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "average_precision": 1.0,
+        "simulated_attack": 3
+      },
+      "validation_logloss": 0.09998278904952221,
+      "best_iteration": 52
+    }
+  ],
+  "threshold": 0.9409689903259278,
+  "fitted_parameters": {
+    "max_depth": 3,
+    "min_child_weight": 5,
+    "reg_lambda": 1,
+    "n_estimators": 200,
+    "learning_rate": 0.1,
+    "n_jobs": 2,
+    "random_state": 20261208,
+    "tree_method": "hist",
+    "device": "cpu",
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "scale_pos_weight": 2.75,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0
+  },
+  "early_stopping_rounds": 20,
+  "weighting": "Equal capture influence; class ratio calculated on training weights only.",
+  "validation": {
+    "rows": 333,
+    "benign": 318,
+    "confusion_matrix": [
+      [
+        318,
+        0
+      ],
+      [
+        5,
+        10
+      ]
+    ],
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "f1": 0.8,
+    "false_positive_rate": 0.0,
+    "accuracy": 0.984984984984985,
+    "roc_auc": 0.9297693920335429,
+    "average_precision": 0.7227803242005155,
+    "simulated_attack": 15
+  },
+  "validation_capture": {
+    "rows": 9,
+    "benign": 6,
+    "confusion_matrix": [
+      [
+        6,
+        0
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0,
+    "accuracy": 1.0,
+    "roc_auc": 1.0,
+    "average_precision": 1.0,
+    "simulated_attack": 3
+  },
+  "test": {
+    "rows": 333,
+    "benign": 318,
+    "confusion_matrix": [
+      [
+        318,
+        0
+      ],
+      [
+        1,
+        14
+      ]
+    ],
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104,
+    "false_positive_rate": 0.0,
+    "accuracy": 0.996996996996997,
+    "roc_auc": 0.9830188679245283,
+    "average_precision": 0.94375,
+    "simulated_attack": 15
+  },
+  "test_capture": {
+    "rows": 9,
+    "benign": 6,
+    "confusion_matrix": [
+      [
+        6,
+        0
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0,
+    "accuracy": 1.0,
+    "roc_auc": 1.0,
+    "average_precision": 1.0,
+    "simulated_attack": 3
+  },
+  "test_nonempty": {
+    "rows": 248,
+    "benign": 233,
+    "confusion_matrix": [
+      [
+        233,
+        0
+      ],
+      [
+        1,
+        14
+      ]
+    ],
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104,
+    "false_positive_rate": 0.0,
+    "accuracy": 0.9959677419354839,
+    "roc_auc": 0.976824034334764,
+    "average_precision": 0.94375,
+    "simulated_attack": 15
+  },
+  "constant_benign_test": {
+    "rows": 333,
+    "benign": 318,
+    "confusion_matrix": [
+      [
+        318,
+        0
+      ],
+      [
+        15,
+        0
+      ]
+    ],
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "false_positive_rate": 0.0,
+    "accuracy": 0.954954954954955,
+    "roc_auc": 0.5,
+    "average_precision": 0.04504504504504504,
+    "simulated_attack": 15
+  },
+  "partitions": {
+    "train": {
+      "rows": 393,
+      "captures": [
+        "1a39b7a72cbc418593334574d7224a6f",
+        "1b95c03409b2450d8b764230a8d4ae13",
+        "2fb120719234405c8109bf5ef0f5b331",
+        "2fe2325f2ce9422fab362a2e6ea88f71",
+        "3b8bced6a3a8422d804f35ac200aac22",
+        "4a3c8877bf614684905ecbeb816ad183",
+        "4bee88c1aa5149968c7b8ff6f1d50471",
+        "5c09157ea0b04425ac6478c824c307ff",
+        "6dd6b07b98b341e3a4fa9f6bc66e70a2",
+        "7d0f1c766ad6425ca7b3711b5e5ef2e8",
+        "88fe0f19c18b47e68ad7a6598f53450a",
+        "945e3b2244ae4c7391ab942e70fd4582",
+        "98cefa6755a442d88079ecad8d6a9edf",
+        "9cd238bbe95a4e66bbe1f303bcd4a522",
+        "9dd6c3ad756b44d1aa36851562959b2d",
+        "a61460648e834225ba93500a0b762f8e",
+        "ae6ffbca770349edae68a17b60d25465",
+        "c01925abd7974ab8965d08e82d5f20ee",
+        "cf1d6873d4d447abae2a2d71502e549b",
+        "d2e872fd9cc3456ca5d3874f56ec049f",
+        "eeb9f61724c24c088ea20c815ac4042c"
+      ],
+      "families": [
+        "archive_creation",
+        "archive_utility",
+        "backup_overwrite",
+        "cache_churn",
+        "document_edits",
+        "overwrite_rename",
+        "partial_overwrite"
+      ],
+      "class_counts": {
+        "0": 365,
+        "1": 28
+      }
+    },
+    "validation": {
+      "rows": 333,
+      "captures": [
+        "0570fc99b4b646d8a20b62061403571c",
+        "22586970b9224cee9dd1a7d3b83b72de",
+        "4e7b567f67d04b76b1fdd917a0a7a6ef",
+        "71418027764944669683c325012bebff",
+        "89fb7ee0cf3d48bfa86baae536a6ce79",
+        "cf71d47a50484da38d2da97bddb3f574",
+        "d7a07d06e0f3424c836d253b19778366",
+        "da66a7208712424b8d254840878983bb",
+        "e382e9a957df44f988a154e2369be15d"
+      ],
+      "families": [
+        "bulk_rename",
+        "delete_recreate",
+        "version_control"
+      ],
+      "class_counts": {
+        "0": 318,
+        "1": 15
+      }
+    },
+    "test": {
+      "rows": 333,
+      "captures": [
+        "015a0aabcdff4a4fa8f4f7b9c582119c",
+        "28fc5c8c6cf44a479c65d3d8e6e6f398",
+        "3f26426815e84348b95bd47037ef1998",
+        "4050ae087c38445cafe2151e7237e1fb",
+        "70fd52473cd14e7985c9d1a43e0bfbdd",
+        "d399a29535834bfcb9305d0e3d7c0046",
+        "e6b383d703c64ffb83da87eefe64ae6b",
+        "edabff78852648579651692729d6a668",
+        "fe571376b0b043e8aa61d2fb39afb278"
+      ],
+      "families": [
+        "bulk_copy",
+        "file_backup",
+        "random_overwrite"
+      ],
+      "class_counts": {
+        "0": 318,
+        "1": 15
+      }
+    }
+  },
+  "model_sha256": "65a1d82f97bc99d60a1bbe49560f2e4cea252d203559844bcb2bb4965f0e3fb2",
+  "reload_max_abs_error": 0.0,
+  "source_manifest_sha256": "9c1513023aaeb32d8d2b9b2e453508e6a1a1d94e1b54cc32dec693e672fe4d50",
+  "feature_importance": {
+    "total": 0.10661593079566956,
+    "created": 0.003069349331781268,
+    "modified": 0.02140399068593979,
+    "modified_files": 0.049685411155223846,
+    "deleted": 0.0,
+    "renamed": 0.0,
+    "unique_files": 0.0,
+    "directories": 0.5291261672973633,
+    "modification_rate": 0.0,
+    "rename_rate": 0.0,
+    "extension_changes": 0.0,
+    "entropy_mean": 0.26466482877731323,
+    "positive_entropy_delta": 0.0,
+    "comparable_samples": 0.025434352457523346,
+    "modified_entropy_increase_files": 0.0
+  },
+  "versions": {
+    "xgboost-cpu": "3.4.1",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5"
+  },
+  "limitations": [
+    "Single host, controlled workload families and very few independent positive captures.",
+    "Only simulated positive behavior; genuine ransomware sensitivity is unmeasured.",
+    "Overlapping windows are correlated; zero validation false positives is not a production guarantee.",
+    "Prefix-only sampling can miss changes beyond64KiB; unavailable entropy remains NaN.",
+    "Model scores are uncalibrated. Working live rules are not replaced."
+  ]
+}

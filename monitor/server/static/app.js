@@ -34,7 +34,8 @@ function renderFleet(all){
     const card=el('article',undefined,'endpoint-card'), text=el('div');
     text.append(el('div',endpoint.id,'endpoint-name'));
     const health=endpoint.health;
-    text.append(el('div',health?`${health.hostname} · Agent ${health.agent_version}\nLast heartbeat ${time(endpoint.heartbeat)} · Queue ${count(health.queue_depth)}\nDrops ${count(health.dropped_events)} · Collection errors ${count(health.collection_errors)}\nLatest ingestion lag ${endpoint.lag_seconds===null?'—':endpoint.lag_seconds+'s'} · ${health.delivery_status}`:'Provisioned · Waiting for first heartbeat','endpoint-meta'));
+    text.append(el('div',health?`${health.hostname} · Agent ${health.agent_version}\nLast heartbeat ${time(endpoint.heartbeat)} · Queue ${count(health.queue_depth)}\nDrops ${count(health.dropped_events)} · Collection errors (total) ${count(health.collection_errors)}\nUnresolved samples ${count(health.active_sampling_errors)} · Recovered ${count(health.recovered_samples)}\nLatest ingestion lag ${endpoint.lag_seconds===null?'—':endpoint.lag_seconds+'s'} · ${health.delivery_status}`:'Provisioned · Waiting for first heartbeat','endpoint-meta'));
+    if(health)text.append(el('div',`Baseline coverage: ${(health.baseline_status||'unknown').replaceAll('_',' ')} · ${count(health.baseline_files)} files\nStartup scanned ${count(health.baseline_scanned)} · Reused ${count(health.baseline_reused)} · Scan errors ${count(health.baseline_scan_errors)}`,'endpoint-meta'));
     card.append(text,badge(endpoint.status));cards.append(card);
   }
   const troubled=items.filter(e=>e.health?.degraded||e.status==='stale'||e.status==='offline');
@@ -58,8 +59,8 @@ function renderAlerts(){
   for(const alert of pages.alerts){
     const details=el('details');details.dataset.id=alert.seq;details.open=opened.has(String(alert.seq));
     const summary=el('summary');summary.append(badge(alert.severity),el('strong',alert.endpoint_id),el('span',date(alert.window_start)),el('span',alert.score+' / 100','score'));
-    const evidence=el('div',undefined,'evidence');evidence.append(el('p','Matched signals in this 10-second window:'));
-    const ul=el('ul');for(const rule of alert.rules)ul.append(el('li',`${rule.signal.replaceAll('_',' ')}: ${Number(rule.observed).toFixed(2)} ≥ ${rule.threshold} · +${rule.points} points`));
+    const evidence=el('div',undefined,'evidence');evidence.append(el('p',`Matched signals from ${date(alert.window_start)} to ${date(alert.window_end)} (10-second evidence):`));
+    const ul=el('ul');for(const rule of alert.rules){let text=`${rule.signal.replaceAll('_',' ')}: ${Number(rule.observed).toFixed(2)} ≥ ${rule.threshold} · +${rule.points} points`;if(rule.entropy_increase_files!==undefined)text+=` · entropy rise ≥ ${rule.entropy_threshold} on ${rule.entropy_increase_files} distinct files (minimum ${rule.minimum_samples})`;ul.append(el('li',text));}
     evidence.append(ul,el('small',`Rule configuration ${alert.config_version} · Alert recorded ${date(alert.created_at)}`),el('small','Experimental rule match. Investigate the workload before drawing a malware conclusion.'));
     details.append(summary,evidence);list.append(details);
   }
@@ -67,7 +68,7 @@ function renderAlerts(){
 }
 function renderWindows(){
   const body=$('window-rows');body.replaceChildren();
-  for(const row of pages.windows){const tr=el('tr'),f=row.features;for(const value of [date(row.bucket),row.endpoint_id,f.unique_files,f.modified,f.renamed,f.extension_changes,f.deleted,f.excluded])tr.append(el('td',value));const td=el('td');td.append(badge(row.decision.severity),document.createTextNode(' '+row.decision.score));tr.append(td);body.append(tr);}
+  for(const row of pages.windows){const tr=el('tr'),f=row.features;for(const value of [date(row.decision.window_start??row.bucket),row.endpoint_id,f.unique_files,f.modified,f.renamed,f.extension_changes,f.deleted,f.excluded])tr.append(el('td',value));const td=el('td');td.append(badge(row.decision.severity),document.createTextNode(' '+row.decision.score));tr.append(td);body.append(tr);}
   if(!pages.windows.length){const tr=el('tr'),td=el('td','Waiting for the first 10-second activity window to close.','empty');td.colSpan=9;tr.append(td);body.append(tr);}
 }
 function render(){renderEvents();renderAlerts();renderWindows();for(const name of Object.keys(pages))$('more-'+name).hidden=!cursors[name];}

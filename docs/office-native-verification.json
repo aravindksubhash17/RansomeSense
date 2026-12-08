@@ -1,0 +1,51 @@
+{
+  "verified_at": "2026-12-08T06:57:18.678197+00:00",
+  "local_date": "2026-12-08",
+  "model": "models/sentinel-native-xgb-v2",
+  "pytest": {
+    "passed": 301,
+    "skipped": 2,
+    "failed": 0,
+    "seconds": 139.04,
+    "skip_reasons": [
+      "Host sandbox denies hard-link creation",
+      "Host sandbox denies junction creation"
+    ]
+  },
+  "base_dependency_probe": {
+    "passed": 18,
+    "skipped": 20,
+    "failed": 0,
+    "seconds": 3.22,
+    "method": "Optional scientific imports blocked in a separate test process; not a clean-machine install"
+  },
+  "compileall_passed": true,
+  "pip_check_passed": true,
+  "original_v2_and_v3_dataset_integrity_passed": true,
+  "independent_review": {
+    "completed": true,
+    "important_issues_fixed": [
+      "Float32 threshold portability",
+      "Incomplete Office evidence acceptance",
+      "Optional ML test dependencies",
+      "Explicit zero-flag Office fixture assertions"
+    ],
+    "minor_deferred": [
+      "Clarify metadata weighting label; actual weighting sequence is documented"
+    ]
+  },
+  "live_model_enabled": false,
+  "files": {
+    "monitor/ml/native.py": "935f2c024482d39477fdfd911a304e60bc341619690d0f594084ee68d511ae70",
+    "monitor/ml/office_check.py": "c17b3dc60ccaca8e37a77b679f90236812287bd9e8ccdc3b1e80bb098e4de4ff",
+    "monitor/demo/runner.py": "7e217691f1c09b5174f315208a563622a0dc8cb91de007f35167daaab1781e5a",
+    "tests/test_native_training.py": "709a2fa076bd90ad1ba937c07bb0a57bf5b54cfa482dd782c1de0f5d0d13a8df",
+    "tests/test_office_smoke.py": "c61502a45ba8545403662724d8d1f781fd8498eb897b746001b10c20f30b370a",
+    "tests/test_demo.py": "9ffd698a81b37aeab4ac676fc117bb24255ace93129d26c6ed3ea6a114c278ce",
+    "tests/conftest.py": "8e4e2f09f8fd615b80cd885a4980d7dd18ca7f1f3953a3199a1be2dedd99ebee",
+    "models/sentinel-native-xgb-v2/model.json": "65a1d82f97bc99d60a1bbe49560f2e4cea252d203559844bcb2bb4965f0e3fb2",
+    "models/sentinel-native-xgb-v2/metadata.json": "755e78f9cbe2f208d3397b1a3f991cfe8f2e3cf08c042177f47b55a55f1a4d6a",
+    "datasets/office-smoke-v1/manifest.json": "b417e15d7cd049fce20e4988c885db300fab04495faa5ba711632977c0665c91",
+    "docs/office-model-validation-v2.json": "40d0b5e47649277167e4952b063f51a7e4a6d7f0f8b63fc0d13cf9b24c8e1778"
+  }
+}

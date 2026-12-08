@@ -1,0 +1,97 @@
+{
+  "source": "REPROD v1: ProcMon/SPADE provenance graph",
+  "record_url": "https://zenodo.org/records/8123115",
+  "license": "CC BY 4.0 (Zenodo record)",
+  "source_url": "https://zenodo.org/records/8123115/files/dots.zip?download=1",
+  "archive_member": "dots/000ec059ab4eaefd2591449c6581b34748d3f90ef1688b9ec6daf5ab58d5da73.dot",
+  "archive_published_md5": "d9e3f24ba36a9b9503a55eb1cf677345",
+  "full_archive_hash_verified": false,
+  "sample_sha256": "03144bb2928142101baafc948bdde426c88d638c7f22cf98b77e62941bf52b9d",
+  "sample_sha256_verified_locally": true,
+  "sample_bytes": 1331914,
+  "network_bytes": 275133,
+  "malware_specimen_sha256_from_filename": "000ec059ab4eaefd2591449c6581b34748d3f90ef1688b9ec6daf5ab58d5da73",
+  "compatibility_tier": "B_external_proxy_only",
+  "native_training_admitted": false,
+  "native_real_ransomware_accuracy_supported": false,
+  "labels": {
+    "available_granularity": "source-asserted ransomware-tagged specimen execution/run",
+    "family_label": null,
+    "per_edge_attack_label": null,
+    "document_encryption_verified": false,
+    "rule": "Do not label every edge malicious. Process attribution is not action-level ground truth."
+  },
+  "observed": {
+    "nodes": 607,
+    "process_nodes": 138,
+    "edges": 3693,
+    "file_artifact_nodes": 128,
+    "file_edges": 805,
+    "file_edges_with_resolved_paths_and_original_time": 805,
+    "file_operation_counts": {
+      "SetBasicInformationFile": 269,
+      "ReadFile": 137,
+      "QueryBasicInformationFile": 85,
+      "QueryStandardInformationFile": 76,
+      "QuerySecurityFile": 60,
+      "WriteFile": 59,
+      "Load Image": 57,
+      "QueryNameInformationFile": 50,
+      "SetEndOfFileInformationFile": 4,
+      "QueryDirectory": 3,
+      "QueryEaInformationFile": 1,
+      "SetSecurityFile": 1,
+      "QueryAttributeTagFile": 1,
+      "QueryStreamInformationFile": 1,
+      "CreateFile": 1
+    },
+    "sample_process_pid": "6480",
+    "sample_process_file_edges": 457,
+    "other_file_edges": 348,
+    "sample_process_write_paths": {
+      "C:\\Users\\Public\\conlhost.exe": 41
+    },
+    "candidate_child_processes_by_ppid": [
+      {
+        "name": "conlhost.exe",
+        "pid": "7312",
+        "ppid": "6480"
+      }
+    ],
+    "candidate_child_file_edges": 0,
+    "includes_background_associated_process_names": true,
+    "background_name_examples": [
+      "MicrosoftEdgeUpdate.exe",
+      "svchost.exe",
+      "VBoxService.exe",
+      "Procmon.exe"
+    ],
+    "background_name_caveat": "Names and publisher metadata do not independently certify benign status.",
+    "timestamp_range_verbatim": [
+      {
+        "datetime": "1/13/2023 6:57:54 PM",
+        "time": "6:57:54.9255799 PM"
+      },
+      {
+        "datetime": "1/13/2023 7:08:29 PM",
+        "time": "7:08:29.6959479 PM"
+      }
+    ],
+    "timestamp_timezone_present": false,
+    "dot_order_is_chronological": false,
+    "rename_or_delete_operations_present": false,
+    "entropy_or_per_file_baseline_fields_present": false,
+    "universal_is_directory_field_present": false,
+    "file_contents_present": false
+  },
+  "native_mapping_limitations": [
+    "ProcMon calls and inferred graph relations are not filesystem notification events.",
+    "CreateFile is an API operation; only this observed record specifically says OpenResult: Created.",
+    "WriteFile calls include byte offsets/lengths and cannot be counted one-for-one as watchdog modified events.",
+    "There are no paired rename events, notification receipt timestamps, directory flags or 64-KiB prefix entropy/baseline samples.",
+    "The acquired graph has mixed process activity and graph transformation may omit events.",
+    "The observed sample process writes an executable; this sample does not establish document-encryption coverage."
+  ],
+  "safe_use": "Keep original text and provenance separate; use for parser/schema tests or clearly named external analysis. A replay is not a native malware capture.",
+  "detailed_audit_relative_path": "reprod-sample/schema-audit.json"
+}

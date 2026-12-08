@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "feature_profile": "reprod_graph_v1",
+  "native_training_admitted": false,
+  "file_edges": 805,
+  "per_edge_attack_labels_known": false,
+  "real_document_encryption_verified": false,
+  "files": {
+    "ATTRIBUTION.md": "c574b086cd3c74ffda2638235191223f12ee78e01807bf4651045f255972181e",
+    "audit_reprod_sample.py": "22936ea41edf27b42637e6025849d15065e01ac24f6b5f8234de6327de0c1b6d",
+    "inspect_reprod_range.py": "b3a765b3077c5c12c9eb1d6f56542e18b75753bb12cb2887f7e0d475eb3618bf",
+    "README.md": "e0997c33b984e321f528e0f9741b79e3db67736f338cf4f8cdaaa67f621a4ba5",
+    "reprod-compatibility-report.json": "145183e4094273506e3804dc3aa7e387ee937494f97592f078d38795186b7cdd",
+    "reprod-file-edges.jsonl": "205ac4e52630960e0f9c57bf8fa45acaefd9ad0113cf783f3a8a5869a50155a0",
+    "reprod-sample/sample.dot.txt": "03144bb2928142101baafc948bdde426c88d638c7f22cf98b77e62941bf52b9d",
+    "reprod-sample/schema-audit.json": "b1494fa8713b55d6099f62d80bf22b811d5acc1492fc4a1881ef47894b52bea6",
+    "reprod-sample/source-metadata.json": "9d3e3f5e5cbd041e13ea96a197f263be61c4771c53392f80f6b5a351d5f00e4c",
+    "research.md": "b0c84aa50f60f100ab658322b8ea9fc2e8a7823ed0a2e76d7b7a379428454084",
+    "watchdog-candidate-metadata.json": "e5ddfb2b5b1242c102734f02ca587b3f2eb8799a8477bc67e34fa49e0e962026"
+  }
+}

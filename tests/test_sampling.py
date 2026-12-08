@@ -48,3 +48,46 @@ def test_opened_handle_outside_root_never_read(tmp_path, monkeypatch):
     monkeypatch.setattr(sampling,'final_handle_path',lambda f: tmp_path.parent/'outside')
     result = sampling.sample_file(tmp_path,'inside')
     assert result.status == 'unsafe_path' and result.bytes_read == 0
+
+def test_file_changed_during_read_cannot_supply_a_trusted_sample(tmp_path, monkeypatch):
+    from monitor.agent import sampling
+    path = tmp_path/'changing.txt'
+    path.write_bytes(b'a'*4096)
+    original = sampling.os.fstat
+    calls = 0
+
+    def change_after_read(fd):
+        nonlocal calls
+        calls += 1
+        if calls == 2:
+            path.write_bytes(bytes(range(256))*32)
+        return original(fd)
+
+    monkeypatch.setattr(sampling.os, 'fstat', change_after_read)
+    sample = sampling.sample_file(tmp_path, path.name)
+    assert sample.status == 'unavailable'
+    assert sample.entropy is None
+
+
+def test_file_replaced_after_read_cannot_supply_previous_occupants_fingerprint(tmp_path, monkeypatch):
+    from pathlib import Path
+    from monitor.agent import sampling
+    path = tmp_path/'original.txt'
+    replacement = tmp_path/'replacement.txt'
+    path.write_bytes(b'a'*4096)
+    replacement.write_bytes(bytes(range(256))*16)
+    original = Path.lstat
+    calls = 0
+
+    def replace_on_final_check(candidate, *args, **kwargs):
+        nonlocal calls
+        if candidate == path:
+            calls += 1
+            if calls == 2:
+                replacement.replace(path)
+        return original(candidate, *args, **kwargs)
+
+    monkeypatch.setattr(Path, 'lstat', replace_on_final_check)
+    sample = sampling.sample_file(tmp_path, path.name)
+    assert sample.status == 'unavailable'
+    assert sample.entropy is None and sample.fingerprint is None

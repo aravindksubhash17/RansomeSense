@@ -14,3 +14,4 @@ extension_changes = 10
 deleted = 20
 entropy_delta = 1.0
 comparable_samples = 5
+modified_files = 20

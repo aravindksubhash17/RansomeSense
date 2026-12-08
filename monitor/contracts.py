@@ -63,5 +63,12 @@ class Heartbeat(StrictModel):
     queue_depth: int = Field(ge=0, le=10000)
     dropped_events: int = Field(ge=0)
     collection_errors: int = Field(ge=0)
+    active_sampling_errors: int = Field(default=0, ge=0)
+    recovered_samples: int = Field(default=0, ge=0)
+    baseline_status: Literal['unknown', 'warming_up', 'ready', 'partial', 'interrupted'] = 'unknown'
+    baseline_files: int = Field(default=0, ge=0)
+    baseline_scanned: int = Field(default=0, ge=0)
+    baseline_reused: int = Field(default=0, ge=0)
+    baseline_scan_errors: int = Field(default=0, ge=0)
     degraded: bool = False
     delivery_status: str = Field(default='connected', max_length=80)

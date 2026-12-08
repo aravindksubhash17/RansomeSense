@@ -1,0 +1,17 @@
+{
+  "protocol": "native_office_ui_smoke_v1",
+  "feature_profile": "sentinel_collector_v1",
+  "captures": [
+    "word",
+    "excel"
+  ],
+  "training_admitted": false,
+  "files": {
+    "excel/artifacts/outputs/excel-check.xlsx": "b72fc5c504a5d3fad4486a095b3e379c2be1387d0159c565bf2c90d9bd10c768",
+    "excel/capture.json": "d4917ff4c0ee90a4821970e6ad87a21d455e4fa085a3c8bad9929e60ab0f8e33",
+    "excel/events.jsonl": "ec7bbf7f9148036e603c3ec0972f2925a7a9ed64b6ca0f7cbcad09e0b1818a76",
+    "word/artifacts/outputs/word-check.docx": "cd4594a0c4b7d8006b9d692652e363ba6ea8f7fb11c31e419f60fd955e4a3e4c",
+    "word/capture.json": "a9b541263f62d1a58cda73e07afc676f89a8d54f999b38010ac38ebd1d9608f7",
+    "word/events.jsonl": "105a2b0b3285ce0289cba43bf3539d82f07c02735bf79ee390aeb48df7f4fc3d"
+  }
+}

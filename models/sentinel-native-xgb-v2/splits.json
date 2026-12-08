@@ -1,0 +1,87 @@
+{
+  "train": {
+    "rows": 393,
+    "captures": [
+      "1a39b7a72cbc418593334574d7224a6f",
+      "1b95c03409b2450d8b764230a8d4ae13",
+      "2fb120719234405c8109bf5ef0f5b331",
+      "2fe2325f2ce9422fab362a2e6ea88f71",
+      "3b8bced6a3a8422d804f35ac200aac22",
+      "4a3c8877bf614684905ecbeb816ad183",
+      "4bee88c1aa5149968c7b8ff6f1d50471",
+      "5c09157ea0b04425ac6478c824c307ff",
+      "6dd6b07b98b341e3a4fa9f6bc66e70a2",
+      "7d0f1c766ad6425ca7b3711b5e5ef2e8",
+      "88fe0f19c18b47e68ad7a6598f53450a",
+      "945e3b2244ae4c7391ab942e70fd4582",
+      "98cefa6755a442d88079ecad8d6a9edf",
+      "9cd238bbe95a4e66bbe1f303bcd4a522",
+      "9dd6c3ad756b44d1aa36851562959b2d",
+      "a61460648e834225ba93500a0b762f8e",
+      "ae6ffbca770349edae68a17b60d25465",
+      "c01925abd7974ab8965d08e82d5f20ee",
+      "cf1d6873d4d447abae2a2d71502e549b",
+      "d2e872fd9cc3456ca5d3874f56ec049f",
+      "eeb9f61724c24c088ea20c815ac4042c"
+    ],
+    "families": [
+      "archive_creation",
+      "archive_utility",
+      "backup_overwrite",
+      "cache_churn",
+      "document_edits",
+      "overwrite_rename",
+      "partial_overwrite"
+    ],
+    "class_counts": {
+      "0": 365,
+      "1": 28
+    }
+  },
+  "validation": {
+    "rows": 333,
+    "captures": [
+      "0570fc99b4b646d8a20b62061403571c",
+      "22586970b9224cee9dd1a7d3b83b72de",
+      "4e7b567f67d04b76b1fdd917a0a7a6ef",
+      "71418027764944669683c325012bebff",
+      "89fb7ee0cf3d48bfa86baae536a6ce79",
+      "cf71d47a50484da38d2da97bddb3f574",
+      "d7a07d06e0f3424c836d253b19778366",
+      "da66a7208712424b8d254840878983bb",
+      "e382e9a957df44f988a154e2369be15d"
+    ],
+    "families": [
+      "bulk_rename",
+      "delete_recreate",
+      "version_control"
+    ],
+    "class_counts": {
+      "0": 318,
+      "1": 15
+    }
+  },
+  "test": {
+    "rows": 333,
+    "captures": [
+      "015a0aabcdff4a4fa8f4f7b9c582119c",
+      "28fc5c8c6cf44a479c65d3d8e6e6f398",
+      "3f26426815e84348b95bd47037ef1998",
+      "4050ae087c38445cafe2151e7237e1fb",
+      "70fd52473cd14e7985c9d1a43e0bfbdd",
+      "d399a29535834bfcb9305d0e3d7c0046",
+      "e6b383d703c64ffb83da87eefe64ae6b",
+      "edabff78852648579651692729d6a668",
+      "fe571376b0b043e8aa61d2fb39afb278"
+    ],
+    "families": [
+      "bulk_copy",
+      "file_backup",
+      "random_overwrite"
+    ],
+    "class_counts": {
+      "0": 318,
+      "1": 15
+    }
+  }
+}

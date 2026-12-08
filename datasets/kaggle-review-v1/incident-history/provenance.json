@@ -1,0 +1,25 @@
+{
+  "retrieved_at": "2026-12-08T08:14:17.647295+00:00",
+  "kernel": "joebeachcapital/ransomware-attacks-data-import",
+  "kernel_version": 1,
+  "dataset": "joebeachcapital/ransomware-attacks",
+  "dataset_version": 1,
+  "dataset_metadata_url": "https://www.kaggle.com/api/v1/datasets/view/joebeachcapital/ransomware-attacks",
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/joebeachcapital/ransomware-attacks?datasetVersionNumber=1",
+  "listed_license": "Database: Open Database, Contents: Database Contents",
+  "archive_files": [
+    {
+      "path": "Ransomware Attacks - Ransomware Attacks.csv",
+      "bytes": 106028
+    }
+  ],
+  "notebook_executed": false,
+  "native_training_admitted": false,
+  "files": {
+    "dataset-metadata.json": "538385ad67882ddb43b434d1894698047ed3738fcccb0e3d9d998733ccbe704a",
+    "dataset.zip": "4a18bb95c169952108cc46ee8941e675b719518d2b5f6727e30880151025186a",
+    "kernel-metadata.json": "73831a18e02e0b0f2ced9d123c04aa2661041524442236b925b47e6164104f37",
+    "Ransomware Attacks - Ransomware Attacks.csv": "6ec6991886e4003f6c3829d63cd9042645a782718063d1c168e9db532f5e162e",
+    "ransomware-attacks-data-import.ipynb": "25a3276e17fffe888a68eee8816cb556830272b9e69b40711719fea4b8892db3"
+  }
+}

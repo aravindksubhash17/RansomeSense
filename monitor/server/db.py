@@ -8,8 +8,8 @@ import secrets
 import sqlite3
 from monitor.contracts import utcnow, Event
 from dataclasses import asdict
-from monitor.server.rules import RuleConfig, score
-from monitor.server.features import extract_features
+from monitor.server.rules import RuleConfig
+from monitor.server.detection import evaluate_window
 
 class Conflict(ValueError):
     pass
@@ -29,6 +29,7 @@ class Store:
                     bucket INTEGER NOT NULL, eligibility TEXT NOT NULL, payload TEXT NOT NULL,
                     UNIQUE(endpoint_id,event_id));
                 CREATE INDEX IF NOT EXISTS events_bucket ON events(endpoint_id,bucket);
+                CREATE INDEX IF NOT EXISTS events_received ON events(endpoint_id,received_at);
                 CREATE TABLE IF NOT EXISTS windows (
                     seq INTEGER PRIMARY KEY AUTOINCREMENT, endpoint_id TEXT NOT NULL, bucket INTEGER NOT NULL,
                     config TEXT NOT NULL, features TEXT, decision TEXT, closed INTEGER NOT NULL DEFAULT 0,
@@ -96,18 +97,32 @@ class Store:
     def close_due_windows(self, now):
         with self.connection() as db:
             db.execute('BEGIN IMMEDIATE')
-            windows = db.execute('SELECT * FROM windows WHERE closed=0 AND bucket+10<=?',(now.timestamp(),)).fetchall()
+            windows = db.execute('SELECT * FROM windows WHERE closed=0 AND bucket+10<=? ORDER BY bucket,seq',(now.timestamp(),)).fetchall()
             for window in windows:
-                rows = db.execute('SELECT payload,eligibility FROM events WHERE endpoint_id=? AND bucket=?',
-                                  (window['endpoint_id'],window['bucket'])).fetchall()
-                features = extract_features([Event.model_validate_json(r['payload']) for r in rows if r['eligibility']=='live'])
-                features['excluded'] = sum(r['eligibility']!='live' for r in rows)
-                decision = score(features,RuleConfig(**json.loads(window['config'])))
+                previous = db.execute('SELECT bucket,payload FROM alerts WHERE endpoint_id=? AND bucket<? ORDER BY bucket DESC LIMIT 1',
+                                      (window['endpoint_id'],window['bucket'])).fetchone()
+                consumed_clause = ''
+                parameters = [window['endpoint_id'],window['bucket']-10,window['bucket']+10]
+                if previous:
+                    payload = json.loads(previous['payload'])
+                    if 'last_event_seq' in payload:
+                        # Receipt timestamps can precede acquisition of SQLite's
+                        # write lock, so insertion sequence is not a time cursor.
+                        consumed_clause = ' AND received_at>?'
+                        parameters.append(payload['window_end'])
+                    else:
+                        # Legacy fixed buckets included their start, not their end.
+                        consumed_clause = ' AND received_at>=?'
+                        parameters.append(previous['bucket']+10)
+                rows = db.execute('SELECT seq,payload,eligibility,received_at FROM events WHERE endpoint_id=? AND received_at>=? AND received_at<?'
+                                  + consumed_clause + ' ORDER BY received_at,seq', parameters).fetchall()
+                result = evaluate_window(rows,RuleConfig(**json.loads(window['config'])),window['bucket'])
+                features, decision = result['features'], result['decision']
+                decision = dict(decision,window_start=result['window_start'],window_end=result['window_end'])
                 db.execute('UPDATE windows SET closed=1,features=?,decision=? WHERE seq=?',
                            (json.dumps(features),json.dumps(decision),window['seq']))
                 if decision['score'] >= 40:
-                    payload = dict(**decision,features=features,window_start=window['bucket'],
-                                   window_end=window['bucket']+10,created_at=now.isoformat())
+                    payload = dict(**decision,features=features,last_event_seq=result['last_event_seq'],created_at=now.isoformat())
                     db.execute('INSERT OR IGNORE INTO alerts(endpoint_id,bucket,payload) VALUES (?,?,?)',
                                (window['endpoint_id'],window['bucket'],json.dumps(payload)))
             return len(windows)

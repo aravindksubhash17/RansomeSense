@@ -1,0 +1,23 @@
+{
+  "server_status": 200,
+  "endpoint": "vm-01",
+  "heartbeat_age_seconds": 3.309137,
+  "health": {
+    "queue_depth": 0,
+    "dropped_events": 0,
+    "active_sampling_errors": 0,
+    "baseline_status": "ready",
+    "delivery_status": "connected"
+  },
+  "benign_probe": "git-policy-check-85125f3664a9.txt",
+  "decision": {
+    "score": 0,
+    "severity": "low",
+    "policy_version": "distinct_mutations_git_maintenance_v1",
+    "rules": [],
+    "config_version": "17efb84261fd",
+    "window_start": 1796710072.30944,
+    "window_end": 1796710082.30944
+  },
+  "historical_alerts": 3
+}

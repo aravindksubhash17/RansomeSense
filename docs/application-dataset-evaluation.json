@@ -1,0 +1,844 @@
+{
+  "verification": {
+    "verified": true,
+    "recordings": 39,
+    "rows": 1059,
+    "eligible_rows": 1059,
+    "real_application_captures": 9,
+    "real_ransomware_captures": 0,
+    "raw_events": 6121,
+    "recorded_seconds": 900.0
+  },
+  "rules": {
+    "unique_files": 30,
+    "renamed": 20,
+    "extension_changes": 10,
+    "deleted": 20,
+    "entropy_delta": 1.0,
+    "comparable_samples": 5,
+    "modified_files": 20
+  },
+  "rule_version": "09f6a4863328",
+  "limitations": [
+    "Single host, generated files and controlled automation; no human workday or genuine attack samples.",
+    "Overlapping measurement windows are correlated. Idle windows affect rates.",
+    "Offline Store replay uses original local receipt times and current rule selection/consumption, not real transport batching or wall-clock delivery."
+  ],
+  "applications": {
+    "git_checkout": {
+      "captures": 3,
+      "seconds": 180.0,
+      "events": 1862,
+      "measurement_windows": 303,
+      "nonempty_measurement_windows": 237,
+      "measurement_alert_windows": 215,
+      "native_offline_alerts": 13,
+      "sessions_with_native_offline_alert": 3,
+      "collection_errors": 516,
+      "entropy_missing": 1095
+    },
+    "robocopy": {
+      "captures": 3,
+      "seconds": 180.0,
+      "events": 1152,
+      "measurement_windows": 303,
+      "nonempty_measurement_windows": 218,
+      "measurement_alert_windows": 0,
+      "native_offline_alerts": 0,
+      "sessions_with_native_offline_alert": 0,
+      "collection_errors": 0,
+      "entropy_missing": 0
+    },
+    "seven_zip": {
+      "captures": 3,
+      "seconds": 180.0,
+      "events": 883,
+      "measurement_windows": 303,
+      "nonempty_measurement_windows": 217,
+      "measurement_alert_windows": 0,
+      "native_offline_alerts": 0,
+      "sessions_with_native_offline_alert": 0,
+      "collection_errors": 0,
+      "entropy_missing": 0
+    }
+  },
+  "captures": [
+    {
+      "capture_id": "c01925abd7974ab8965d08e82d5f20ee",
+      "application": "seven_zip",
+      "program": {
+        "application": "seven_zip",
+        "family": "archive_utility",
+        "available": true,
+        "path": "C:\\Program Files (x86)\\AOMEI Partition Assistant\\7z.exe",
+        "version": "25.01",
+        "sha256": "b1e06a424f2e7e3b9a5bf676665bd14bc39785fbc48cfdcc54ab63c574de0b01"
+      },
+      "seconds": 60.0,
+      "events": 291,
+      "event_kinds": {
+        "created": 102,
+        "modified": 189
+      },
+      "sampling_statuses": {
+        "ok": 291
+      },
+      "entropy_missing": 0,
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 118,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "rounds_completed": 6,
+      "measurement_windows": 101,
+      "nonempty_measurement_windows": 72,
+      "measurement_alert_windows": 0,
+      "measurement_max_score": 35,
+      "native_offline_closed_buckets": 5,
+      "native_offline_alerts": 0,
+      "native_offline_alert_evidence": []
+    },
+    {
+      "capture_id": "eeb9f61724c24c088ea20c815ac4042c",
+      "application": "seven_zip",
+      "program": {
+        "application": "seven_zip",
+        "family": "archive_utility",
+        "available": true,
+        "path": "C:\\Program Files (x86)\\AOMEI Partition Assistant\\7z.exe",
+        "version": "25.01",
+        "sha256": "b1e06a424f2e7e3b9a5bf676665bd14bc39785fbc48cfdcc54ab63c574de0b01"
+      },
+      "seconds": 60.0,
+      "events": 293,
+      "event_kinds": {
+        "created": 102,
+        "modified": 191
+      },
+      "sampling_statuses": {
+        "ok": 293
+      },
+      "entropy_missing": 0,
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 118,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "rounds_completed": 6,
+      "measurement_windows": 101,
+      "nonempty_measurement_windows": 72,
+      "measurement_alert_windows": 0,
+      "measurement_max_score": 35,
+      "native_offline_closed_buckets": 4,
+      "native_offline_alerts": 0,
+      "native_offline_alert_evidence": []
+    },
+    {
+      "capture_id": "4050ae087c38445cafe2151e7237e1fb",
+      "application": "robocopy",
+      "program": {
+        "application": "robocopy",
+        "family": "file_backup",
+        "available": true,
+        "path": "C:\\Windows\\System32\\Robocopy.exe",
+        "version": "10.0.26100.1",
+        "sha256": "e9062b9f540aaf5a557c9d4877410d4d0dcf8cbec126f42b58d0c71d178fcad9"
+      },
+      "seconds": 60.0,
+      "events": 384,
+      "event_kinds": {
+        "created": 96,
+        "modified": 288
+      },
+      "sampling_statuses": {
+        "ok": 384
+      },
+      "entropy_missing": 0,
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 112,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "rounds_completed": 6,
+      "measurement_windows": 101,
+      "nonempty_measurement_windows": 72,
+      "measurement_alert_windows": 0,
+      "measurement_max_score": 25,
+      "native_offline_closed_buckets": 4,
+      "native_offline_alerts": 0,
+      "native_offline_alert_evidence": []
+    },
+    {
+      "capture_id": "9cd238bbe95a4e66bbe1f303bcd4a522",
+      "application": "seven_zip",
+      "program": {
+        "application": "seven_zip",
+        "family": "archive_utility",
+        "available": true,
+        "path": "C:\\Program Files (x86)\\AOMEI Partition Assistant\\7z.exe",
+        "version": "25.01",
+        "sha256": "b1e06a424f2e7e3b9a5bf676665bd14bc39785fbc48cfdcc54ab63c574de0b01"
+      },
+      "seconds": 60.0,
+      "events": 299,
+      "event_kinds": {
+        "created": 102,
+        "modified": 197
+      },
+      "sampling_statuses": {
+        "ok": 299
+      },
+      "entropy_missing": 0,
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 118,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "rounds_completed": 6,
+      "measurement_windows": 101,
+      "nonempty_measurement_windows": 73,
+      "measurement_alert_windows": 0,
+      "measurement_max_score": 35,
+      "native_offline_closed_buckets": 4,
+      "native_offline_alerts": 0,
+      "native_offline_alert_evidence": []
+    },
+    {
+      "capture_id": "3f26426815e84348b95bd47037ef1998",
+      "application": "robocopy",
+      "program": {
+        "application": "robocopy",
+        "family": "file_backup",
+        "available": true,
+        "path": "C:\\Windows\\System32\\Robocopy.exe",
+        "version": "10.0.26100.1",
+        "sha256": "e9062b9f540aaf5a557c9d4877410d4d0dcf8cbec126f42b58d0c71d178fcad9"
+      },
+      "seconds": 60.0,
+      "events": 384,
+      "event_kinds": {
+        "created": 96,
+        "modified": 288
+      },
+      "sampling_statuses": {
+        "ok": 384
+      },
+      "entropy_missing": 0,
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 112,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "rounds_completed": 6,
+      "measurement_windows": 101,
+      "nonempty_measurement_windows": 73,
+      "measurement_alert_windows": 0,
+      "measurement_max_score": 25,
+      "native_offline_closed_buckets": 5,
+      "native_offline_alerts": 0,
+      "native_offline_alert_evidence": []
+    },
+    {
+      "capture_id": "4e7b567f67d04b76b1fdd917a0a7a6ef",
+      "application": "git_checkout",
+      "program": {
+        "application": "git_checkout",
+        "family": "version_control",
+        "available": true,
+        "path": "C:\\Program Files\\Git\\cmd\\git.exe",
+        "version": "2.54.0.windows.1",
+        "sha256": "81ef35ae005ca9318018d18e3327578ce939fb99feaad6b2d7c8ab15f3de8db5"
+      },
+      "seconds": 60.0,
+      "events": 619,
+      "event_kinds": {
+        "created": 162,
+        "deleted": 193,
+        "modified": 209,
+        "moved": 55
+      },
+      "sampling_statuses": {
+        "ok": 256,
+        "not_sampled": 193,
+        "superseded": 170
+      },
+      "entropy_missing": 363,
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 170,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 93,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 62,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "rounds_completed": 6,
+      "measurement_windows": 101,
+      "nonempty_measurement_windows": 79,
+      "measurement_alert_windows": 72,
+      "measurement_max_score": 65,
+      "native_offline_closed_buckets": 4,
+      "native_offline_alerts": 4,
+      "native_offline_alert_evidence": [
+        {
+          "score": 65,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 76,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "extension_changes",
+              "observed": 10,
+              "threshold": 10,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 84,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        },
+        {
+          "score": 40,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 40,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 29,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        },
+        {
+          "score": 65,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 44,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "extension_changes",
+              "observed": 10,
+              "threshold": 10,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 51,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        },
+        {
+          "score": 40,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 40,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 29,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "capture_id": "70fd52473cd14e7985c9d1a43e0bfbdd",
+      "application": "robocopy",
+      "program": {
+        "application": "robocopy",
+        "family": "file_backup",
+        "available": true,
+        "path": "C:\\Windows\\System32\\Robocopy.exe",
+        "version": "10.0.26100.1",
+        "sha256": "e9062b9f540aaf5a557c9d4877410d4d0dcf8cbec126f42b58d0c71d178fcad9"
+      },
+      "seconds": 60.0,
+      "events": 384,
+      "event_kinds": {
+        "created": 96,
+        "modified": 288
+      },
+      "sampling_statuses": {
+        "ok": 384
+      },
+      "entropy_missing": 0,
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 0,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 16,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 112,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "rounds_completed": 6,
+      "measurement_windows": 101,
+      "nonempty_measurement_windows": 73,
+      "measurement_alert_windows": 0,
+      "measurement_max_score": 25,
+      "native_offline_closed_buckets": 4,
+      "native_offline_alerts": 0,
+      "native_offline_alert_evidence": []
+    },
+    {
+      "capture_id": "d7a07d06e0f3424c836d253b19778366",
+      "application": "git_checkout",
+      "program": {
+        "application": "git_checkout",
+        "family": "version_control",
+        "available": true,
+        "path": "C:\\Program Files\\Git\\cmd\\git.exe",
+        "version": "2.54.0.windows.1",
+        "sha256": "81ef35ae005ca9318018d18e3327578ce939fb99feaad6b2d7c8ab15f3de8db5"
+      },
+      "seconds": 60.0,
+      "events": 621,
+      "event_kinds": {
+        "created": 162,
+        "deleted": 193,
+        "modified": 211,
+        "moved": 55
+      },
+      "sampling_statuses": {
+        "ok": 256,
+        "not_sampled": 193,
+        "superseded": 172
+      },
+      "entropy_missing": 365,
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 172,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 93,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 62,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "rounds_completed": 6,
+      "measurement_windows": 101,
+      "nonempty_measurement_windows": 79,
+      "measurement_alert_windows": 72,
+      "measurement_max_score": 65,
+      "native_offline_closed_buckets": 5,
+      "native_offline_alerts": 5,
+      "native_offline_alert_evidence": [
+        {
+          "score": 40,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 44,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 36,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        },
+        {
+          "score": 40,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 59,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 49,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        },
+        {
+          "score": 40,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 42,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 49,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        },
+        {
+          "score": 40,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 43,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 32,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        },
+        {
+          "score": 40,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 38,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 27,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "capture_id": "da66a7208712424b8d254840878983bb",
+      "application": "git_checkout",
+      "program": {
+        "application": "git_checkout",
+        "family": "version_control",
+        "available": true,
+        "path": "C:\\Program Files\\Git\\cmd\\git.exe",
+        "version": "2.54.0.windows.1",
+        "sha256": "81ef35ae005ca9318018d18e3327578ce939fb99feaad6b2d7c8ab15f3de8db5"
+      },
+      "seconds": 60.0,
+      "events": 622,
+      "event_kinds": {
+        "created": 162,
+        "deleted": 193,
+        "modified": 212,
+        "moved": 55
+      },
+      "sampling_statuses": {
+        "ok": 255,
+        "not_sampled": 193,
+        "superseded": 174
+      },
+      "entropy_missing": 367,
+      "quality": {
+        "training_eligible": true,
+        "reasons": [],
+        "health": {
+          "dropped_events": 0,
+          "collection_errors": 174,
+          "recovered_samples": 0,
+          "active_sampling_errors": 0,
+          "queue_depth": 0,
+          "baseline_status": "ready",
+          "baseline_scanned": 93,
+          "baseline_reused": 0,
+          "baseline_scan_errors": 0,
+          "baseline_files": 62,
+          "collector_queue_at_stop": 0,
+          "pending_samples_at_stop": 0,
+          "observer_queue_at_stop": 0,
+          "collector_dropped_events": 0,
+          "workload_overran": false,
+          "events_after_interval": 0,
+          "observer_alive_at_end": true,
+          "emitters_alive_at_end": true,
+          "worker_alive_at_end": true,
+          "shutdown_incomplete": false
+        }
+      },
+      "rounds_completed": 6,
+      "measurement_windows": 101,
+      "nonempty_measurement_windows": 79,
+      "measurement_alert_windows": 71,
+      "measurement_max_score": 65,
+      "native_offline_closed_buckets": 5,
+      "native_offline_alerts": 4,
+      "native_offline_alert_evidence": [
+        {
+          "score": 40,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 67,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 64,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        },
+        {
+          "score": 65,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 44,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "extension_changes",
+              "observed": 10,
+              "threshold": 10,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 47,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        },
+        {
+          "score": 40,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 40,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 35,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        },
+        {
+          "score": 65,
+          "severity": "elevated",
+          "rules": [
+            {
+              "signal": "unique_files",
+              "observed": 44,
+              "threshold": 30,
+              "points": 25
+            },
+            {
+              "signal": "extension_changes",
+              "observed": 10,
+              "threshold": 10,
+              "points": 25
+            },
+            {
+              "signal": "deleted",
+              "observed": 45,
+              "threshold": 20,
+              "points": 15
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

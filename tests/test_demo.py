@@ -61,3 +61,54 @@ def test_root_substitution_during_run_cannot_touch_unrelated_files(tmp_path,monk
         runner.run_scenario(root,'burst')
     target=replacement if replacement.exists() else root
     assert len(list(target.glob('*.txt')))==60
+
+
+def test_demo_waits_for_transient_collector_reader_without_weakening_guard(tmp_path,monkeypatch):
+    from contextlib import contextmanager
+    from threading import Event,Thread
+    import time
+    from monitor.demo.fixtures import create_demo
+    from monitor.demo import runner
+    root=create_demo(tmp_path);reader=(root/'sample-000.txt').open('rb',buffering=0)
+    attempted=Event();original=runner.pin_file;attempts=[]
+    @contextmanager
+    def tracked(path,expected):
+        if path.name=='sample-000.txt':attempts.append(path);attempted.set()
+        with original(path,expected) as stream:yield stream
+    def release():
+        if attempted.wait(5):time.sleep(.1)
+        reader.close()
+    monkeypatch.setattr(runner,'pin_file',tracked)
+    worker=Thread(target=release);worker.start()
+    try:
+        result=runner.run_scenario(root,'benign')
+        assert result['operations']==5 and len(attempts)>=2
+        assert (root/'sample-000.txt').read_text().startswith('Ordinary document edit.')
+    finally:
+        attempted.set();worker.join(timeout=6);reader.close()
+
+
+def test_demo_persistent_sharing_lock_fails_without_mutating_files(tmp_path):
+    import time
+    from monitor.demo.fixtures import create_demo
+    from monitor.demo.runner import run_scenario
+    root=create_demo(tmp_path);path=root/'sample-000.txt';before=path.read_bytes()
+    started=time.monotonic()
+    with path.open('rb',buffering=0):
+        with pytest.raises(OSError) as error:run_scenario(root,'benign')
+    assert error.value.winerror in (32,33)
+    assert time.monotonic()-started<5
+    assert path.read_bytes()==before
+
+
+def test_demo_replaced_file_during_lock_retry_is_not_modified(tmp_path,monkeypatch):
+    from monitor.demo.fixtures import create_demo
+    from monitor.demo import runner
+    root=create_demo(tmp_path);path=root/'sample-000.txt';reader=path.open('rb',buffering=0)
+    def replace_after_lock(delay):
+        reader.close();path.rename(root/'original.saved');path.write_text('unrelated replacement')
+    monkeypatch.setattr(runner.time,'sleep',replace_after_lock)
+    try:
+        with pytest.raises(ValueError,match='identity'):runner.run_scenario(root,'benign')
+        assert path.read_text()=='unrelated replacement'
+    finally:reader.close()

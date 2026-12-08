@@ -1,0 +1,27 @@
+{
+  "feature_profile": "sentinel_collector_v1",
+  "selected_algorithm": "random_forest",
+  "selected_candidate_passes_observed_checks": false,
+  "finalists": {
+    "random_forest": {
+      "passed": false,
+      "failures": [
+        "test false-positive rate exceeds the 0 budget or is undefined",
+        "word benign windows were flagged or the result is invalid",
+        "excel benign windows were flagged or the result is invalid"
+      ]
+    },
+    "xgboost": {
+      "passed": true,
+      "failures": []
+    }
+  },
+  "promotion_ready": false,
+  "live_enabled": false,
+  "meaning": "Passing these observed checks is necessary but not sufficient for live deployment.",
+  "selection_unchanged": true,
+  "threshold_unchanged": true,
+  "limitation": "This audit does not turn reused or limited holdouts into independent deployment evidence.",
+  "experiment_manifest_sha256": "acbc23203dc7d2fc90a56ff5beac9871355be5e48b608334151a9a422a68e45a",
+  "experiment": "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\outputs\\RansomeSense-main\\models\\sentinel-model-comparison-v1"
+}

@@ -1,0 +1,898 @@
+{
+  "schema_version": 1,
+  "dataset": "MarauderMap ICSE 2024 public IRP subset",
+  "retrieved_at": "2026-12-07T17:31:26.348485+00:00",
+  "source": "https://github.com/m1-llie/MarauderMap-code",
+  "github_revision": "34ee5d7add2b73673953fddabca3316f9151bb1c",
+  "selection": "All four ransomware IRP text logs and all 100 benign text log fragments available at pinned GitHub revision. Benign fragments merged by application before window aggregation, with application groups disjoint across splits. The larger public Drive mirror was too slow for this initial experiment. No selection by model outcome.",
+  "labels": "Published capture-level labels inherited by active mutation windows; weak labels, not verified window-level attack ground truth.",
+  "license": "No explicit dataset license found in public repository; research provenance recorded, redistribution/commercial use not established.",
+  "live_compatible": false,
+  "entries": [
+    {
+      "path": "benign/7zip-03.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 2042336,
+      "sha256": "3c659ead456d82ccf85b63b1d3b27ecea7e7d3d6d5c6bcb2ab17f83afbe0ba0c",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-03.txt"
+    },
+    {
+      "path": "benign/7zip-01.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 2255348,
+      "sha256": "3c267963b0f56139ae0d80f7ed6a78ce23e3704e1449372cc67fc1921d36dd63",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-01.txt"
+    },
+    {
+      "path": "benign/7zip-02.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1813417,
+      "sha256": "ae0296b47cb5a000a9ce889fc9eb8c7a67b6e21a6e119df3422149f6bc2e657e",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-02.txt"
+    },
+    {
+      "path": "benign/7zip-04.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1922784,
+      "sha256": "6ba5d5d4c846635781e0d558282847f64cc26deaeb364114b1e43297cc0a9a64",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-04.txt"
+    },
+    {
+      "path": "benign/7zip-05.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1747092,
+      "sha256": "cb7860c61f6d6dfe5ea6c842cb1b69dc1a2f79c89dc9d392b986577ee547b880",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-05.txt"
+    },
+    {
+      "path": "benign/7zip-06.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1719080,
+      "sha256": "05c3b82b9d679e1ae46e99a1b122551f9bf1567e616862d1b4392dde61b6e23d",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-06.txt"
+    },
+    {
+      "path": "benign/7zip-07.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1708668,
+      "sha256": "97f5ae75d8de4d1dcbfb8fc6f3e810b5be8dfd7d1feff194c89ec217fd635a52",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-07.txt"
+    },
+    {
+      "path": "benign/7zip-11.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1834688,
+      "sha256": "a452c2246b52c9b8088a35e7367fd484ac716be72029f1b283f77c0006d712bb",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-11.txt"
+    },
+    {
+      "path": "benign/7zip-09.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1918436,
+      "sha256": "5076c6752d8ad133fe25f0c225f9c0eb444422a3f1e441c236dd456d74cb1860",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-09.txt"
+    },
+    {
+      "path": "benign/7zip-10.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1876519,
+      "sha256": "aa94ac0315cdd727d7be54669bc4f58899b0a166eac0d986b7d397d1f0b33fa3",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-10.txt"
+    },
+    {
+      "path": "benign/7zip-08.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 2171476,
+      "sha256": "cb6105f2663685c356f3c15b861a45c8d1269531aa7d863de09fa30f845e3b44",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-08.txt"
+    },
+    {
+      "path": "benign/7zip-12.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1844915,
+      "sha256": "ded21345d030d75dfe0da0be2c700f3247356b6bba5d4a43702e98917f1139d0",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-12.txt"
+    },
+    {
+      "path": "benign/7zip-15.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1757304,
+      "sha256": "69c6b3d6e8bf3f8426fb674d77ddade9aa6307ed9925ae7bdb4b5ad9464dbd14",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-15.txt"
+    },
+    {
+      "path": "benign/7zip-13.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1745760,
+      "sha256": "ea7403b7fa96f93b85381143fff57cef0a90a7cd01a25950ebd5281e7635056f",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-13.txt"
+    },
+    {
+      "path": "benign/7zip-16.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1764077,
+      "sha256": "ddb6cc0e631c4cf0c08dbb5962b90d839053f976b69994ebd17754c5bb7b4dc6",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-16.txt"
+    },
+    {
+      "path": "benign/7zip-17.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1804064,
+      "sha256": "242ccfa53e9c0822b8b8de8975c1660ec31b3057dbec4d7216540ff1e806ab7b",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-17.txt"
+    },
+    {
+      "path": "benign/7zip-14.txt",
+      "group_id": "benign/7zip",
+      "label": 0,
+      "bytes": 1763215,
+      "sha256": "109f0e340e712e5208c38a1a9bc593f3edd1bc4ee144dff6e6afc04b4b916440",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/7zip-14.txt"
+    },
+    {
+      "path": "benign/edge-03.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 14734549,
+      "sha256": "a7339e28b5fdbcf2773bfaf92e9a0bc3a47342e3a47817a2a01daace02592a99",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-03.txt"
+    },
+    {
+      "path": "benign/edge-01.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 16794106,
+      "sha256": "8f177d343f44f96af51ddcc5b5e82d14a07706b3bf44549922cd01b4d275737d",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-01.txt"
+    },
+    {
+      "path": "benign/edge-05.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 14371170,
+      "sha256": "00224d6bf4933847c96749a37b68871f82705991640daa83b04cfeb08653cc20",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-05.txt"
+    },
+    {
+      "path": "benign/edge-02.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 16506820,
+      "sha256": "54dad1415dbdb9b03d71d8e6efde4e14153b7ff88db75470f001fc432c863ed5",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-02.txt"
+    },
+    {
+      "path": "benign/edge-06.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 12313897,
+      "sha256": "75de5d3a520581e837c9e12080bcdade0ee25e1bc36afe25f2b07d1af1631dee",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-06.txt"
+    },
+    {
+      "path": "benign/edge-04.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 15433670,
+      "sha256": "3ad406b1388854599705fd4628a867caf9c116a0ab65c9d08abdf0913b6a9ccd",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-04.txt"
+    },
+    {
+      "path": "benign/edge-10.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 19065815,
+      "sha256": "aa5f75e58a904cd478cdd022d5a85228a24464655c7c932c73f2a2ca62363e2d",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-10.txt"
+    },
+    {
+      "path": "benign/edge-08.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 12827559,
+      "sha256": "d6c3136a9488929c08c3d9838295fcc090adf749ba308890b72465c4d2d3ab06",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-08.txt"
+    },
+    {
+      "path": "benign/edge-09.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 14872343,
+      "sha256": "717b929f5f25d3f1e0e3052fe87b8473947eb9edd204ecdd71a6f052e46e1dbb",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-09.txt"
+    },
+    {
+      "path": "benign/edge-12.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 19129297,
+      "sha256": "8b475f0861f7f9933e56bb8c109321d7cd873d5503f25369bc67422ddbdfb0fb",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-12.txt"
+    },
+    {
+      "path": "benign/edge-11.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 19298028,
+      "sha256": "88bb1e0c7347531da468ceb558425f1e97c177b73e76b3968c79885a9bb9e9e8",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-11.txt"
+    },
+    {
+      "path": "benign/edge-07.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 13039948,
+      "sha256": "de288d4520e926edaa4afd8798e94f689a85d7ae71b7b811e89a6f09d1c8f867",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-07.txt"
+    },
+    {
+      "path": "benign/edge-16.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 13445231,
+      "sha256": "c616d73a312fe4e2c818dcd795e269372c4e69f226fdbe66b375ee305720c449",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-16.txt"
+    },
+    {
+      "path": "benign/edge-14.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 14022103,
+      "sha256": "adbfad9a115e927cec02d465617c1a59f41b46fc45418ead70c2774587998cc6",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-14.txt"
+    },
+    {
+      "path": "benign/edge-13.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 15106637,
+      "sha256": "75fd2ddc108021e06996a7897bfae404cc12161874a10091cb0717ee1eeca5ff",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-13.txt"
+    },
+    {
+      "path": "benign/edge-15.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 14782965,
+      "sha256": "a0e3e9c6a655b0f735cb610f74218d8a3c6367f2ae507aa0c7a987e10d6dc0d7",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-15.txt"
+    },
+    {
+      "path": "benign/edge-17.txt",
+      "group_id": "benign/edge",
+      "label": 0,
+      "bytes": 13771017,
+      "sha256": "2ff9ea878b8ed60df44f2048490160e4b8bd34ca93fd9827d77a45876cc6237c",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/edge-17.txt"
+    },
+    {
+      "path": "benign/firefox-01.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 4114807,
+      "sha256": "7435359b8d16c2c6dd7f7095d86d164dde372f8eb4aeb91722e11573b6dc2913",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-01.txt"
+    },
+    {
+      "path": "benign/firefox-03.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 4163897,
+      "sha256": "31b081444169e6da84e5ccf7a507e2a651f50e84b8c02665d5d2f274a67005d1",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-03.txt"
+    },
+    {
+      "path": "benign/firefox-02.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 4776032,
+      "sha256": "b7ffdadf8698fcc14434d6eeded7fd1f10af176ce3abcf02692c53ff4744819f",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-02.txt"
+    },
+    {
+      "path": "benign/firefox-05.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 3881080,
+      "sha256": "917fd60830f164be8e31e8cc3b4738c45ae12513b65221a0232ad9f57ab5d21d",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-05.txt"
+    },
+    {
+      "path": "benign/firefox-04.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 4029337,
+      "sha256": "5046db9a01306e44278835014dfc1c940d2b1a72917c8358b2f073c96d018222",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-04.txt"
+    },
+    {
+      "path": "benign/firefox-06.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 3942039,
+      "sha256": "8f803933e6acf42fef21dd32694d56e1d8691f5e9b8ee6e4f24752139288c522",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-06.txt"
+    },
+    {
+      "path": "benign/firefox-07.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 3962091,
+      "sha256": "2d3da3d12efae0e2bd44f9151d30e14beb4b00a16ac0a370d11416e61a6b0738",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-07.txt"
+    },
+    {
+      "path": "benign/firefox-08.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 4097939,
+      "sha256": "673cfe61cc2bf116f342fe5b07494c5dacb8f87679401c542cc498d5f02d0b3c",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-08.txt"
+    },
+    {
+      "path": "benign/firefox-10.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 4076550,
+      "sha256": "68b6655d055bc5bf3fec3da6c9b6f6583888506bb8eb11ae4b25933956cd7729",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-10.txt"
+    },
+    {
+      "path": "benign/firefox-11.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 4087566,
+      "sha256": "ab26dadcb9cd7221027b7b2d5ee6c73a309b538f804d168ba7d013a8d6668afb",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-11.txt"
+    },
+    {
+      "path": "benign/firefox-13.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 4088520,
+      "sha256": "9297f84eee38392baf6da2ffeb653ff52bab81cb4d7d08b1cea3655c397a0248",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-13.txt"
+    },
+    {
+      "path": "benign/firefox-09.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 3981163,
+      "sha256": "90d0f63d7deb10663015cf704c55d10b03c3505f34b15f0c3faa516f82f3f5b8",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-09.txt"
+    },
+    {
+      "path": "benign/firefox-12.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 4213860,
+      "sha256": "064b3f8fa639d5d3d08121adb14ae326d9e253ac300f0ef7907a475769176fab",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-12.txt"
+    },
+    {
+      "path": "benign/firefox-14.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 4077371,
+      "sha256": "f9414835c4ac0550fb40678b0d4d10fcd0981f05aa406a6b8a471e55092ebd84",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-14.txt"
+    },
+    {
+      "path": "benign/firefox-17.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 3838370,
+      "sha256": "48fbf008798aee3ef272c4189caf1c76b5371a988af16d1ed4e961af28570e0f",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-17.txt"
+    },
+    {
+      "path": "benign/firefox-16.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 3923953,
+      "sha256": "39c1735a8bcd593a6f79c05ff4fa5a8627a79a749b43aa516b5bb39aa7a84f5c",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-16.txt"
+    },
+    {
+      "path": "benign/firefox-15.txt",
+      "group_id": "benign/firefox",
+      "label": 0,
+      "bytes": 4228289,
+      "sha256": "7acabe9a955038bcb34c06150289cdce75b47ac049b47448897fdab05147d16a",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/firefox-15.txt"
+    },
+    {
+      "path": "benign/notepad-03.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1165278,
+      "sha256": "35dbeeee5904a355d782f2e2c85f8fe3c128e167afdd7624c3c19ccee010d752",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-03.txt"
+    },
+    {
+      "path": "benign/notepad-02.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1084218,
+      "sha256": "52d584112dd36c6ebcc4caf18ffee5394f6e5a131d48c042dd91f34cf71a5980",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-02.txt"
+    },
+    {
+      "path": "benign/notepad-01.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1075075,
+      "sha256": "b923c27dd0362951d519ff048f717a6b967b860961f84745e1314b24dd4a420b",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-01.txt"
+    },
+    {
+      "path": "benign/notepad-05.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1153732,
+      "sha256": "d61dbeb0dd67fdc6abd93ec01a743419cc2a6469a613ea703bae6b1810572ddf",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-05.txt"
+    },
+    {
+      "path": "benign/notepad-04.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1149654,
+      "sha256": "76360332d0955dcb245521ce9060b394759319d87d93f37410b625a1add822ad",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-04.txt"
+    },
+    {
+      "path": "benign/notepad-06.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1138558,
+      "sha256": "dffebecebf5103c422f2c97f43bb1801415c3a4bc13fab53980ee6e5f16fd7e2",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-06.txt"
+    },
+    {
+      "path": "benign/notepad-10.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1167367,
+      "sha256": "606e1352d25408aa93901b3d03141432628035bfbcb29f2d9e7335d79943ebd1",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-10.txt"
+    },
+    {
+      "path": "benign/notepad-07.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1159643,
+      "sha256": "6eb55e447a687020c1deee9984155f23a58403f86cc005aee21952399e3e9766",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-07.txt"
+    },
+    {
+      "path": "benign/notepad-09.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1112988,
+      "sha256": "9abe41f96eb9402b8ba7fe85c36dc06258fb84a31ffad70a8bff260b558294ed",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-09.txt"
+    },
+    {
+      "path": "benign/notepad-12.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1006838,
+      "sha256": "39288499b70a38882b3a3112f2a7be4eddb3faa493d77632230b46946418e577",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-12.txt"
+    },
+    {
+      "path": "benign/notepad-08.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1154760,
+      "sha256": "3df914e97cae88042199ef6b2eadc2a886672a22aa6151926e8a7ec6341e9534",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-08.txt"
+    },
+    {
+      "path": "benign/notepad-11.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1020472,
+      "sha256": "3e3700d1d39306d7c5d276b3faa204b2ad468f6559b36be0b3c11e420e3031db",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-11.txt"
+    },
+    {
+      "path": "benign/notepad-13.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 996012,
+      "sha256": "f4fa895cb3b1619fcaa30e9ce50727873f7b2dda10d2023dd0f52d6d783d8faf",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-13.txt"
+    },
+    {
+      "path": "benign/notepad-14.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1100790,
+      "sha256": "649b0c0121a54a3ce4eaf4d03dc4236650429a637194c480dc2156cf4587aef3",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-14.txt"
+    },
+    {
+      "path": "benign/notepad-17.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 938047,
+      "sha256": "8467f78e07bbe3ad679e34d390d1259582312f884e68de28239f8eb13a657bf6",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-17.txt"
+    },
+    {
+      "path": "benign/notepad-15.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 1105806,
+      "sha256": "12bcd1f3a6688e9a782b811561458040d6851e252bc51cd75c35e19a8985494f",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-15.txt"
+    },
+    {
+      "path": "benign/notepad-16.txt",
+      "group_id": "benign/notepad",
+      "label": 0,
+      "bytes": 977374,
+      "sha256": "a98404ad875eed2957b97474cfeff390630ed75be20eda072786fb0b7af34ce0",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/notepad-16.txt"
+    },
+    {
+      "path": "benign/winrar-03.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1522777,
+      "sha256": "791ac75abc6ef0a179acec95682c1e1501e86ed7556d3547eaa062432b81f03f",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-03.txt"
+    },
+    {
+      "path": "benign/winrar-05.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1528218,
+      "sha256": "59a85698f95d617ff12b8fd52772d5572d29942d69619d3f932e85a8e9e42d7a",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-05.txt"
+    },
+    {
+      "path": "benign/winrar-06.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1437928,
+      "sha256": "698ad14650fa2caac2083ed735fe0fc1ca1ccbe27cc063a80bbf7a51029c04e8",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-06.txt"
+    },
+    {
+      "path": "benign/winrar-01.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1460691,
+      "sha256": "7ce122ae09d4786ee5c3179d9734357f1b97049e68d86460d70783f22a0a0426",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-01.txt"
+    },
+    {
+      "path": "benign/winrar-04.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1550706,
+      "sha256": "5eb10a8dd186da276862a5197ad95fde09e787f0260f2ecb73938e68cb189703",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-04.txt"
+    },
+    {
+      "path": "benign/winrar-02.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1490991,
+      "sha256": "9536f36efe1d0e57dfcfb4072c91319f2382a543521ac67318078f59ce42dacb",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-02.txt"
+    },
+    {
+      "path": "benign/winrar-07.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1574581,
+      "sha256": "3b43397c32472ee62f7be3d4c25851b38c179f1a7fa982164739246098d0cdf1",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-07.txt"
+    },
+    {
+      "path": "benign/winrar-08.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1632943,
+      "sha256": "7991064282bc7b4a5e27cfa0dbb513313d0c398ebd2b223f58c66598c361400f",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-08.txt"
+    },
+    {
+      "path": "benign/winrar-11.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1548437,
+      "sha256": "8f445dfa1f7052b9380f40480bbdc07661f6ef51ade0ead411b8affc8b200bde",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-11.txt"
+    },
+    {
+      "path": "benign/winrar-12.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1766017,
+      "sha256": "93eb66a63947d92edb2d6ee7d88389655a06f5161838bbfff8acc5e132829865",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-12.txt"
+    },
+    {
+      "path": "benign/winrar-10.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1594052,
+      "sha256": "61c021e1e797485712a0358c14d3cbc7b7e5605bc849f87bdd1f472847bb8288",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-10.txt"
+    },
+    {
+      "path": "benign/winrar-13.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1738431,
+      "sha256": "e5a9e6c9d416ba27a8a1a76e2b7e1dd65ed9cfa073ddbd119c034e72c0397953",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-13.txt"
+    },
+    {
+      "path": "benign/winrar-14.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1548251,
+      "sha256": "395e007bea98eaef159c60f420b5e9d1bb6cc90fadeecdf47f4c1ccac5007df3",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-14.txt"
+    },
+    {
+      "path": "benign/winrar-16.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1460680,
+      "sha256": "26b874e352bee80e5abe9b0b86f761b705a9fb33302d8f7b2ade8927eb4860c0",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-16.txt"
+    },
+    {
+      "path": "benign/winrar-15.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1534481,
+      "sha256": "96c5d8ef7c1a6ff47785dde77050fe2a49b6024acfbadff5631ef7802395efc8",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-15.txt"
+    },
+    {
+      "path": "benign/winrar-17.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1536787,
+      "sha256": "408068fdc7d7878cf82190e95421c707e137c62b1511503fb9b1f93abb397081",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-17.txt"
+    },
+    {
+      "path": "benign/winrar-09.txt",
+      "group_id": "benign/winrar",
+      "label": 0,
+      "bytes": 1546794,
+      "sha256": "eb124b4f12b00712d73cd68cc8fd26931db9f7cd7465d0b70ec9963b47374369",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/winrar-09.txt"
+    },
+    {
+      "path": "benign/wmplayer-03.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 7442223,
+      "sha256": "9a46bfbecc2cb1b572d4b756dde119710aefb7396a841b70676edb1a619380c5",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-03.txt"
+    },
+    {
+      "path": "benign/wmplayer-04.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 6394972,
+      "sha256": "e65a60ec39723adafa5178b4c15137ecacac2227fa7f678dbe66704d4db8b8e4",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-04.txt"
+    },
+    {
+      "path": "benign/wmplayer-02.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 6518168,
+      "sha256": "4357c3b32b0fa01736010de3441259723015b0f8bb836ae49c6283cd46d2ea26",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-02.txt"
+    },
+    {
+      "path": "benign/wmplayer-01.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 7249724,
+      "sha256": "0183593093bae869398a682480daf1c38718901e39ad79f42b4da2a23683c7c4",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-01.txt"
+    },
+    {
+      "path": "benign/wmplayer-05.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 6540338,
+      "sha256": "a7647f91dc20025ade00613838b1339c036c0a5717669899455f627b4854824f",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-05.txt"
+    },
+    {
+      "path": "benign/wmplayer-06.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 8116854,
+      "sha256": "809f9ff2efcef5f162f1c964f9c764b80f3a94026d78c494ed7cc89e639d6186",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-06.txt"
+    },
+    {
+      "path": "benign/wmplayer-07.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 7158943,
+      "sha256": "8a81eb8afb983eff0c45cb4fefc39dfbd03e24ece4ffe510a13a8c5e2d361ef5",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-07.txt"
+    },
+    {
+      "path": "benign/wmplayer-09.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 8767341,
+      "sha256": "29104097b911bf56fdd994ce2d9c5729943b121945b53e3b9367adbd070612c1",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-09.txt"
+    },
+    {
+      "path": "benign/wmplayer-08.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 8817561,
+      "sha256": "81f1b2d09aae1503147781629ebf917a40e292d9c60e3178abdeed18910abcb3",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-08.txt"
+    },
+    {
+      "path": "benign/wmplayer-12.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 6292272,
+      "sha256": "f9d7f88fd9b79d7a78e0862361f2e5ce3a39964f2dae3301b48ee582d12f28fc",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-12.txt"
+    },
+    {
+      "path": "benign/wmplayer-13.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 6201653,
+      "sha256": "f876b7cc6c0b3cb49562a077c14a1c4985e5eb7de3359b36300ada60bf6bf149",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-13.txt"
+    },
+    {
+      "path": "benign/wmplayer-15.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 6171912,
+      "sha256": "4e5b320034ca203e9a63b514bdaf31b5c6414afebf63d3901acbc0706b6b9192",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-15.txt"
+    },
+    {
+      "path": "benign/wmplayer-14.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 7743639,
+      "sha256": "b60e14e5dff9297279d4587cdd6ec8176d26f5abce453027e0af1aca596612e4",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-14.txt"
+    },
+    {
+      "path": "benign/wmplayer-10.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 7517017,
+      "sha256": "62a4381ce9dc90196538d4f3e31c5a6601fd80b9096432be5c0e3a3584761988",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-10.txt"
+    },
+    {
+      "path": "benign/wmplayer-11.txt",
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "bytes": 6182060,
+      "sha256": "a9e16cf6c62579b87f383380b8cc705aed45d8d0a7350295530d80b7dcbfb985",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Benign-IRPs(100)/wmplayer-11.txt"
+    },
+    {
+      "path": "ransomware/2a849026775792e7c66f5e6350db3ecedfa91c0e611a2b0b632fba554ea01097.txt",
+      "group_id": "ransomware/2a849026775792e7c66f5e6350db3ecedfa91c0e611a2b0b632fba554ea01097.txt",
+      "label": 1,
+      "bytes": 39585500,
+      "sha256": "e0aa089e39f379e9efc9cd8d03e65473b38a10d7e02d4ee962cdb28de7ee6219",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Ransomware-IRPs(100)/2a849026775792e7c66f5e6350db3ecedfa91c0e611a2b0b632fba554ea01097.txt"
+    },
+    {
+      "path": "ransomware/2b5c0eed6f0e364b39dba4263611b01e7c2399232fbf23a66ad17760d616314c.txt",
+      "group_id": "ransomware/2b5c0eed6f0e364b39dba4263611b01e7c2399232fbf23a66ad17760d616314c.txt",
+      "label": 1,
+      "bytes": 48987397,
+      "sha256": "405e283f156365e567b52f4c62b11d5d511a7593d5d625c03f2970f541ef3584",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Ransomware-IRPs(100)/2b5c0eed6f0e364b39dba4263611b01e7c2399232fbf23a66ad17760d616314c.txt"
+    },
+    {
+      "path": "ransomware/2e434bd96b08293786cd010883adfeacce5a30f5743d89c5187f38966b2e5d21.txt",
+      "group_id": "ransomware/2e434bd96b08293786cd010883adfeacce5a30f5743d89c5187f38966b2e5d21.txt",
+      "label": 1,
+      "bytes": 14595951,
+      "sha256": "500fc755e3bfe259e4cbef369208227ae84694f9303ede40ffb9f65a009c9873",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Ransomware-IRPs(100)/2e434bd96b08293786cd010883adfeacce5a30f5743d89c5187f38966b2e5d21.txt"
+    },
+    {
+      "path": "ransomware/3ff1b90dbad5d78397fdc731c3a3c080d91fc488ac9152793b538b74a1e2d8f3.txt",
+      "group_id": "ransomware/3ff1b90dbad5d78397fdc731c3a3c080d91fc488ac9152793b538b74a1e2d8f3.txt",
+      "label": 1,
+      "bytes": 15197410,
+      "sha256": "cba54fb595f32e547021526a79983e3315d8b9077f80bab4d67218cce2af8e1a",
+      "source_url": "https://raw.githubusercontent.com/m1-llie/MarauderMap-code/34ee5d7add2b73673953fddabca3316f9151bb1c/3-Enhancement-experiment/Ransomware-IRPs(100)/3ff1b90dbad5d78397fdc731c3a3c080d91fc488ac9152793b538b74a1e2d8f3.txt"
+    }
+  ],
+  "manifest_sha256": "cd7db1515230a74a703d5b38a61ba265c2a6ec29e8f911d584ed70ff8eb577e8",
+  "captures": [
+    {
+      "group_id": "benign/7zip",
+      "label": 0,
+      "active_windows": 11
+    },
+    {
+      "group_id": "benign/edge",
+      "label": 0,
+      "active_windows": 106
+    },
+    {
+      "group_id": "benign/firefox",
+      "label": 0,
+      "active_windows": 125
+    },
+    {
+      "group_id": "benign/notepad",
+      "label": 0,
+      "active_windows": 19
+    },
+    {
+      "group_id": "benign/winrar",
+      "label": 0,
+      "active_windows": 7
+    },
+    {
+      "group_id": "benign/wmplayer",
+      "label": 0,
+      "active_windows": 168
+    },
+    {
+      "group_id": "ransomware/2a849026775792e7c66f5e6350db3ecedfa91c0e611a2b0b632fba554ea01097.txt",
+      "label": 1,
+      "active_windows": 11
+    },
+    {
+      "group_id": "ransomware/2b5c0eed6f0e364b39dba4263611b01e7c2399232fbf23a66ad17760d616314c.txt",
+      "label": 1,
+      "active_windows": 14
+    },
+    {
+      "group_id": "ransomware/2e434bd96b08293786cd010883adfeacce5a30f5743d89c5187f38966b2e5d21.txt",
+      "label": 1,
+      "active_windows": 6
+    },
+    {
+      "group_id": "ransomware/3ff1b90dbad5d78397fdc731c3a3c080d91fc488ac9152793b538b74a1e2d8f3.txt",
+      "label": 1,
+      "active_windows": 7
+    }
+  ]
+}

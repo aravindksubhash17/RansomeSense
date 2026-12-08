@@ -1,0 +1,62 @@
+{
+  "application": "word",
+  "recording_protocol": "native_office_ui_smoke_v1",
+  "feature_profile": "sentinel_collector_v1",
+  "source": "installed Office application, desktop UI, generated local files",
+  "training_admitted": false,
+  "started_at": "2026-12-08T06:19:45.490545+00:00",
+  "finished_at": "2026-12-08T06:24:34.022545+00:00",
+  "program": {
+    "application": "word",
+    "family": "word_processor",
+    "available": true,
+    "path": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+    "version": "16.0.20625.20174",
+    "sha256": "26cb68eb67df011f3e29e555a69701e0198462a7f9f1cdb62d40d144a8925d60"
+  },
+  "health": {
+    "dropped_events": 0,
+    "collection_errors": 14,
+    "recovered_samples": 0,
+    "active_sampling_errors": 0,
+    "queue_depth": 0,
+    "baseline_status": "ready",
+    "baseline_scanned": 16,
+    "baseline_reused": 0,
+    "baseline_scan_errors": 0,
+    "baseline_files": 17,
+    "collector_queue": 0,
+    "pending_samples": 0,
+    "observer_queue": 0,
+    "observer_alive": true,
+    "worker_alive": true
+  },
+  "timeout": false,
+  "shutdown_complete": true,
+  "ui_operations_verified": true,
+  "files": [
+    {
+      "path": "outputs/word-check.docx",
+      "bytes": 13534,
+      "sha256": "cd4594a0c4b7d8006b9d692652e363ba6ea8f7fb11c31e419f60fd955e4a3e4c"
+    }
+  ],
+  "events": 36,
+  "operations": {
+    "create": true,
+    "save": true,
+    "reopened_content_verified": true,
+    "edit": true,
+    "resave": true,
+    "closed": true,
+    "initial": {
+      "phase": "initial_save",
+      "bytes": 13481,
+      "sha256": "82760135b6014c974057abfe748d23aa311c60bff2b48c9b1ba355e9ef540386",
+      "marker": "W20261208A",
+      "verified": true
+    },
+    "final_sha256": "cd4594a0c4b7d8006b9d692652e363ba6ea8f7fb11c31e419f60fd955e4a3e4c"
+  },
+  "raw_sha256": "105a2b0b3285ce0289cba43bf3539d82f07c02735bf79ee390aeb48df7f4fc3d"
+}

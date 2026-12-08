@@ -1,5 +1,7 @@
 # Milestone 1 validation
 
+For the latest 7 December 2026 results (101 passed, 1 skipped), see [baseline persistence and startup coverage validation](baseline-persistence-validation.md). Earlier [detection and sampling recovery validation](detection-recovery-validation.md) and the original milestone record below are preserved as historical evidence.
+
 Date: 22 October 2026. Execution environment: Windows development host, bundled Python 3.12.14, exact dependency versions in `requirements-lock.txt`.
 
 ## Confirmed results

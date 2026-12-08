@@ -1,0 +1,3 @@
+# Dataset/model manifests hash exact bytes, including line endings.
+# Preserve the verified artifacts on Windows and other checkouts.
+* -text

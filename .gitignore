@@ -8,3 +8,10 @@ runtime/
 *.secret
 config/agent.toml
 config/server.toml
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+*.p12

@@ -21,7 +21,20 @@ def run_scenario(root,scenario):
             raise ValueError('Destination already exists; generate a new demo')
     with ExitStack() as stack:
         stack.enter_context(pin_directory(root,manifest['root_identity']))
-        handles=[stack.enter_context(pin_file(path,manifest['identities'][path.name])) for path in files]
+        handles=[]
+        for path in files:
+            # Startup sampling can briefly deny our delete-capable handle.
+            # Retry acquisition only; pin_file still verifies identity and
+            # excludes other writers/renamers before any workload mutation.
+            for attempt in range(51):
+                try:
+                    handle=stack.enter_context(pin_file(path,manifest['identities'][path.name]))
+                    break
+                except OSError as exc:
+                    if getattr(exc,'winerror',None) not in (32,33) or attempt==50:
+                        raise
+                    time.sleep(.02)
+            handles.append(handle)
         for path,file in zip(files,handles):
             if final_handle_path(file)!=path:
                 raise ValueError('Fixture path changed')

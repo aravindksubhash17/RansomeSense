@@ -1,0 +1,25 @@
+{
+  "retrieved_at": "2026-12-08T08:14:19.333454+00:00",
+  "kernel": "salsabillafatika/ransomware",
+  "kernel_version": 2,
+  "dataset": "amdj3dax/ransomware-detection-data-set",
+  "dataset_version": 1,
+  "dataset_metadata_url": "https://www.kaggle.com/api/v1/datasets/view/amdj3dax/ransomware-detection-data-set",
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/amdj3dax/ransomware-detection-data-set?datasetVersionNumber=1",
+  "listed_license": "Apache 2.0",
+  "archive_files": [
+    {
+      "path": "data_file.csv",
+      "bytes": 7679030
+    }
+  ],
+  "notebook_executed": false,
+  "native_training_admitted": false,
+  "files": {
+    "data_file.csv": "6cb5c20f345d6e4f7f8d8ad09fce444c0ab2687a5c4c22aa4eee5aac49ccb2ac",
+    "dataset-metadata.json": "aa486c0a19b785c7ca83901a018b5ebb8346e97b58290da5aeb55112e1acb6fa",
+    "dataset.zip": "2f398c9b87ae3d346ac8c4d5f9e8c3b76eb6829ce6bb0d0f3e9078575adff75e",
+    "kernel-metadata.json": "5ee1660b04d86bdab6a3168a87719f7dbd6417fdab151f0085ddc974b736e464",
+    "ransomware.ipynb": "9ad1eade40eb6bafcb86d48dca8e8d27a56cab860298c8536282155962fcfe72"
+  }
+}

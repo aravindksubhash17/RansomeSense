@@ -1,0 +1,37 @@
+{
+  "capture_id": "cc2972dfcbaa4623a3342e24ce9a8da4",
+  "scenario": "overwrite_rename",
+  "source_kind": "simulated_attack",
+  "seed": 20261909,
+  "started_at": "2026-12-07T18:09:41.681578+00:00",
+  "finished_at": "2026-12-07T18:09:53.748202+00:00",
+  "fixture_count": 60,
+  "workload": {
+    "scenario": "overwrite_rename",
+    "operations": 120,
+    "real_malware": false,
+    "source_kind": "simulated_attack"
+  },
+  "warmup_events_discarded": 0,
+  "quality": {
+    "training_eligible": true,
+    "reasons": [],
+    "health": {
+      "dropped_events": 0,
+      "collection_errors": 0,
+      "recovered_samples": 0,
+      "active_sampling_errors": 0,
+      "queue_depth": 0,
+      "baseline_status": "ready",
+      "baseline_scanned": 60,
+      "baseline_reused": 0,
+      "baseline_scan_errors": 0,
+      "baseline_files": 60,
+      "collector_queue_at_stop": 0,
+      "pending_samples_at_stop": 0,
+      "collector_dropped_events": 0,
+      "workload_overran": false,
+      "observer_alive": false
+    }
+  }
+}

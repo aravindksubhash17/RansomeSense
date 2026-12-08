@@ -1,0 +1,121 @@
+{
+  "created_at": "2026-12-08T06:40:48.145889+00:00",
+  "protocol": "native_office_ui_smoke_v1",
+  "feature_profile": "sentinel_collector_v1",
+  "training_admitted": false,
+  "used_for_model_selection": false,
+  "capture_manifest_sha256": "b417e15d7cd049fce20e4988c885db300fab04495faa5ba711632977c0665c91",
+  "model_sha256": "65a1d82f97bc99d60a1bbe49560f2e4cea252d203559844bcb2bb4965f0e3fb2",
+  "model_metadata_sha256": "7494e48b5dc60473b4e2cb3472d58ccd3cce9d78ddc25a8e13bf6f3cc14d0bad",
+  "threshold": 0.9409689903259278,
+  "applications": [
+    {
+      "application": "word",
+      "events": 36,
+      "seconds": 288.532,
+      "windows": 558,
+      "nonempty_windows": 103,
+      "flagged_windows": 0,
+      "flagged_nonempty_windows": 0,
+      "session_flagged": false,
+      "max_score": 0.879481852054596,
+      "max_nonempty_score": 0.879481852054596,
+      "health": {
+        "dropped_events": 0,
+        "collection_errors": 14,
+        "recovered_samples": 0,
+        "active_sampling_errors": 0,
+        "queue_depth": 0,
+        "baseline_status": "ready",
+        "baseline_scanned": 16,
+        "baseline_reused": 0,
+        "baseline_scan_errors": 0,
+        "baseline_files": 17,
+        "collector_queue": 0,
+        "pending_samples": 0,
+        "observer_queue": 0,
+        "observer_alive": true,
+        "worker_alive": true
+      },
+      "operations": {
+        "create": true,
+        "save": true,
+        "reopened_content_verified": true,
+        "edit": true,
+        "resave": true,
+        "closed": true,
+        "initial": {
+          "phase": "initial_save",
+          "bytes": 13481,
+          "sha256": "82760135b6014c974057abfe748d23aa311c60bff2b48c9b1ba355e9ef540386",
+          "marker": "W20261208A",
+          "verified": true
+        },
+        "final_sha256": "cd4594a0c4b7d8006b9d692652e363ba6ea8f7fb11c31e419f60fd955e4a3e4c"
+      },
+      "rule_replay": {
+        "alert_count": 0,
+        "alerts": [],
+        "closed_windows": 6
+      }
+    },
+    {
+      "application": "excel",
+      "events": 28,
+      "seconds": 247.578,
+      "windows": 476,
+      "nonempty_windows": 99,
+      "flagged_windows": 0,
+      "flagged_nonempty_windows": 0,
+      "session_flagged": false,
+      "max_score": 0.879481852054596,
+      "max_nonempty_score": 0.879481852054596,
+      "health": {
+        "dropped_events": 0,
+        "collection_errors": 18,
+        "recovered_samples": 0,
+        "active_sampling_errors": 0,
+        "queue_depth": 0,
+        "baseline_status": "ready",
+        "baseline_scanned": 16,
+        "baseline_reused": 0,
+        "baseline_scan_errors": 0,
+        "baseline_files": 17,
+        "collector_queue": 0,
+        "pending_samples": 0,
+        "observer_queue": 0,
+        "observer_alive": true,
+        "worker_alive": true
+      },
+      "operations": {
+        "create": true,
+        "save": true,
+        "reopened_content_verified": true,
+        "edit": true,
+        "resave": true,
+        "closed": true,
+        "initial": {
+          "phase": "initial_save",
+          "bytes": 9434,
+          "sha256": "5ce38401c11d5e2db133171c43cb485b758e678c37ce9accd991dc6cc70fa95d",
+          "formula_value": 60,
+          "verified": true
+        },
+        "final_formula_value": 70,
+        "final_sha256": "b72fc5c504a5d3fad4486a095b3e379c2be1387d0159c565bf2c90d9bd10c768"
+      },
+      "rule_replay": {
+        "alert_count": 0,
+        "alerts": [],
+        "closed_windows": 5
+      }
+    }
+  ],
+  "limitations": [
+    "Two generated desktop smoke sessions on one machine; not a representative Office benchmark.",
+    "Filesystem events have no process attribution; labels describe the controlled session.",
+    "Overlapping windows and long idle periods are correlated; inspect nonempty counts.",
+    "Historical transient sampling errors are retained; unavailable measurements remain missing.",
+    "Office COM is still denied; these recordings do not validate the disabled COM runners."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "researched_utc": "2026-12-07T18:47:43Z",
+  "source_name": "nadirhussainnn/ransomware-detector",
+  "repository": "https://github.com/nadirhussainnn/ransomware-detector",
+  "commit": "4c322d375a030aab71dd69a6402806d27d5d2d1f",
+  "raw_file_url": "https://raw.githubusercontent.com/nadirhussainnn/ransomware-detector/4c322d375a030aab71dd69a6402806d27d5d2d1f/raw_data.csv",
+  "git_blob_sha1": "42a5301bffe642a7456ce46944a0d6b983f14131",
+  "published_size_bytes": 2537456,
+  "connector_fetch_succeeded": true,
+  "observed_header": "operation,timestamp,time_diff,key_presses,mouse_activity,file_size,file_extension,entropy,cpu_usage,memory_usage,io_read_count,io_write_count,shadow_copy_count,restore_point_count,registry_edits,firewall_disabled,defender_disabled,task_manager_disabled,sequential_operations,operation_sequence_length",
+  "license": null,
+  "provenance_class": "self-authored ransomware-like simulation and scripted/manual benign activity, explicitly stated by README",
+  "native_compatibility": "rejected",
+  "reasons": [
+    "No path, destination, file identity, directory flag or per-file entropy baseline in CSV",
+    "Entropy samples first 8192 bytes, rounds to 3 decimal places, uses 0 for absent/unreadable files",
+    "Moved events ending .encrypted are assigned the separate encrypted event type",
+    "Does not represent observed execution of named genuine ransomware families",
+    "No license identified in repository metadata"
+  ],
+  "permitted_analysis_performed": "Read-only metadata, raw CSV schema and monitor/README text inspection; no executable or model deserialization/execution",
+  "dataset_ingested_to_native_training": false
+}

@@ -1,0 +1,25 @@
+{
+  "feature_profile": "static_pe_v1",
+  "selected_algorithm": "random_forest",
+  "selected_candidate_passes_observed_checks": false,
+  "finalists": {
+    "random_forest": {
+      "passed": false,
+      "failures": [
+        "test false-positive rate exceeds the 0.01 budget or is undefined"
+      ]
+    },
+    "xgboost": {
+      "passed": true,
+      "failures": []
+    }
+  },
+  "promotion_ready": false,
+  "live_enabled": false,
+  "meaning": "Passing these observed checks is necessary but not sufficient for live deployment.",
+  "selection_unchanged": true,
+  "threshold_unchanged": true,
+  "limitation": "This audit does not turn reused or limited holdouts into independent deployment evidence.",
+  "experiment_manifest_sha256": "edac816161b164db822c8454e91b458b778fd815168655886e81247638c58d42",
+  "experiment": "C:\\Users\\aravi\\Documents\\Codex\\2026-12-07\\e\\outputs\\RansomeSense-main\\models\\static-pe-model-comparison-v1"
+}

@@ -1,0 +1,27 @@
+{
+  "feature_profile": "sentinel_collector_v1",
+  "feature_names": [
+    "total",
+    "created",
+    "modified",
+    "modified_files",
+    "deleted",
+    "renamed",
+    "unique_files",
+    "directories",
+    "modification_rate",
+    "rename_rate",
+    "extension_changes",
+    "entropy_mean",
+    "positive_entropy_delta",
+    "comparable_samples",
+    "modified_entropy_increase_files"
+  ],
+  "window_seconds": 10,
+  "stride_seconds": 0.5,
+  "interval": "receipt time [end-10,end], inclusive endpoints",
+  "missing_values": "JSON null; empty CSV field; never invented zero",
+  "target": "0 controlled benign/idle; 1 simulated attack-like workload with observed events",
+  "real_ransomware_ground_truth": false,
+  "feature_extractor_sha256": "6e37c0cdadfc636ff26be87a7b8a36756a594454e7b754701018bf420bd49120"
+}

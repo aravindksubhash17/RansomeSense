@@ -1,0 +1,25 @@
+{
+  "package_version": 1,
+  "purpose": "Kaggle source download and compatibility audit",
+  "native_training_admitted": false,
+  "models_trained": false,
+  "source_hashes_verified": true,
+  "independent_audit_passed": true,
+  "files": {
+    "audit.json": "d9917cb35e21bd9e723fa66542cc7423ce91a54107288eb6ac9b54f1bfbd3681",
+    "download-summary.json": "3775f6db918fa1f7ff722835709eec517c59bd56ca0bb02fc8fe7b7b986db37a",
+    "incident-history/dataset-metadata.json": "538385ad67882ddb43b434d1894698047ed3738fcccb0e3d9d998733ccbe704a",
+    "incident-history/dataset.zip": "4a18bb95c169952108cc46ee8941e675b719518d2b5f6727e30880151025186a",
+    "incident-history/kernel-metadata.json": "73831a18e02e0b0f2ced9d123c04aa2661041524442236b925b47e6164104f37",
+    "incident-history/provenance.json": "c0fd328c819d876d79b728bfe4fda9d5480c9a894e368cf1b805e782d07db549",
+    "incident-history/Ransomware Attacks - Ransomware Attacks.csv": "6ec6991886e4003f6c3829d63cd9042645a782718063d1c168e9db532f5e162e",
+    "incident-history/ransomware-attacks-data-import.ipynb": "25a3276e17fffe888a68eee8816cb556830272b9e69b40711719fea4b8892db3",
+    "README.md": "60c35a7975ec6795a0bebc01da54524a4edaba118f5e4a20b074d10be1c083a1",
+    "static-pe/data_file.csv": "6cb5c20f345d6e4f7f8d8ad09fce444c0ab2687a5c4c22aa4eee5aac49ccb2ac",
+    "static-pe/dataset-metadata.json": "aa486c0a19b785c7ca83901a018b5ebb8346e97b58290da5aeb55112e1acb6fa",
+    "static-pe/dataset.zip": "2f398c9b87ae3d346ac8c4d5f9e8c3b76eb6829ce6bb0d0f3e9078575adff75e",
+    "static-pe/kernel-metadata.json": "5ee1660b04d86bdab6a3168a87719f7dbd6417fdab151f0085ddc974b736e464",
+    "static-pe/provenance.json": "e04aaf2835c19120c8fe02b01c4ab9bb5172ad3fc0d87e03248843fe15bc2bd9",
+    "static-pe/ransomware.ipynb": "9ad1eade40eb6bafcb86d48dca8e8d27a56cab860298c8536282155962fcfe72"
+  }
+}

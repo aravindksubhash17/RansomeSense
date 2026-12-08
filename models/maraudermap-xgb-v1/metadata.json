@@ -1,0 +1,193 @@
+{
+  "artifact_version": 1,
+  "model_type": "XGBoost binary classifier",
+  "feature_profile": "maraudermap_irp_mutations_v1",
+  "feature_names": [
+    "modified",
+    "renamed",
+    "deleted",
+    "modified_files",
+    "renamed_files",
+    "deleted_files",
+    "unique_files",
+    "directories"
+  ],
+  "window_seconds": 10,
+  "live_compatible": false,
+  "status": "offline_research_only",
+  "created_at": "2026-12-07T17:35:02.987028+00:00",
+  "label_definition": "Published benign/ransomware capture label inherited by active mutation windows; not verified per-window attack labels.",
+  "limitations": [
+    "Kernel IRP counts differ from watchdog notifications; this model cannot be used by the live agent as-is.",
+    "Capture-level weak labels include background activity and may mark inactive attack windows positive.",
+    "Run-disjoint split is not a family-disjoint or future-time evaluation; family labels are unavailable here.",
+    "Initial GitHub subset has only four ransomware captures; benign traces cover only six application types. It cannot establish reliable detection accuracy.",
+    "Only active mutation windows are scored. Buffer entropy, opens, process names and raw paths are not features.",
+    "Empirical validation FPR is not a deployment guarantee; local false alarms and calibration are unmeasured."
+  ],
+  "config": {
+    "seed": 20261207,
+    "n_estimators": 400,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "min_child_weight": 5,
+    "early_stopping_rounds": 30,
+    "n_jobs": 2,
+    "max_validation_fpr": 0.05
+  },
+  "fitted_parameters": {
+    "n_estimators": 400,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "min_child_weight": 5,
+    "subsample": 0.8,
+    "colsample_bytree": 0.9,
+    "reg_lambda": 1.0,
+    "scale_pos_weight": 1.9999999999999996,
+    "random_state": 20261207,
+    "n_jobs": 2,
+    "tree_method": "hist",
+    "device": "cpu",
+    "objective": "binary:logistic",
+    "eval_metric": "logloss"
+  },
+  "weighting": "equal total training weight per capture; training-only class ratio",
+  "threshold": 0.4400048553943634,
+  "threshold_selection": "maximum validation recall within empirical FPR budget; ties precision then higher threshold",
+  "best_iteration": 25,
+  "best_validation_logloss": 0.5215497170885404,
+  "partitions": {
+    "train": {
+      "rows": 312,
+      "captures": 6,
+      "benign": 292,
+      "ransomware": 20
+    },
+    "validation": {
+      "rows": 30,
+      "captures": 2,
+      "benign": 19,
+      "ransomware": 11
+    },
+    "test": {
+      "rows": 132,
+      "captures": 2,
+      "benign": 125,
+      "ransomware": 7
+    }
+  },
+  "validation": {
+    "rows": 30,
+    "benign": 19,
+    "ransomware": 11,
+    "confusion_matrix": [
+      [
+        19,
+        0
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "precision": 1.0,
+    "recall": 0.6363636363636364,
+    "f1": 0.7777777777777778,
+    "false_positive_rate": 0.0,
+    "accuracy": 0.8666666666666667,
+    "roc_auc": 0.8253588516746413,
+    "average_precision": 0.8550505050505051
+  },
+  "test": {
+    "rows": 132,
+    "benign": 125,
+    "ransomware": 7,
+    "confusion_matrix": [
+      [
+        109,
+        16
+      ],
+      [
+        1,
+        6
+      ]
+    ],
+    "precision": 0.2727272727272727,
+    "recall": 0.8571428571428571,
+    "f1": 0.41379310344827586,
+    "false_positive_rate": 0.128,
+    "accuracy": 0.8712121212121212,
+    "roc_auc": 0.8777142857142857,
+    "average_precision": 0.8089285714285714
+  },
+  "test_capture_any_positive": {
+    "rows": 2,
+    "benign": 1,
+    "ransomware": 1,
+    "confusion_matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "false_positive_rate": 1.0,
+    "accuracy": 0.5,
+    "roc_auc": 1.0,
+    "average_precision": 1.0
+  },
+  "constant_baseline_test": {
+    "rows": 132,
+    "benign": 125,
+    "ransomware": 7,
+    "confusion_matrix": [
+      [
+        125,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "false_positive_rate": 0.0,
+    "accuracy": 0.946969696969697,
+    "roc_auc": 0.5,
+    "average_precision": 0.05303030303030303
+  },
+  "overlap_audit": {
+    "duplicate_capture_content_allowed": false,
+    "validation_vectors_seen_in_train": 4,
+    "test_vectors_seen_in_train_or_validation": 4,
+    "interpretation": "Identical aggregate count vectors can occur legitimately across independent captures. They are retained and disclosed."
+  },
+  "feature_importance": {
+    "modified": 0.06734422594308853,
+    "renamed": 0.1153855249285698,
+    "deleted": 0.142114520072937,
+    "modified_files": 0.2266540676355362,
+    "renamed_files": 0.02823750488460064,
+    "deleted_files": 0.14724235236644745,
+    "unique_files": 0.125261589884758,
+    "directories": 0.14776024222373962
+  },
+  "model_sha256": "8d3ef9b8cc30912c1fcfeb5be64b57e6eb7e3bb4d2ac4ac757d5b11ca394fdcd",
+  "reload_max_abs_error": 0.0,
+  "versions": {
+    "xgboost": "3.4.1",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "python": "3.12.10",
+  "provenance_manifest_sha256": "cd7db1515230a74a703d5b38a61ba265c2a6ec29e8f911d584ed70ff8eb577e8"
+}

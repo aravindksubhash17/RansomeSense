@@ -1,0 +1,18 @@
+[
+  {
+    "folder": "incident-history",
+    "dataset": "joebeachcapital/ransomware-attacks",
+    "version": 1,
+    "csv_bytes": 106028,
+    "archive_bytes": 35023,
+    "listed_license": "Database: Open Database, Contents: Database Contents"
+  },
+  {
+    "folder": "static-pe",
+    "dataset": "amdj3dax/ransomware-detection-data-set",
+    "version": 1,
+    "csv_bytes": 7679030,
+    "archive_bytes": 2236940,
+    "listed_license": "Apache 2.0"
+  }
+]
