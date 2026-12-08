@@ -7,6 +7,13 @@ allow_isolated_http = false
 # For remote access, set tls_cert and tls_key to certificate paths.
 # An isolated host-only VM demo may explicitly use allow_isolated_http=true.
 
+[hybrid]
+# Install requirements-hybrid-lock.txt on the HOST, not the VM agent.
+enabled = true
+bundle = "../models/hybrid-colpr-v1"
+# All four models run on every active fixed 10-second bucket. Rules also
+# retain rolling evidence. Set enabled=false explicitly for rule-only operation.
+
 [rules]
 unique_files = 30
 renamed = 20

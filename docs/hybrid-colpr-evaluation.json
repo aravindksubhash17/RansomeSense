@@ -1,0 +1,276 @@
+{
+  "recorded_at": "2026-12-08T13:01:19.853440+00:00",
+  "model_version": "865ce7ca43faffdc",
+  "held_out": {
+    "partition": "test only; active windows",
+    "window": {
+      "confusion_matrix": [
+        [
+          231,
+          2
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "recall": 0.8,
+      "false_positive_rate": 0.008583690987124463,
+      "precision": 0.8571428571428571,
+      "rows": 248,
+      "accuracy": 0.9798387096774194,
+      "f1": 0.8275862068965517
+    },
+    "capture": {
+      "confusion_matrix": [
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "recall": 1.0,
+      "false_positive_rate": 0.3333333333333333,
+      "precision": 0.6,
+      "rows": 9,
+      "accuracy": 0.7777777777777778,
+      "f1": 0.75
+    },
+    "component_metrics": {
+      "xgboost": {
+        "confusion_matrix": [
+          [
+            152,
+            81
+          ],
+          [
+            1,
+            14
+          ]
+        ],
+        "recall": 0.9333333333333333,
+        "false_positive_rate": 0.34763948497854075,
+        "precision": 0.14736842105263157,
+        "rows": 248,
+        "accuracy": 0.6693548387096774,
+        "f1": 0.2545454545454545
+      },
+      "random_forest": {
+        "confusion_matrix": [
+          [
+            231,
+            2
+          ],
+          [
+            15,
+            0
+          ]
+        ],
+        "recall": 0.0,
+        "false_positive_rate": 0.008583690987124463,
+        "precision": 0.0,
+        "rows": 248,
+        "accuracy": 0.9314516129032258,
+        "f1": 0.0
+      },
+      "autoencoder": {
+        "confusion_matrix": [
+          [
+            233,
+            0
+          ],
+          [
+            15,
+            0
+          ]
+        ],
+        "recall": 0.0,
+        "false_positive_rate": 0.0,
+        "precision": null,
+        "rows": 248,
+        "accuracy": 0.9395161290322581,
+        "f1": 0.0
+      },
+      "colpr_inspired": {
+        "confusion_matrix": [
+          [
+            233,
+            0
+          ],
+          [
+            15,
+            0
+          ]
+        ],
+        "recall": 0.0,
+        "false_positive_rate": 0.0,
+        "precision": null,
+        "rows": 248,
+        "accuracy": 0.9395161290322581,
+        "f1": 0.0
+      }
+    },
+    "without_colpr": {
+      "confusion_matrix": [
+        [
+          231,
+          2
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "recall": 0.8,
+      "false_positive_rate": 0.008583690987124463,
+      "precision": 0.8571428571428571,
+      "rows": 248,
+      "accuracy": 0.9798387096774194,
+      "f1": 0.8275862068965517
+    },
+    "contrastive_inference": {
+      "wall_ms": {
+        "count": 248,
+        "mean": 0.05354475796036328,
+        "median": 0.026050000997202005,
+        "p95": 0.19409999913477805
+      },
+      "mean_cpu_ms": 0.025201612903225805,
+      "cpu_window_predictions": 4960,
+      "note": "Standalone one-window inference with cached arrays; excludes loading/training. CPU mean aggregates 20 passes and includes loop overhead; Windows CPU timers are quantized."
+    },
+    "aggregate_rule_reference": {
+      "confusion_matrix": [
+        [
+          233,
+          0
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "recall": 0.8,
+      "false_positive_rate": 0.0,
+      "precision": 1.0,
+      "rows": 248,
+      "accuracy": 0.9879032258064516,
+      "f1": 0.8888888888888888
+    },
+    "rule_reference_note": "Default aggregate rules; live rolling/Git context is evaluated in live simulations, not reconstructed from CSV.",
+    "hybrid_cpu_ms_per_window": {
+      "count": 248,
+      "mean": 1.827116935483871,
+      "median": 0.0,
+      "p95": 15.625
+    },
+    "hybrid_wall_ms_per_window": {
+      "count": 248,
+      "mean": 1.9507629032608336,
+      "median": 1.8663499995454913,
+      "p95": 2.6906000002782093
+    },
+    "aggregate_rules_cpu_ms_per_window": {
+      "count": 248,
+      "mean": 0.0,
+      "median": 0.0,
+      "p95": 0.0
+    },
+    "cpu_measurement_note": "Thread CPU counters are quantized on Windows. Use total CPU / window count (mean), not per-window median/p95; wall latency is measured separately.",
+    "explanation_failures": 0,
+    "limitation": "Overlapping windows are not independent samples; capture-level metrics are also reported. Controlled attacks, not real malware."
+  },
+  "live_simulations": {
+    "episodes": [
+      {
+        "scenario": "benign",
+        "label": 0,
+        "started_at": 1796734881.5204322,
+        "detected_at": 1796734890.0477765,
+        "damage_at": null,
+        "damage_definition": "16/80 disposable files mutated (proxy, not confirmed encryption)",
+        "files_changed_at_detection": 3,
+        "total_files_mutated": 3,
+        "bucket_phase_seconds": 1.5204322338104248,
+        "alerts": 1,
+        "incidents": 1,
+        "process_cpu_seconds": 0.28125,
+        "wall_seconds": 12.288301944732666,
+        "process_cpu_percent_one_core": 2.288762119167789,
+        "latency_seconds": 8.527344226837158,
+        "lead_before_damage_seconds": null
+      },
+      {
+        "scenario": "rename",
+        "label": 1,
+        "started_at": 1796734894.078314,
+        "detected_at": 1796734900.254193,
+        "damage_at": 1796734894.8572266,
+        "damage_definition": "16/80 disposable files mutated (proxy, not confirmed encryption)",
+        "files_changed_at_detection": 60,
+        "total_files_mutated": 60,
+        "bucket_phase_seconds": 4.0783140659332275,
+        "alerts": 1,
+        "incidents": 1,
+        "process_cpu_seconds": 0.515625,
+        "wall_seconds": 15.11988115310669,
+        "process_cpu_percent_one_core": 3.410245059327429,
+        "latency_seconds": 6.175879001617432,
+        "lead_before_damage_seconds": -5.396966457366943
+      },
+      {
+        "scenario": "overwrite",
+        "label": 1,
+        "started_at": 1796734909.4746473,
+        "detected_at": 1796734920.2498586,
+        "damage_at": 1796734910.2435563,
+        "damage_definition": "16/80 disposable files mutated (proxy, not confirmed encryption)",
+        "files_changed_at_detection": 60,
+        "total_files_mutated": 60,
+        "bucket_phase_seconds": 9.474647283554077,
+        "alerts": 1,
+        "incidents": 1,
+        "process_cpu_seconds": 1.0625,
+        "wall_seconds": 15.076613903045654,
+        "process_cpu_percent_one_core": 7.047338393307017,
+        "latency_seconds": 10.775211334228516,
+        "lead_before_damage_seconds": -10.00630235671997
+      },
+      {
+        "scenario": "delete",
+        "label": 1,
+        "started_at": 1796734924.8310802,
+        "detected_at": 1796734930.205341,
+        "damage_at": 1796734925.5965135,
+        "damage_definition": "16/80 disposable files mutated (proxy, not confirmed encryption)",
+        "files_changed_at_detection": 60,
+        "total_files_mutated": 60,
+        "bucket_phase_seconds": 4.831080198287964,
+        "alerts": 1,
+        "incidents": 1,
+        "process_cpu_seconds": 0.546875,
+        "wall_seconds": 15.080506324768066,
+        "process_cpu_percent_one_core": 3.626370283747159,
+        "latency_seconds": 5.374260902404785,
+        "lead_before_damage_seconds": -4.608827590942383
+      }
+    ],
+    "attack_episodes": 3,
+    "benign_episodes": 1,
+    "recall": 1.0,
+    "false_positive_rate": 1.0,
+    "missed_attacks": 0,
+    "early_detection_rate": 0.0,
+    "detection_latency_seconds": {
+      "count": 3,
+      "mean": 7.441783746083577,
+      "median": 6.175879001617432,
+      "p95": 10.775211334228516
+    }
+  },
+  "real_malware_tested": false,
+  "classification_recorded_at": "2026-12-08T13:09:22.074187+00:00"
+}

@@ -16,6 +16,9 @@ class ServerSettings:
     secure_cookie: bool = False
     retention_days: int = 7
     rules: dict = field(default_factory=dict)
+    hybrid_bundle: Path | None = None
+    evaluation_report: Path | None = None
+    dataset_evaluation_report: Path | None = None
 
     @classmethod
     def initialize(cls, directory: Path, password: str):

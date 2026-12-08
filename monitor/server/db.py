@@ -10,14 +10,18 @@ from monitor.contracts import utcnow, Event
 from dataclasses import asdict
 from monitor.server.rules import RuleConfig
 from monitor.server.detection import evaluate_window
+from monitor.dataset.schema import native_features
+from monitor.server.incidents import correlate, path_context
 
 class Conflict(ValueError):
     pass
 
 class Store:
-    def __init__(self, path, rules=None):
+    def __init__(self, path, rules=None, hybrid=None):
         self.path = path
         self.rules = rules or RuleConfig()
+        self.hybrid = hybrid
+        self.hybrid_error = None
         with self.connection() as db:
             db.executescript('''
                 PRAGMA journal_mode=WAL;
@@ -37,7 +41,22 @@ class Store:
                 CREATE TABLE IF NOT EXISTS alerts (
                     seq INTEGER PRIMARY KEY AUTOINCREMENT, endpoint_id TEXT NOT NULL,
                     bucket INTEGER NOT NULL, payload TEXT NOT NULL, UNIQUE(endpoint_id,bucket));
+                CREATE TABLE IF NOT EXISTS incidents (
+                    seq INTEGER PRIMARY KEY AUTOINCREMENT, endpoint_id TEXT NOT NULL,
+                    first_seen REAL NOT NULL, last_seen REAL NOT NULL, alert_count INTEGER NOT NULL,
+                    score INTEGER NOT NULL, severity TEXT NOT NULL, payload TEXT NOT NULL);
+                CREATE INDEX IF NOT EXISTS incidents_recent ON incidents(endpoint_id,last_seen);
             ''')
+            if 'incident_id' not in {r['name'] for r in db.execute('PRAGMA table_info(alerts)')}:
+                db.execute('ALTER TABLE alerts ADD COLUMN incident_id INTEGER')
+            db.execute('CREATE INDEX IF NOT EXISTS alerts_incident ON alerts(incident_id)')
+            # Old alerts lack path context; keep each separately rather than invent a relationship.
+            for row in db.execute('SELECT * FROM alerts WHERE incident_id IS NULL').fetchall():
+                payload = json.loads(row['payload'])
+                payload.setdefault('window_start', row['bucket'])
+                payload.setdefault('window_end', row['bucket']+10)
+                incident = correlate(db, row['endpoint_id'], payload, [], [])
+                db.execute('UPDATE alerts SET incident_id=? WHERE seq=?', (incident,row['seq']))
 
     @contextmanager
     def connection(self):
@@ -97,9 +116,10 @@ class Store:
     def close_due_windows(self, now):
         with self.connection() as db:
             db.execute('BEGIN IMMEDIATE')
-            windows = db.execute('SELECT * FROM windows WHERE closed=0 AND bucket+10<=? ORDER BY bucket,seq',(now.timestamp(),)).fetchall()
+            windows = db.execute('SELECT * FROM windows WHERE closed=0 AND bucket+10<=? ORDER BY bucket,seq LIMIT 32',(now.timestamp(),)).fetchall()
             for window in windows:
-                previous = db.execute('SELECT bucket,payload FROM alerts WHERE endpoint_id=? AND bucket<? ORDER BY bucket DESC LIMIT 1',
+                previous = db.execute("SELECT bucket,payload FROM alerts WHERE endpoint_id=? AND bucket<? "
+                                      "AND COALESCE(json_extract(payload,'$.rule_score'),json_extract(payload,'$.score'))>=40 ORDER BY bucket DESC LIMIT 1",
                                       (window['endpoint_id'],window['bucket'])).fetchone()
                 consumed_clause = ''
                 parameters = [window['endpoint_id'],window['bucket']-10,window['bucket']+10]
@@ -119,12 +139,33 @@ class Store:
                 result = evaluate_window(rows,RuleConfig(**json.loads(window['config'])),window['bucket'])
                 features, decision = result['features'], result['decision']
                 decision = dict(decision,window_start=result['window_start'],window_end=result['window_end'])
+                # ML sees every eligible event in this fixed bucket, independently of
+                # the rolling rule selection and previously consumed rule evidence.
+                active_rows = db.execute("SELECT payload FROM events WHERE endpoint_id=? AND bucket=? AND eligibility='live'",
+                                         (window['endpoint_id'],window['bucket'])).fetchall()
+                active = [Event.model_validate_json(r['payload']) for r in active_rows]
+                if self.hybrid and active:
+                    try:
+                        hybrid = self.hybrid.evaluate(native_features(active), rule_score=decision['score'])
+                        self.hybrid_error = None
+                        decision['rule_score'] = decision['score']
+                        decision['score'], decision['severity'] = hybrid['score'], hybrid['severity']
+                        decision['hybrid'] = dict(hybrid, window_start=window['bucket'], window_end=window['bucket']+10)
+                        if hybrid['alert'] and decision['rule_score'] < 40:
+                            decision['window_start'], decision['window_end'] = window['bucket'], window['bucket']+10
+                    except Exception as error:
+                        self.hybrid_error = type(error).__name__
+                        decision['hybrid'] = dict(status='error', error=self.hybrid_error, models={})
+                else:
+                    decision['hybrid'] = dict(status='idle' if self.hybrid else 'disabled', models={})
                 db.execute('UPDATE windows SET closed=1,features=?,decision=? WHERE seq=?',
                            (json.dumps(features),json.dumps(decision),window['seq']))
                 if decision['score'] >= 40:
-                    payload = dict(**decision,features=features,last_event_seq=result['last_event_seq'],created_at=now.isoformat())
-                    db.execute('INSERT OR IGNORE INTO alerts(endpoint_id,bucket,payload) VALUES (?,?,?)',
-                               (window['endpoint_id'],window['bucket'],json.dumps(payload)))
+                    payload = dict(**decision,features=features,last_event_seq=result['last_event_seq'],created_at=utcnow().isoformat())
+                    scopes, paths = path_context(active)
+                    incident = correlate(db,window['endpoint_id'],payload,scopes,paths)
+                    db.execute('INSERT INTO alerts(endpoint_id,bucket,payload,incident_id) VALUES (?,?,?,?)',
+                               (window['endpoint_id'],window['bucket'],json.dumps(payload),incident))
             return len(windows)
 
     def prune(self, now, retention_days):
@@ -132,6 +173,9 @@ class Store:
         with self.connection() as db:
             db.execute('DELETE FROM events WHERE bucket IN (SELECT bucket FROM windows w WHERE w.endpoint_id=events.endpoint_id AND w.closed=1 AND w.bucket+10<?)',(cutoff,))
             db.execute('DELETE FROM alerts WHERE bucket+10<?',(cutoff,))
+            db.execute('DELETE FROM incidents WHERE seq NOT IN (SELECT incident_id FROM alerts WHERE incident_id IS NOT NULL)')
+            # Counts describe retained evidence, including incidents spanning retention boundaries.
+            db.execute('UPDATE incidents SET alert_count=(SELECT COUNT(*) FROM alerts WHERE incident_id=incidents.seq)')
             db.execute('DELETE FROM windows WHERE closed=1 AND bucket+10<?',(cutoff,))
 
     def heartbeat(self, heartbeat):

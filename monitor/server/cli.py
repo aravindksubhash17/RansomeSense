@@ -1,6 +1,7 @@
 """Run with python -m monitor.server.cli --help."""
 import argparse
 import getpass
+import hashlib
 import json
 from pathlib import Path
 import tomllib
@@ -9,6 +10,26 @@ import uvicorn
 from monitor.server.app import create_app
 from monitor.server.config import ServerSettings
 from monitor.server.db import Store
+
+def matching_evaluation_report(bundle):
+    """Prefer a saved report for this exact model, including the shipped v1."""
+    docs=Path(__file__).resolve().parents[2]/'docs'
+    default=docs/'hybrid-colpr-evaluation.json'
+    if bundle:
+        try:
+            with (bundle/'manifest.json').open('rb') as stream:
+                version=hashlib.file_digest(stream,'sha256').hexdigest()[:16]
+            for report in (default,docs/'hybrid-evaluation.json'):
+                try:
+                    if report.stat().st_size <= 2_000_000:
+                        payload=json.loads(report.read_text(encoding='utf-8'))
+                        if isinstance(payload,dict) and payload.get('model_version') == version:
+                            return report
+                except (OSError,ValueError):
+                    continue
+        except OSError:
+            pass  # The engine reports invalid bundles; optional reports do not.
+    return default  # The API/UI explicitly labels unmatched or missing reports.
 
 def provision(directory,endpoint_id,out,url):
     parsed=urlparse(url)
@@ -54,6 +75,14 @@ def main():
         if not 1<=settings.retention_days<=365:
             parser.error('Retention must be between 1 and 365 days')
         settings.rules=values.get('rules',{})
+        hybrid=values.get('hybrid',{})
+        default_bundle=Path(__file__).resolve().parents[2]/'models'/'hybrid-colpr-v1'
+        if hybrid.get('enabled',True):
+            settings.hybrid_bundle=(args.config.parent/hybrid['bundle']).resolve() if args.config and hybrid.get('bundle') else default_bundle
+            if not settings.hybrid_bundle.is_dir():
+                parser.error('Hybrid bundle missing. Train with python -m monitor.ml.hybrid, or explicitly set [hybrid] enabled=false for rules only.')
+        settings.evaluation_report=matching_evaluation_report(settings.hybrid_bundle)
+        settings.dataset_evaluation_report=Path(__file__).resolve().parents[2]/'docs'/'kaggle-80-20.json'
         uvicorn.run(create_app(settings),host=args.host,port=args.port,ssl_certfile=args.tls_cert,ssl_keyfile=args.tls_key,proxy_headers=False,access_log=False)
 
 if __name__=='__main__':

@@ -7,6 +7,7 @@ from monitor.server.db import Store, Conflict
 from contextlib import asynccontextmanager
 import asyncio
 import logging
+import json
 from monitor.server.views import register_views, endpoint_views
 from monitor.server.rules import RuleConfig
 
@@ -39,10 +40,13 @@ def create_app(settings):
     @asynccontextmanager
     async def lifespan(app):
         async def maintenance():
+            last_prune = 0.
             while True:
                 try:
                     await asyncio.to_thread(store.close_due_windows, utcnow())
-                    await asyncio.to_thread(store.prune, utcnow(), settings.retention_days)
+                    if asyncio.get_running_loop().time() - last_prune >= 60:
+                        await asyncio.to_thread(store.prune, utcnow(), settings.retention_days)
+                        last_prune = asyncio.get_running_loop().time()
                     app.state.maintenance_error = False
                 except Exception:
                     app.state.maintenance_error = True
@@ -60,9 +64,46 @@ def create_app(settings):
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None, lifespan=lifespan)
     app.state.maintenance_error = False
     app.add_middleware(BodyLimit)
-    store = Store(settings.directory / 'monitor.db', RuleConfig(**settings.rules))
+    hybrid = None
+    if settings.hybrid_bundle:
+        from monitor.ml.hybrid import HybridEngine
+        hybrid = HybridEngine(settings.hybrid_bundle)
+    store = Store(settings.directory / 'monitor.db', RuleConfig(**settings.rules), hybrid)
     auth = Auth(settings)
     app.state.store, app.state.auth = store, auth
+    evaluation = None
+    report_error = None
+    try:
+        if settings.evaluation_report and settings.evaluation_report.is_file():
+            if settings.evaluation_report.stat().st_size > 2_000_000:
+                raise ValueError('Report too large')
+            evaluation = json.loads(settings.evaluation_report.read_text(encoding='utf-8'))
+            if not isinstance(evaluation,dict) or not {'held_out','model_version','recorded_at'} <= evaluation.keys():
+                raise ValueError('Invalid report schema')
+    except (ValueError, OSError) as error:
+        evaluation, report_error = None, type(error).__name__
+
+    @app.get('/api/evaluation')
+    def evaluation_report(request: Request):
+        auth.require_operator(request)
+        return dict(report=evaluation, report_error=report_error,
+                    matches_active_model=bool(hybrid and evaluation and evaluation.get('model_version') == hybrid.version))
+
+    dataset_evaluation, dataset_error = None, None
+    try:
+        if settings.dataset_evaluation_report and settings.dataset_evaluation_report.is_file():
+            if settings.dataset_evaluation_report.stat().st_size > 2_000_000:
+                raise ValueError('Report too large')
+            dataset_evaluation = json.loads(settings.dataset_evaluation_report.read_text(encoding='utf-8'))
+            if not isinstance(dataset_evaluation,dict) or not isinstance(dataset_evaluation.get('experiments'),list):
+                raise ValueError('Invalid dataset report')
+    except (ValueError,OSError) as error:
+        dataset_evaluation, dataset_error = None, type(error).__name__
+
+    @app.get('/api/dataset-evaluation')
+    def dataset_report(request: Request):
+        auth.require_operator(request)
+        return dict(report=dataset_evaluation,report_error=dataset_error)
 
     def endpoint_auth(request, endpoint_id):
         authorization = request.headers.get('authorization','')
@@ -100,7 +141,10 @@ def create_app(settings):
     @app.get('/api/endpoints')
     def endpoints(request: Request):
         auth.require_operator(request)
-        return {'items':endpoint_views(store),'maintenance_error':app.state.maintenance_error}
+        return {'items':endpoint_views(store),'maintenance_error':app.state.maintenance_error,
+                'detection':dict(mode='hybrid' if hybrid else 'rules_only', error=store.hybrid_error,
+                                 version=hybrid.version if hybrid else None,
+                                 models=list(hybrid.model_names) if hybrid else [])}
 
     register_views(app,store,auth)
     @app.middleware('http')

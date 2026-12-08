@@ -1,0 +1,162 @@
+{
+  "method": "stratified_rows",
+  "seed": 42,
+  "total_rows": 62485,
+  "train_rows": 49988,
+  "test_rows": 12497,
+  "training_fraction": 0.8,
+  "train_classes": {
+    "benign": 21694,
+    "malicious": 28294
+  },
+  "test_classes": {
+    "benign": 5424,
+    "malicious": 7073
+  },
+  "test_rows_with_training_pattern": 6693,
+  "identity_overlap": 0,
+  "excluded_predictors": [
+    "FileName",
+    "md5Hash",
+    "Benign"
+  ],
+  "features": [
+    "Machine",
+    "DebugSize",
+    "DebugRVA",
+    "MajorImageVersion",
+    "MajorOSVersion",
+    "ExportRVA",
+    "ExportSize",
+    "IatVRA",
+    "MajorLinkerVersion",
+    "MinorLinkerVersion",
+    "NumberOfSections",
+    "SizeOfStackReserve",
+    "DllCharacteristics",
+    "ResourceSize",
+    "BitcoinAddresses"
+  ],
+  "split_note": "Exact 80/20 stratified row split",
+  "threshold_policy": "Trees use predeclared 0.5; AE uses 99th percentile of benign training reconstruction error. No test-based threshold tuning.",
+  "models": {
+    "xgboost": {
+      "rows": 12497,
+      "benign": 5424,
+      "confusion_matrix": [
+        [
+          5388,
+          36
+        ],
+        [
+          18,
+          7055
+        ]
+      ],
+      "precision": 0.9949231420109999,
+      "recall": 0.9974551109854376,
+      "f1": 0.9961875176503812,
+      "false_positive_rate": 0.00663716814159292,
+      "accuracy": 0.9956789629511082,
+      "roc_auc": 0.9991442878460488,
+      "average_precision": 0.9990655905731118,
+      "malicious": 7073,
+      "training_seconds": 0.3342769999999291,
+      "test_prediction_seconds": 0.012623399999938556,
+      "threshold": 0.5,
+      "accuracy_wilson_95_interval": [
+        0.9943667442719007,
+        0.9966865300932427
+      ]
+    },
+    "random_forest": {
+      "rows": 12497,
+      "benign": 5424,
+      "confusion_matrix": [
+        [
+          5369,
+          55
+        ],
+        [
+          19,
+          7054
+        ]
+      ],
+      "precision": 0.9922633281755521,
+      "recall": 0.9973137282624064,
+      "f1": 0.9947821181779721,
+      "false_positive_rate": 0.010140117994100296,
+      "accuracy": 0.9940785788589261,
+      "roc_auc": 0.9993815027190108,
+      "average_precision": 0.9994687195987502,
+      "malicious": 7073,
+      "training_seconds": 1.9284230000000662,
+      "test_prediction_seconds": 0.07402690000003531,
+      "threshold": 0.5,
+      "accuracy_wilson_95_interval": [
+        0.9925732404248279,
+        0.9952802493754108
+      ]
+    },
+    "autoencoder": {
+      "rows": 12497,
+      "benign": 5424,
+      "confusion_matrix": [
+        [
+          5367,
+          57
+        ],
+        [
+          4343,
+          2730
+        ]
+      ],
+      "precision": 0.9795479009687836,
+      "recall": 0.38597483387530046,
+      "f1": 0.5537525354969575,
+      "false_positive_rate": 0.010508849557522125,
+      "accuracy": 0.6479154997199328,
+      "roc_auc": 0.9267186941533031,
+      "average_precision": 0.9452382788607133,
+      "malicious": 7073,
+      "training_seconds": 2.641732999999931,
+      "test_prediction_seconds": 0.01018490000001293,
+      "threshold": 0.32688423826959623,
+      "trained_on_benign_rows": 21694,
+      "converged": true,
+      "accuracy_wilson_95_interval": [
+        0.6394971523217919,
+        0.6562429360895355
+      ]
+    },
+    "ml_agreement": {
+      "rows": 12497,
+      "benign": 5424,
+      "confusion_matrix": [
+        [
+          5389,
+          35
+        ],
+        [
+          24,
+          7049
+        ]
+      ],
+      "precision": 0.9950592885375494,
+      "recall": 0.9966068146472501,
+      "f1": 0.9958324503779049,
+      "false_positive_rate": 0.006452802359882006,
+      "accuracy": 0.9952788669280628,
+      "roc_auc": 0.9964296040199403,
+      "average_precision": 0.9951751651408289,
+      "malicious": 7073,
+      "policy": "At least two of three ML models; no behavioral rules can be evaluated on static PE fields",
+      "accuracy_wilson_95_interval": [
+        0.9939154024567772,
+        0.9963379257671402
+      ]
+    }
+  },
+  "majority_class_accuracy": 0.565975834200208,
+  "confidence_interval_note": "Row-level Wilson interval; repeated/correlated patterns violate independence, so not a family-generalization guarantee."
+}

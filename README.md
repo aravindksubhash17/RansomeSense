@@ -2,16 +2,18 @@
 
 A working research prototype for **Ransomware Early Detection Using File Behavior Monitoring**. A Windows agent monitors a selected folder, sends metadata to a central server, and displays explained rule alerts in a browser dashboard.
 
-The live monitoring path provides file telemetry, features, rules, authenticated central monitoring, persistent delivery and controlled demos. Optional offline XGBoost and Random Forest training is available through separate native-behavior and static-executable experiments. CoLPR, PID attribution, malware prevention and automatic containment are not implemented; the project is not production certified.
+The live monitoring path provides file telemetry, behavioral rules, XGBoost, Random Forest, a small autoencoder, a **CoLPR-inspired contrastive model**, TreeSHAP explanations and correlated incidents. All four models run on the host for every active 10-second bucket; the VM agent stays lightweight. The dashboard includes measured evaluation results and a separate Kaggle 80/20 static-executable benchmark. The contrastive extension is a tabular adaptation, not a reproduction of the published system-wide CoLPR method. PID attribution, malware prevention and automatic containment are not implemented; the project is not production certified.
+
+See [CoLPR-inspired operation and test results](docs/colpr.md), [hybrid operation and measured limitations](docs/hybrid-detection.md) and [Kaggle 80/20 test details](docs/kaggle-80-20.md). The current behavioral bundle produces false alarms in evaluation; adding models has not established an improvement over rules. CoLPR-inspired standalone recall is 0% on the 15 held-out simulated-attack windows at its validation threshold. Static executable accuracy must not be presented as the live monitor's accuracy.
 
 ## Run locally first
 
 Use Windows 10/11 and Python **3.12+**. Install Python from [python.org](https://www.python.org/downloads/windows/) if needed. Open PowerShell in this project folder. Installation downloads pinned dependencies from PyPI; no administrator privileges are needed for normal folder monitoring.
 
 ```powershell
-.\scripts\setup.ps1
+.\scripts\setup.ps1 -Hybrid
 # If Python is not on PATH:
-# .\scripts\setup.ps1 -Python 'C:/path/to/python.exe'
+# .\scripts\setup.ps1 -Hybrid -Python 'C:/path/to/python.exe'
 
 .\.venv\Scripts\python.exe -m monitor.server.cli init
 Copy-Item config/server.example.toml config/server.toml
@@ -20,6 +22,8 @@ Copy-Item config/server.example.toml config/server.toml
 ```
 
 The init command asks for your own operator password (12+ characters). No default password is shipped. Visit **http://127.0.0.1:8765** and sign in. Keep that PowerShell window running. If script execution policy blocks a `.ps1` file, run its Python commands manually; changing execution policy is not required.
+
+For an existing host installation, install `requirements-hybrid-lock.txt` with its `.venv` Python and restart the server; **do not initialize again**. `models/hybrid-colpr-v1` is the default included bundle; the previous `models/hybrid-v1` remains supported. If your server TOML explicitly selects that older bundle, change `[hybrid] bundle` to `"../models/hybrid-colpr-v1"` (path relative to the config). To explicitly use rules only, set `[hybrid] enabled=false`. On the VM agent, use the base setup without `-Hybrid`; no ML dependencies or GPU are needed there.
 
 In another PowerShell window, create a disposable fixture folder:
 
@@ -68,7 +72,9 @@ Follow [VM setup and acceptance checklist](docs/vm-setup.md). Start with an isol
 ## What the dashboard means
 
 - **Online / stale / offline:** heartbeat age at most 30 seconds / above 30 / above 60. An endpoint never contacted is marked `never seen`.
-- **Rule score:** matched behavioral signals, not a probability of ransomware. Rules are configurable in server TOML; each window preserves its rule configuration version.
+- **Risk score:** rules retain their original points; agreement between the supervised models, or one supervised model and the autoencoder, can also elevate an alert. Separate rule scores and model scores/thresholds are retained. Neither the risk score nor an anomaly score is a ransomware probability.
+- **SHAP:** signed feature contributions explain each tree model's output (XGBoost log-odds, Random Forest probability). Explanations are computed only for flagged activity and cached. Autoencoder reconstruction error is displayed separately.
+- **Incidents:** alerts on the same endpoint sharing a parent directory within 120 seconds are grouped, with a maximum 30-minute span. Every alert remains accessible. Opening linked history pauses history refresh until Refresh is pressed.
 - **Rolling evidence:** a closed row shows the strongest trailing 10-second interval ending at a live receipt timestamp in its closure bucket. Events already used by an alert are not reused for a later alert. New activity can produce a new alert. Event history remains available independently of this evidence selection.
 - **Delayed / excluded:** observation more than 30 seconds behind receipt, more than 30 seconds ahead, replay, or late arrival after window closure. These events remain history but do not cause live alerts. Detection is unavailable during network disconnection.
 - **Queue:** pending durable events. Capacity is 10,000; overflow is counted explicitly. Collector worker capacity is 1,000, with up to 1,000 pending sampling retries. Drops and collection errors are cumulative across restarts. Unresolved samples and recovered samples are shown separately; resolved historical sampling errors do not permanently mark an endpoint degraded. Dropped events still require investigation.
@@ -98,7 +104,7 @@ One server worker only. Start another agent with its own credential, state direc
 | `monitor/agent/` | Collector, read-only sampler, SQLite spool, HTTP sender and agent CLI |
 | `monitor/server/` | Auth, storage, window features/rules, API, dashboard and server CLI |
 | `monitor/demo/` | Restricted disposable-file workloads and explicitly labeled JSONL replay |
-| `monitor/ml/` | Offline RF/XGBoost comparisons, separate feature contracts, grouped evaluation and verified Office smoke checks |
+| `monitor/ml/` | Live hybrid bundle, controlled evaluation, separate 80/20 static-PE experiments and historical offline comparisons |
 | `monitor/dataset/` | Collector-matched controlled workloads, labeled dataset exports and integrity verification |
 | `tests/` | Functional, boundary, recovery, path safety and real loopback integration checks |
 | `config/` | Commented configuration templates |

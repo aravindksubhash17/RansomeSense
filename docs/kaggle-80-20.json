@@ -1,0 +1,445 @@
+{
+  "recorded_at": "2026-12-08T10:44:36.183081+00:00",
+  "dataset": "amdj3dax/ransomware-detection-data-set/versions/1",
+  "source_sha256": "6cb5c20f345d6e4f7f8d8ad09fce444c0ab2687a5c4c22aa4eee5aac49ccb2ac",
+  "positive_class": "Malicious executable, not independently verified ransomware",
+  "source_label_mapping": {
+    "Benign=1": "benign (0)",
+    "Benign=0": "malicious (1)"
+  },
+  "source_audits": [
+    {
+      "dataset": "joebeachcapital/ransomware-attacks/versions/1",
+      "file": "Ransomware Attacks - Ransomware Attacks.csv",
+      "rows": 358,
+      "columns": [
+        "Target",
+        "AKA",
+        "description ",
+        "sector",
+        "organisation size 1,5,10,25,100,300 ",
+        "revenue $USD million ",
+        "cost",
+        "ransom cost",
+        "data note",
+        "ransom paid",
+        "YEAR code",
+        "YEAR",
+        "month",
+        "location",
+        "interesting story (edited)",
+        "interesting story (long)",
+        "interesting story?",
+        "Ransomware",
+        "stock symbol",
+        "revenue as of",
+        "no of employees",
+        "Data Note",
+        "Source Name",
+        "URL",
+        "URL 2",
+        "URL 3",
+        "URL 4",
+        "URL 5",
+        "#ID"
+      ],
+      "sha256": "6ec6991886e4003f6c3829d63cd9042645a782718063d1c168e9db532f5e162e",
+      "used_for_detector_training": false,
+      "reason": "Incident history has no benign controls or filesystem/PE feature labels."
+    },
+    {
+      "dataset": "cybermaxtools/kevscope-cve-kev-epss-daily/versions/34",
+      "file": "kev.csv",
+      "rows": 1814,
+      "columns": [
+        "cve_id",
+        "vendor_project",
+        "product",
+        "vulnerability_name",
+        "date_added",
+        "due_date",
+        "known_ransomware_use",
+        "short_description",
+        "required_action",
+        "cwes",
+        "epss",
+        "epss_percentile",
+        "cvss_version",
+        "cvss_score",
+        "cvss_severity",
+        "cvss_vector",
+        "nvd_published",
+        "nvd_status",
+        "days_published_to_kev"
+      ],
+      "sha256": "a98a7b73357a0736d90533728d0ed484066aaa452795d1c975b5bebcb625d8fe",
+      "used_for_detector_training": false,
+      "reason": "Known vs Unknown ransomware use is not malicious vs benign. CVE vulnerability intelligence is not executable or file-event telemetry.",
+      "known_ransomware_use_counts": {
+        "Unknown": 1452,
+        "Known": 362
+      }
+    },
+    {
+      "dataset": "cybermaxtools/kevscope-cve-kev-epss-daily/versions/34",
+      "file": "recent.csv",
+      "rows": 18798,
+      "columns": [
+        "cve_id",
+        "published",
+        "last_modified",
+        "nvd_status",
+        "source",
+        "description",
+        "cvss_version",
+        "cvss_score",
+        "cvss_severity",
+        "cvss_vector",
+        "cvss_source",
+        "cwes",
+        "vendor_products",
+        "reference_count",
+        "epss",
+        "epss_percentile",
+        "in_kev",
+        "kev_date_added",
+        "nvd_url"
+      ],
+      "sha256": "973185744eb0b05547cd383eef5bc68ca3735ec5fe8e404561975d6599b8f025",
+      "used_for_detector_training": false,
+      "reason": "CVE metadata and exploitation scores are not file-level ransomware labels."
+    }
+  ],
+  "experiments": [
+    {
+      "method": "stratified_rows",
+      "seed": 42,
+      "total_rows": 62485,
+      "train_rows": 49988,
+      "test_rows": 12497,
+      "training_fraction": 0.8,
+      "train_classes": {
+        "benign": 21694,
+        "malicious": 28294
+      },
+      "test_classes": {
+        "benign": 5424,
+        "malicious": 7073
+      },
+      "test_rows_with_training_pattern": 6693,
+      "identity_overlap": 0,
+      "excluded_predictors": [
+        "FileName",
+        "md5Hash",
+        "Benign"
+      ],
+      "features": [
+        "Machine",
+        "DebugSize",
+        "DebugRVA",
+        "MajorImageVersion",
+        "MajorOSVersion",
+        "ExportRVA",
+        "ExportSize",
+        "IatVRA",
+        "MajorLinkerVersion",
+        "MinorLinkerVersion",
+        "NumberOfSections",
+        "SizeOfStackReserve",
+        "DllCharacteristics",
+        "ResourceSize",
+        "BitcoinAddresses"
+      ],
+      "split_note": "Exact 80/20 stratified row split",
+      "threshold_policy": "Trees use predeclared 0.5; AE uses 99th percentile of benign training reconstruction error. No test-based threshold tuning.",
+      "models": {
+        "xgboost": {
+          "rows": 12497,
+          "benign": 5424,
+          "confusion_matrix": [
+            [
+              5388,
+              36
+            ],
+            [
+              18,
+              7055
+            ]
+          ],
+          "precision": 0.9949231420109999,
+          "recall": 0.9974551109854376,
+          "f1": 0.9961875176503812,
+          "false_positive_rate": 0.00663716814159292,
+          "accuracy": 0.9956789629511082,
+          "roc_auc": 0.9991442878460488,
+          "average_precision": 0.9990655905731118,
+          "malicious": 7073,
+          "training_seconds": 0.3342769999999291,
+          "test_prediction_seconds": 0.012623399999938556,
+          "threshold": 0.5,
+          "accuracy_wilson_95_interval": [
+            0.9943667442719007,
+            0.9966865300932427
+          ]
+        },
+        "random_forest": {
+          "rows": 12497,
+          "benign": 5424,
+          "confusion_matrix": [
+            [
+              5369,
+              55
+            ],
+            [
+              19,
+              7054
+            ]
+          ],
+          "precision": 0.9922633281755521,
+          "recall": 0.9973137282624064,
+          "f1": 0.9947821181779721,
+          "false_positive_rate": 0.010140117994100296,
+          "accuracy": 0.9940785788589261,
+          "roc_auc": 0.9993815027190108,
+          "average_precision": 0.9994687195987502,
+          "malicious": 7073,
+          "training_seconds": 1.9284230000000662,
+          "test_prediction_seconds": 0.07402690000003531,
+          "threshold": 0.5,
+          "accuracy_wilson_95_interval": [
+            0.9925732404248279,
+            0.9952802493754108
+          ]
+        },
+        "autoencoder": {
+          "rows": 12497,
+          "benign": 5424,
+          "confusion_matrix": [
+            [
+              5367,
+              57
+            ],
+            [
+              4343,
+              2730
+            ]
+          ],
+          "precision": 0.9795479009687836,
+          "recall": 0.38597483387530046,
+          "f1": 0.5537525354969575,
+          "false_positive_rate": 0.010508849557522125,
+          "accuracy": 0.6479154997199328,
+          "roc_auc": 0.9267186941533031,
+          "average_precision": 0.9452382788607133,
+          "malicious": 7073,
+          "training_seconds": 2.641732999999931,
+          "test_prediction_seconds": 0.01018490000001293,
+          "threshold": 0.32688423826959623,
+          "trained_on_benign_rows": 21694,
+          "converged": true,
+          "accuracy_wilson_95_interval": [
+            0.6394971523217919,
+            0.6562429360895355
+          ]
+        },
+        "ml_agreement": {
+          "rows": 12497,
+          "benign": 5424,
+          "confusion_matrix": [
+            [
+              5389,
+              35
+            ],
+            [
+              24,
+              7049
+            ]
+          ],
+          "precision": 0.9950592885375494,
+          "recall": 0.9966068146472501,
+          "f1": 0.9958324503779049,
+          "false_positive_rate": 0.006452802359882006,
+          "accuracy": 0.9952788669280628,
+          "roc_auc": 0.9964296040199403,
+          "average_precision": 0.9951751651408289,
+          "malicious": 7073,
+          "policy": "At least two of three ML models; no behavioral rules can be evaluated on static PE fields",
+          "accuracy_wilson_95_interval": [
+            0.9939154024567772,
+            0.9963379257671402
+          ]
+        }
+      },
+      "majority_class_accuracy": 0.565975834200208,
+      "confidence_interval_note": "Row-level Wilson interval; repeated/correlated patterns violate independence, so not a family-generalization guarantee."
+    },
+    {
+      "method": "grouped_patterns",
+      "seed": 42,
+      "total_rows": 62485,
+      "train_rows": 49988,
+      "test_rows": 12497,
+      "training_fraction": 0.8,
+      "train_classes": {
+        "benign": 21694,
+        "malicious": 28294
+      },
+      "test_classes": {
+        "benign": 5424,
+        "malicious": 7073
+      },
+      "test_rows_with_training_pattern": 0,
+      "identity_overlap": 0,
+      "excluded_predictors": [
+        "FileName",
+        "md5Hash",
+        "Benign"
+      ],
+      "features": [
+        "Machine",
+        "DebugSize",
+        "DebugRVA",
+        "MajorImageVersion",
+        "MajorOSVersion",
+        "ExportRVA",
+        "ExportSize",
+        "IatVRA",
+        "MajorLinkerVersion",
+        "MinorLinkerVersion",
+        "NumberOfSections",
+        "SizeOfStackReserve",
+        "DllCharacteristics",
+        "ResourceSize",
+        "BitcoinAddresses"
+      ],
+      "split_note": "Approximately 80/20 rows: identical feature patterns are indivisible groups",
+      "threshold_policy": "Trees use predeclared 0.5; AE uses 99th percentile of benign training reconstruction error. No test-based threshold tuning.",
+      "models": {
+        "xgboost": {
+          "rows": 12497,
+          "benign": 5424,
+          "confusion_matrix": [
+            [
+              5377,
+              47
+            ],
+            [
+              17,
+              7056
+            ]
+          ],
+          "precision": 0.9933830775728565,
+          "recall": 0.9975964937084688,
+          "f1": 0.9954853273137697,
+          "false_positive_rate": 0.00866519174041298,
+          "accuracy": 0.9948787709050172,
+          "roc_auc": 0.9985379764837574,
+          "average_precision": 0.9985255032041406,
+          "malicious": 7073,
+          "training_seconds": 0.2994822999999087,
+          "test_prediction_seconds": 0.012369699999908335,
+          "threshold": 0.5,
+          "accuracy_wilson_95_interval": [
+            0.993466191269399,
+            0.995987190813292
+          ]
+        },
+        "random_forest": {
+          "rows": 12497,
+          "benign": 5424,
+          "confusion_matrix": [
+            [
+              5360,
+              64
+            ],
+            [
+              30,
+              7043
+            ]
+          ],
+          "precision": 0.9909947938652033,
+          "recall": 0.9957585183090626,
+          "f1": 0.9933709449929478,
+          "false_positive_rate": 0.011799410029498525,
+          "accuracy": 0.992478194766744,
+          "roc_auc": 0.9988475379178869,
+          "average_precision": 0.9989595193071541,
+          "malicious": 7073,
+          "training_seconds": 1.9819159999999556,
+          "test_prediction_seconds": 0.05420949999984259,
+          "threshold": 0.5,
+          "accuracy_wilson_95_interval": [
+            0.9908046754006973,
+            0.9938490298346366
+          ]
+        },
+        "autoencoder": {
+          "rows": 12497,
+          "benign": 5424,
+          "confusion_matrix": [
+            [
+              5371,
+              53
+            ],
+            [
+              2488,
+              4585
+            ]
+          ],
+          "precision": 0.9885726606295817,
+          "recall": 0.648239785098261,
+          "f1": 0.7830245068738793,
+          "false_positive_rate": 0.009771386430678467,
+          "accuracy": 0.7966712010882612,
+          "roc_auc": 0.9709407284213055,
+          "average_precision": 0.975074145454796,
+          "malicious": 7073,
+          "training_seconds": 2.4370354000000134,
+          "test_prediction_seconds": 0.008231000000023414,
+          "threshold": 0.3508888011681145,
+          "trained_on_benign_rows": 21694,
+          "converged": true,
+          "accuracy_wilson_95_interval": [
+            0.7895239809338598,
+            0.80363608278537
+          ]
+        },
+        "ml_agreement": {
+          "rows": 12497,
+          "benign": 5424,
+          "confusion_matrix": [
+            [
+              5384,
+              40
+            ],
+            [
+              32,
+              7041
+            ]
+          ],
+          "precision": 0.9943510803558819,
+          "recall": 0.9954757528630002,
+          "f1": 0.9949130987706655,
+          "false_positive_rate": 0.007374631268436578,
+          "accuracy": 0.9942386172681443,
+          "roc_auc": 0.9964807979115394,
+          "average_precision": 0.9953064284082727,
+          "malicious": 7073,
+          "policy": "At least two of three ML models; no behavioral rules can be evaluated on static PE fields",
+          "accuracy_wilson_95_interval": [
+            0.9927513005282083,
+            0.9954221677285209
+          ]
+        }
+      },
+      "majority_class_accuracy": 0.565975834200208,
+      "confidence_interval_note": "Row-level Wilson interval; repeated/correlated patterns violate independence, so not a family-generalization guarantee."
+    }
+  ],
+  "live_model_replaced": false,
+  "limitations": [
+    "No ransomware-family/time labels; cannot claim unseen-family detection.",
+    "Static file classification does not measure live detection latency or damage.",
+    "Experimental thresholds and fixed model settings, not selected on these test results."
+  ]
+}
